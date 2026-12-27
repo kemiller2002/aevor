@@ -1,0 +1,406 @@
+# The Warehouse That Remembered
+
+**Playtest Edition 1. For the GM only. If you are going to play in this adventure, stop reading here.**
+
+## What is really going on
+
+A warehouse worker named Tomas disappeared from a loading floor by the river an hour ago, when the six o'clock whistle blew. He is alive. In the river doorway, the loading floor lies on top of a second version of itself, and Tomas is standing in the second one. Nobody knows why it happened. You don't need to explain it, and neither do the players.
+
+These things are true from the start:
+
+- **Tomas can hear the whistle.** When someone gives his signal twice, he reaches for it, and his hand comes through.
+- **A fire is about to start.** The belt that drives the loading machinery is slipping and getting hot. It will set light to the packing straw under it unless somebody stops it.
+- **A family is upstairs.** The caretaker, Walter, lives above the office with his wife, her mother and two children.
+- **A courier wants the ledger.** The office ledger proves the company has been moving goods under false names. A man calling himself Mr. Lane has been sent to collect it. He knows nothing about the second floor.
+- **An echo is repeating the last job Tomas did.** The loading chain swings across the river doorway again and again, with nobody pulling it. It can knock people down.
+- **A small iron guide holds the two floors together.** It sits in a worn groove in the doorsill. If it comes out at the wrong time, Tomas is cut off.
+
+**In one paragraph:** Tomas's sister Marta asks the characters for help. They look around outside, talk to people, and find a way in. When they reach the loading floor, trouble starts all at once: the belt is smoking, a family needs to get out, the courier is after the ledger and Tomas's hand is reaching out of the river. The characters can't do everything themselves in the time they have, so they choose, split the work or find help. The evening ends when Tomas is out, or lost to them, and everyone still in danger has got clear.
+
+There is no correct order. The scenes below are places and people, and the players can meet them in any order or miss some of them.
+
+## How long it takes
+
+Plan for one evening of about two hours, with 3 to 6 players. **These times are targets. Nobody has yet been watched playing this version, so nobody knows how long it really takes.**
+
+| Part | Target |
+|---|---|
+| Characters, and a short explanation of the rules | 20 minutes |
+| Outside: the street, the quay, asking questions | 15 minutes |
+| Getting in, and dealing with Walter and Lane | 20 minutes |
+| The loading floor | 40 minutes |
+| Wrapping up | 10 minutes |
+
+That adds up to 1 hour 45 minutes and leaves some slack. If the players make their own characters, allow 15 minutes more. If outside and getting in have taken more than 45 minutes, let everyone smell hot rubber.
+
+## What to print
+
+- This document for yourself, or at least the [one-page reference](warehouse-reference.md).
+- The [player introduction](warehouse-player.md), one for each player or one to share.
+- The [handouts](warehouse-handouts.md), cut into separate pieces.
+- A character for each player: [ready-made](../characters/README.md) or [their own](../characters/create-a-character.md), on a [sheet](../sheets/README.md).
+- The two decks of cards.
+- Something to write on, pencils, and a twenty-sided die for each player. You can share one die.
+
+## Before the players arrive
+
+1. Read this document once. Read [the rules of play](../rules/rules.md), sections 1 to 5, if you haven't.
+2. Copy the map onto a sheet of paper, leaving off everything in brackets.
+3. Shuffle the two decks separately.
+4. Decide who gets the [researcher's field note](warehouse-handouts.md#handout-b-the-researchers-field-note). It describes a working called the **matching threshold trace**. Give the note to a character who knows that working, such as the ready-made character Theodora Kallas, and tell them they have done it before. If there isn't one, give it to a character with an Occult rating, who has only read about it. If there isn't one of those either, put it in the dispatch box on the quay.
+5. Six of the ready-made characters have a line headed "tonight" that ties them to this case. If you're using them, read those lines. Samuel Coles heard Tomas too, Wojtek Nowicki already knows this drive, and Cora Whitfield's letter persuades Walter to let her read the ledger.
+6. Mark the guide as "in its groove" on your reference page.
+
+## Starting
+
+Once everyone has a character and two Agency cards, ask each player: **"Why does Marta trust you, and what have you promised her?"** Short answers are fine. Write the promises down.
+
+Then read this aloud.
+
+> It is ten past seven on an October evening in 1927, and nearly dark. You're standing at the street gate of a brick warehouse on the Chicago River. The day shift has gone home. There's one lamp over the office door and one lit window upstairs. Somewhere inside, a machine is still running.
+>
+> Marta hasn't taken her coat off since she came to find you. Her brother Tomas was working the river door when the whistle blew at six. He never came out.
+>
+> "I heard him," she says. "I was on the quay with his supper. I heard him call through the loading door, right there on the other side. I stood there while they slid it open. There was nobody." She looks at each of you. "They told me he must have gone home. His coat is still on the hook. And they gave me his pay, in this." She shows you an envelope. Somebody has written on it: *Quit, October 6.* That was yesterday.
+
+Turn over the first World card and read its top two lines aloud. Use it until the danger starts. Then ask, "What do you do?" If nobody has an idea, tell them what they can see: a woman hurrying toward the gate with a ring of keys, a light in the upstairs window, and a path down the side of the building to the river.
+
+Marta will stay with the characters, or wait on the quay, whichever they ask. She won't go home.
+
+## The place
+
+```
+                      STREET
+      gate, a fire alarm box on the corner, neighboring wharf
+          |                                  |
+     front door                        path down the side
+      (locked)                          of the building
+          |                                  |
+       OFFICE ----- stairs ---- UPSTAIRS     |
+   ledger, coats,              [family]      |
+   main power switch                         |
+          |                                  |
+     LOADING FLOOR ------ side door ---------|
+   packing straw, belt     (locked)          |
+   drive [stop lever by                      |
+   the side door]                            |
+          |                                  |
+     river door                              |
+   chain, sill, [guide]                      |
+          |                                  |
+         QUAY -------------------------------|
+   dispatch box, dock line, hand winch
+          |
+        RIVER
+```
+
+Each place in capitals is one area. A character can move to the next area and still act in the same exchange. The path at the side joins the street and the quay, and that counts as one move.
+
+### The street
+
+The gate is open. Bernice, who cleans the office, is on her way in to collect her pay and then on to her second job. Lane is leaning on a parked car across the road, reading a newspaper in bad light. There's a red fire alarm box on the corner, and lights on at the next wharf, where a crew is finishing late.
+
+### The quay
+
+A stone edge, a hand winch bolted to the ground, a coil of dock line, and the dark river a few feet below. The river door is open a few feet.
+
+- **The marks.** There are chalk marks on the beam over the river door. Anyone who looks at the door's reflection in the water sees the marks there too, with a second set beside them. The second set isn't on the real beam.
+- **The dispatch box.** A wooden box by the winch holds carbon copies of delivery papers, including a copy of the ledger page (Handout C). It isn't locked.
+- **The dock line and winch.** Both work. The winch is turned by hand.
+
+### The office
+
+The front door is locked. Walter can open it, and so can Bernice's key. A character with a Burglary rating can open it in a few quiet minutes without a roll. If they're being rushed or watched, it's Burglary at 12, and a miss brings Walter down the stairs, suspicious.
+
+- **The ledger** is on the shelf behind the counter. Give the players Handout C when they open it.
+- **Tomas's coat** is on its hook, with his streetcar fare in the pocket.
+- **The main power switch** is in an iron cabinet behind the counter. Walter has the key. Pulling the switch stops the drive and turns out every light in the building. After that, anything that needs good light is one step harder for someone without a lamp or flashlight.
+
+### Upstairs
+
+Two warm rooms over the office. Ruth is putting the children to bed. Her mother walks slowly, with a stick. The stairs down to the office are the only way out, unless somebody brings the ladder that lies in the side path.
+
+### The loading floor
+
+A long room with crates on both sides and loose packing straw along the wall. The drive is at the river end: a humming motor, a wide rubber belt and a stop lever. The river door is just beyond it. The chain swings across the space between the crates and the river end, so anyone who comes in from the office has to get past it to reach the lever. So does anyone who comes in from the quay. **The side door opens right beside the lever, clear of the chain.**
+
+**The danger starts the first time anyone steps onto the loading floor or up to the river door.** Read this aloud and start the exchanges.
+
+> The smell reaches you first, hot rubber, like a car with its brakes on. The belt on the big drive is slipping and squealing, and thin smoke is coming off it onto a heap of packing straw. Overhead a child laughs, and small feet run across a floor. In the river doorway a loading chain swings in out of the dusk, crosses the sill, stops as if someone had caught it, and swings back. Nobody is touching it.
+
+## The people
+
+An "extra" is what a player gets for every full 10 over the target. Tell them what it is before they roll. If a roll earns two or more, give the one written here first, and let the player choose the others from faster, quieter, further or one more useful fact. If a character has no useful skill, they roll at +0.
+
+### Marta, Tomas's sister
+
+- **Wants:** her brother back, and the truth if she can't have him.
+- **Knows:** she heard him, and he answered. She taught him the signal when they were children: two notes, low then high, given twice. She knows a family lives upstairs, because the children waved to her.
+- **If left alone:** she goes to the river door and calls his name.
+- **How to win her over:** she is already on your side. If she thinks you're hiding bad news, she'll ask you straight out.
+- **At the table:** once she has been asked, **Marta can whistle once each exchange, and it doesn't use up a player's action.** She does it at whatever moment the players choose. Anyone who has heard her can copy the signal by mouth. That takes their action.
+- **Line:** ordinary, +2, no Resolve. She doesn't fight.
+
+### Bernice, who cleans the office
+
+- **Wants:** to keep two jobs. She can't be seen helping strangers if it'll cost her this one.
+- **Knows:** she was in the office at six. She heard the whistle, then Tomas answering, twice, after the men had already looked for him. She knows Walter and his family. She has a key.
+- **If left alone:** she collects her pay envelope and leaves for work within a few minutes.
+- **How to win her over:** give her a good reason to believe her job is safe. Persuasion at 18. **Success:** she tells what she heard and takes you to Walter herself, so he trusts you. **Extra:** she lends you the office key. **Miss:** she says she's late and goes. Marta can tell you most of the same things. If the characters offer something that really protects her, such as keeping her name out of it and going in by another door, move the target to 12.
+- **Line:** ordinary, +2, no Resolve. She doesn't fight.
+
+### Walter, the caretaker
+
+- **Wants:** his family safe, and then to keep this job. The rooms upstairs go with it.
+- **Knows:** where the stop lever is, how to pull the power, that the side door exists and the company took its key away in spring. He knows the iron guide belongs in the sill, because the river door jams without it. He tried to stop the drive half an hour ago and the chain knocked him flat. He telephoned the office manager, who told him to touch nothing and wait for morning, or be out of a home. He'd like someone to tell him he isn't losing his mind.
+- **If left alone:** he stays upstairs with his family. When he smells smoke he tries to get them out by himself, but Ruth's mother is slow on the stairs and the smoke gets there first.
+- **How to win him over:** he opens the door and helps, without a roll, for anyone Bernice brings or anyone with a sensible plan to get his family out. If he's suspicious, it's Persuasion at 18. **Success:** he opens up and answers questions. **Extra:** he brings the key to the power cabinet without being asked. **Miss:** he goes upstairs to warn his family, and the front door stays shut. The quay is still open to you. Because they've been warned, anyone who evacuates the family later gets +3 for preparation.
+- **What he won't do:** leave his family in danger. No roll and no card changes that. Once they're safe, he sees them settled and comes back to work in the exchange after the next one.
+- **Pulling the power:** he agrees once you've shown him you understand the risk to his family. He would rather lose the job than the children.
+- **Line:** ordinary, +2, no Resolve. If he helps with an action, that player gets +3.
+
+### Mr. Lane, the courier
+
+- **Wants:** the ledger, and to leave without being remembered.
+- **Knows:** the company uses one false name for goods at three addresses. He doesn't know a man is missing until he's told, and he doesn't believe the rest until he sees it. **He doesn't know there's a carbon copy** unless he sees it or hears about it.
+- **What he offers:** he has the side door key, and he'll swap it for the ledger. He crosses the road and says so the first time the characters look interested in the building. He is polite.
+- **If left alone:** in the first exchange of danger he takes the ledger from the office. In the second he leaves by the street. If a character has the ledger, he tries to snatch it.
+- **How to deal with him:** you can accept, copy the page first and then accept, bargain, threaten to expose him, follow him or avoid him. To get the key for something other than the ledger, roll Persuasion or Deception at 18. **Success:** he takes the other deal, such as a promise to keep quiet about him. **Extra:** he tells you who sent him, a clerk at the company whom he has met only once. **Miss:** he wants the ledger and nothing else, and from now on he watches your hands. If he can see that children are upstairs in a fire, he'll take one turn on a rope or a ladder before he goes.
+- **Line:** important, **+5, 2 Resolve**, one threat each exchange. Fists and elbows: minor harm. He bargains before he fights. **He gives up** when he's cornered without the ledger, or after his first serious harm. The side door key is in his vest pocket.
+
+### Tomas, on the other side
+
+- **Wants:** out.
+- **Knows:** he was swinging in the last crate when the whistle blew, and everyone was gone. It's quiet there. He has been answering every whistle he hears. If someone puts a rope in his hand he knows what to do with it.
+- **Line:** none. He's cold, tired and frightened, and he does as he's told.
+
+### The echo
+
+The chain moves by itself, repeating Tomas's last job. It doesn't think, bargain or chase. **It can't be beaten.** Before anyone attacks it, say: "You can tell that nobody is on the end of that chain. There's nothing there to hurt." Then tell them what they can do: wait for its swing and slip past, hold it still for a moment or stay out of its reach. The edge of the quay is out of its reach.
+
+- **Line:** +3, no Resolve, one threat each exchange against one person beside the river door on the loading floor. A hit does minor harm and shoves them out of the doorway. They need their next move to get back.
+
+## The facts, and where to find them
+
+Give a fact to anyone who looks in the right place or asks the right person. No roll.
+
+| Fact | Where it can be found |
+|---|---|
+| Tomas is alive | Marta heard him. Bernice heard him. Whistle at the river door and he answers. |
+| Two calls of the signal bring him to the door | Marta. Bernice. Trying it. |
+| There's a second doorway | The extra marks in the reflection. The field note. The hand itself. |
+| The belt will start a fire | The smell and the smoke. Walter. A mechanic who hears it from outside. |
+| How to stop the drive | Walter. A worn sign on the lever that says STOP. Anyone with Machinery knows on sight. |
+| Five people are upstairs, counting Walter | Walter. Marta. The lit window. The footsteps. |
+| The guide has to stay in its groove for now | Walter says the river door jams without it. The groove and fresh scrape show it slides. The field note measures from it. Touching it makes Tomas's voice fade (see below). |
+| How to get past the chain | Walter. Watching one full swing. |
+| The company is lying about Tomas | The envelope says he quit on October 6. The ledger has his initial on October 7. So has the carbon copy. His coat is still there. |
+| The company is hiding goods | The ledger. The carbon copy on the quay. What Lane is willing to pay. |
+
+If the players are stuck, have Marta remember something from this table or have Walter open a window and shout.
+
+## The fire
+
+Use the exchanges as a clock. Tick one box at the end of each. **Read the warning at the start of the exchange, before anyone acts.**
+
+| Exchange | Warning to read out | At the end of the exchange |
+|---|---|---|
+| **1** | "The straw under the belt is turning brown. It'll catch in the next minute unless the drive stops." | **The straw catches fire**, unless the drive has stopped. |
+| **2** | "The fire is climbing the crates and smoke is rolling toward the office. After this, nobody will get through the office or down the stairs." | **Smoke fills the office.** The way between the street and the floor through the office is closed, and so are the stairs. |
+| **3** | "The heat is hard to stand in. Anyone still on this floor when the roof beams go will be burned." | **The floor is lost.** Anyone still on it takes serious harm, without a roll, to whatever you named, and gets out onto the quay. |
+| **4** | "The frame of the river door is burning. When it falls, whatever is in that doorway is gone." | **The frame falls** and the two floors come apart. If Tomas is still inside, he is stranded. |
+
+**Stopping the drive in exchange 1** means there is no fire at all. Put the clock away. The same is true if the characters got the power turned off before they reached the floor. You still have the chain, the courier and Tomas, and you don't need to invent a new deadline.
+
+**Stopping the drive later** doesn't put the fire out. Somebody has to do that too.
+
+**Putting the fire out** is 18, up to the end of exchange 3. There are sand buckets and an extinguisher by the office door, and a whole river outside. Machinery, Athletics or Command fits. Before rolling, the player says whether they will stand or fall back if they miss.
+
+- **Success:** the fire is out and the clock stops for good.
+- **Extra:** the office route is clear as well, or the ledger and crates are saved.
+- **Miss, falling back:** nobody is hurt, and the clock moves on.
+- **Miss, standing:** the fire doesn't move on this exchange. You take serious harm: "Hands burned, can't grip well."
+- They can try again next exchange, because the fire has moved.
+
+**Calling for help** takes an action at the alarm box or a shout to the next wharf. Five men from the wharf come running. If the call was made before the straw caught, they arrive at the end of the next exchange. If it was made after, they arrive at the end of the exchange after that. They give +3 for help to anyone fighting the fire, hauling a rope or using a ladder, without using a player's action. The fire engine arrives when the scene is over.
+
+**Anyone in the office when the smoke fills it** can still leave with their move in the next exchange, to the street. If they stay until the end of that exchange, they take serious harm to their breathing, without a roll. Say so when the smoke arrives. Putting the fire out clears the office by the end of the next exchange.
+
+### Getting the family out
+
+You can do this from the office by calling up the stairs. Nobody has to climb them.
+
+- **You agreed a plan with Walter before the danger started:** they are all out in the street by the end of exchange 1. No roll.
+- **You didn't, and the office is clear:** an action at 12. Command, Persuasion, Medicine or Athletics fits. **Success:** all five are in the street. **Extra:** they bring what they need for the night, and Walter comes back to help in the very next exchange. **Miss:** Ruth and the younger child are in the office, and her mother and the older child are still on the stairs. Another action at 12 brings out the rest.
+- **The smoke has closed the stairs:** the ladder from the side path reaches the window. Athletics or Command at 18. **Success:** everyone comes down. **Miss:** the ladder slips, nobody falls, and you've lost this exchange. You can try again.
+- **Nobody has gone to them by the end of exchange 3.** Say so: "They're at the window, shouting." At the end of exchange 4 the neighbors get them down. Everyone lives. Walter's hands are badly burned, and they lose everything they own.
+
+## The two floors
+
+These are the six lines from the [GM rules](../gm/gm-rules.md#workings). They don't change during play.
+
+### The doorway
+
+| | |
+|---|---|
+| **Does** | Lays a second loading floor over this one at the river door. Tomas is in the second. |
+| **Needs** | The door frame, and at least one of these: the iron guide in its groove, or the drive still running. |
+| **Where and when** | This river door, since six o'clock this evening. |
+| **Leaves behind** | The chain, repeating the last job. The extra marks in the reflection. |
+| **Who can notice** | Anyone who looks at the reflection. Something on the other side can tell when the doorway is changed. It can't tell who did it, and it can't come through. |
+| **What people get wrong** | They think Tomas has gone, or that he's a ghost. He's a living man in another room. |
+
+### The trace
+
+| | |
+|---|---|
+| **Does** | This is the matching threshold trace. It draws the second doorway where people can see it. **If the drive has also stopped and the guide is in its groove**, the outline keeps still, and the doorway opens wide enough to walk through until one of those things changes. |
+| **Needs** | Chalk, a plumb line, the door frame, the guide in its groove, and someone with the method. |
+| **Where and when** | At the river door, from the loading floor side, while the two floors are joined. |
+| **Leaves behind** | Chalk lines that shine faintly until the floors come apart. |
+| **Who can notice** | The same something on the other side. |
+| **What people get wrong** | The field note treats the machinery as a separate problem. It doesn't say the drive has to stop, and it doesn't warn you about the guide. |
+
+**Rolling for the trace.** It is calm if there's no fire, the drive has stopped and somebody has held the chain this exchange. Otherwise they're under pressure. An argument somewhere else in the building doesn't count.
+
+| | Calm | Under pressure |
+|---|---|---|
+| They've practiced it | No roll | 18 |
+| They've only read about it | 18 | 25 |
+
+Use their rating for the working, or Occult. **Success:** the outline appears. **Extra:** they also see that the outline hangs from the iron guide and would go wherever the guide went. **Miss:** the lines smear and the chain's next swing is aimed at them. Someone has to spend an action wiping the frame before anyone tries again.
+
+If the outline appears while the drive is running, say: "There's a second doorway, a hand's width to the left of the real one. It shivers in time with the belt."
+
+If all three things are in place, say:
+
+> The belt slows and stops. Somewhere on the far side a whistle has been sounding a half beat behind ours, and now the two notes slide together into one. The chalk outline stops shaking. Through the doorway, where the river ought to be, there's a second loading floor with no lamps lit, and a man in shirtsleeves getting to his feet.
+
+### Whistling
+
+Give the signal twice and Tomas reaches through. That is one action, and it needs no roll. Tell the players at once: **"There's a hand. It'll be there until the end of this exchange."**
+
+> Look at the water, where the doorway is reflected. A man's hand comes up out of the reflection and takes hold of the stone edge of the quay. His sleeve is dry.
+
+The hand can be reached from the quay, out of the chain's way. If nobody pulls or passes him anything before the end of the exchange, he has to let go. Nothing is lost, and you can whistle again. When there's no hand there is nothing to pull, so don't ask for a roll.
+
+The person pulling can act after the whistle in the same exchange, or say "I wait for the hand" and pull the moment it appears.
+
+### The guide
+
+Anyone who looks at the sill can see where the guide is. Moving it takes an action and no roll. It never moves unless a player or someone in the story moves it.
+
+- **As soon as someone starts to move it, stop them and say:** "It slides easily. As it shifts, you hear Tomas's voice get smaller, as if he's being carried away. Do you go on?" Then do what they decide.
+- **Moved while the drive is running:** there are two separate doorways, and the trace can't open. Whistling still works. Anyone looking at the sill sees the gap. Putting it back is Machinery at 12 if someone has held the chain this exchange, and 18 if nobody has. A miss costs the exchange, and they can try again. **If the guide is out of its groove when the drive stops, the floors come apart at that moment.** Warn whoever is about to stop it: "As your hand goes to the lever, Tomas's voice almost disappears." Then let them choose.
+- **Taken out while the drive is stopped:** the two floors come apart for good. The chain drops and hangs still. **Anyone on the other side is stranded**, and a rope tied to them is cut clean through. Once Tomas is out, this is the clean way to end it.
+
+### Who notices?
+
+The first time someone tries the trace, whether it works or not, turn over a World card privately and read its **Notice** line. Do the same the first time someone moves the guide. Apply it if it makes sense. If moving the guide pulls the floors apart, whatever noticed has seen that much and can see nothing more. Don't draw for whistling, for looking or for doing the same thing again.
+
+## Ways to save Tomas
+
+Any of these works. So does a good idea that isn't here. Nobody needs to know any magic for four of them. Tell the player the target, success, extra and miss before they roll.
+
+### 1. Whistle and pull
+
+One person whistles, and another takes his hand and pulls. **Athletics at 18.**
+
+- **+3** if the dock line, or a rope of the characters' own, has been made fast to the winch or a ring beforehand, or if someone helps. One bonus, however much help there is.
+- **Success:** Tomas is on the quay.
+- **Extra:** the rescuer gets him well clear, one area away, in the same action.
+- **Miss:** his hand slips off. He's alive and unhurt. Someone has to whistle again, and the next try needs a change: another person pulling, the line made fast, or a better place to stand.
+
+### 2. Open the doorway
+
+Someone makes the trace, somebody stops the drive, and the guide stays where it is. The order doesn't matter. Then anyone at the river door on the loading floor spends an action to walk in and bring Tomas out. **No roll.** The chain can't stop them. It all counts as one action, and it can happen in the same exchange as the trace if the players act in that order. This stops being possible when the floor is lost.
+
+### 3. Tie him on
+
+Whistle, and use an action to put the dock line in his hand. No roll. He ties it around his chest. When the hand goes, the rope runs down to the reflection and stops there, still pulled tight. In a later exchange, whistle again, and someone turns the winch. **Machinery or Athletics at 12.**
+
+- **Success:** Tomas is on the quay.
+- **Extra:** he comes up fast, and whoever turned the winch can move one area with him.
+- **Miss:** the rope jams on the stone. He is still tied on. Whistle again next exchange and try again, because someone has freed the rope.
+
+### 4. Get enough people
+
+Tie him on as above. When he's whistled for again, **four or more grown people on the rope pull him out without a roll.** The men from the next wharf count. So do Walter once his family is safe, Lane if somebody has reached an agreement with him, and any players who use their action to haul. Marta can't haul while she's whistling. The cost is that a crowd has now seen it, and the company will hear about it by morning.
+
+### 5. Make the place safe first
+
+Get Walter to cut the power before anyone goes near the river door, or stop the drive in the first exchange. Move the family out. When the drive has stopped and there's no fire, pulling Tomas out by hand is **12**, and they can whistle for him as often as they like. If somebody holds the chain as well, a practiced trace needs no roll.
+
+### Stopping the drive
+
+| Way | What it takes |
+|---|---|
+| Past the chain to the lever | 18, using Athletics, Stealth or Machinery. **+3** if someone has spent an action watching the swing, or Walter has described it. **Success:** you're past and you pull the lever in the same action, if you know which one it is. **Extra:** you can do one more simple thing at the river end, such as make the dock line fast. **Miss:** the chain drives you back where you started, and the exchange is gone. Try again on its next swing. |
+| Through the side door | Lane's key. No roll. A character with Burglary can open the lock at 18, and a miss costs the exchange. |
+| The main power switch | Walter's agreement and his key, or Burglary at 18 on the cabinet. A miss costs the exchange. The lights go out as well. |
+| Send Walter | He'll pull the main switch when he comes back from settling his family, if smoke hasn't filled the office. |
+
+## If it comes to a fight
+
+**Holding the chain.** Fighting, Athletics or Machinery at 18. **Success:** the chain does nothing this exchange, and nobody needs a roll to get past it. **Extra:** the same next exchange. **Miss:** it throws you out of the doorway, unhurt. Tying it up or cutting it counts as holding it. The motion then carries on with the next loose chain on the rail.
+
+**Lane.** Attacks on him are at 18, or at 12 if he doesn't know you're there. He hits for minor harm. His first aim is to get away. Snatching the ledger from someone is his threat for the exchange. Announce it, let the players act, then roll his +5 at 18. If nobody has the ledger and nobody is trying to stop him, he simply takes it. When he runs, stopping him is one roll at 18, whether the player calls it a block, a grab or a trip. On a success he stays where he is. Offer the player this extra: the ledger comes out of his hands. Hitting him to hurt him is a different action, and it doesn't stop him unless he gives up or is out. Make sure the player knows that before they choose. A player who is close enough to slam a door or pull a rope tight across the quay can counter his Resolve.
+
+If he is grabbed and doesn't have the ledger, he puts his hands up and offers the key. If someone hits him before he has spoken, he says, "I came here to buy a book."
+
+**After a fight,** Bernice, Walter and Marta will have seen who started it. If it was the characters, Walter becomes suspicious, and winning him over needs the roll.
+
+| | Line |
+|---|---|
+| **Lane** | +5, 2 Resolve, one threat, minor harm. Gives up after one serious harm, or when cornered without the ledger. |
+| **Echo** | +3, no Resolve, one threat at the river door, minor harm and a shove. Can't be beaten. |
+| **Walter, Bernice, Marta, a man from the wharf** | +2, no Resolve, minor harm. Out after one serious or two minor. |
+
+## What if they…
+
+**Split up.** Good, there's plenty to do. Go through the exchange place by place. People only know what they can see or hear, or what someone runs to tell them. Shouting carries between the floor and the quay.
+
+**Leave.** If they walk away for the night before the danger starts, the fire comes at about eight. The neighbors get the family out, Walter is burned, and the doorway goes with the building. Marta comes to find them in the morning. If they leave during the danger, finish the clock and tell them what happened. Anything they learned or took is still theirs.
+
+**Side with the courier.** He is glad of it. The key is theirs, and it gets them to the drive without passing the chain. They've given away the best evidence, so the company can say Tomas went home. The carbon copy still exists if anyone looks. Walter and Marta won't be pleased if they find out.
+
+**Never find any magic.** They don't need it. They have a hand, a rope and a winch. Let them decide for themselves what they saw.
+
+**Take the guide out too early.** Give the warning about Tomas's voice. If they go on, do exactly what the section on the guide says. Don't quietly undo it.
+
+**Burn the place down.** If someone lights the straw, start the clock at exchange 2, straight after they do it. Everything else is the same. Walter and Lane both saw them, and arson is a serious crime.
+
+**All get hurt.** Nobody has to be left behind. The wharf men will pull people off the quay. If everyone is out, move to the pavement across the street half an hour later, and tell them how the clock ran out.
+
+**Go through the open doorway and stay to look.** They find a silent copy of the floor, with no river outside and no dust. They can carry back one small thing. Remind them what the guide is holding up.
+
+**Call the police.** Two officers come in half an hour, when it's all over. They'd like to know why the characters are on company property. The ledger answers that.
+
+**Try something you didn't expect.** Ask what they hope will happen. If it's sensible, let it work. If you're unsure, use 18. Check it against the tables above if it touches the doorway, write down your answer and stay with it.
+
+## How it can end
+
+End when Tomas is out or out of reach and nobody is in immediate danger.
+
+- **Tomas comes home.** Marta hits him on the arm and then won't let go of him. He says it felt like ten minutes. He'd like to know who ate his supper.
+- **Tomas comes home and the building burns.** Walter's family is on the pavement with whatever they carried. They need somewhere to sleep tonight, and he hasn't got a job.
+- **Everyone gets out except Tomas.** He's alive, and the characters know it. Marta will ask them to say it plainly. This doorway is finished. The field note was written by somebody who had seen more than one. That is a lead for another evening, and it's no promise that he can be reached.
+- **They never learn where he went.** Tell them only what their characters know. Marta keeps his coat.
+- **The company's books.** With the ledger or a copy, they can prove Tomas was working at six and that goods have been moving under a false name. Without either, it's their word against the company's.
+- **They turn the case down.** That's allowed. Marta thanks them and goes in alone.
+
+Before you finish, decide where the guide is. If it's still in its groove and the building is standing, the doorway is still open.
+
+## Wrapping up
+
+This is the end of a section. Use [section 6 of the rules](../rules/rules.md#6-sections-and-getting-better).
+
+1. Go round the table. Ask each player what changed for their character and what it cost.
+2. Go back to the promises they made to Marta. Were they kept?
+3. Everyone gains **2 Resolve**. Anyone who learned something that mattered by risking or losing something gains **1 more**. Failing to reach Tomas can earn it.
+4. Treat injuries. Serious harm that was treated goes away now. Grievous harm that was treated becomes serious.
+5. Anyone who wants to can buy one improvement, and players can trade cards one for one.
+6. If you like, turn over a World card and read its **Later** line. Use it for something the warehouse, the family or the company does next.
+7. Fill in the last lines of the [reference page](warehouse-reference.md), so you can start from there next time.
+
+Before people leave, give them the [questionnaire](../feedback/questionnaire.md).

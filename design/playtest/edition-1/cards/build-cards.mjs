@@ -52,7 +52,7 @@ const agency = [
   ['Just What I Needed', 'Story', 'Any time', 'you', 'You have an ordinary object with you that you could reasonably be carrying. Not a weapon or something rare.'],
   ['I Know This Place', 'Story', 'Any time', 'you', 'You have been here before. Say why, and name one ordinary thing you remember that is true.'],
   ['A Face in the Crowd', 'Story', 'Any time', 'you', 'There are people around, and you vanish among them. Nobody finds you until you do something noticeable.'],
-  ['Word Gets Around', 'Story', 'Any time', 'you', 'Name someone who would have heard something. The GM tells you one rumour they know. It may be wrong.'],
+  ['Word Gets Around', 'Story', 'Any time', 'you', 'Name someone who would have heard something. The GM tells you one rumor they know. It may be wrong.'],
   ['Remember What You Owe', 'Story', 'Any time', 'you', 'Remind someone of a debt or promise already part of the story. They take it seriously. What they do is up to them.'],
   ['A Moment of Clarity', 'Knowledge', 'Any time', 'you', 'The GM points out a connection between two things you already know.'],
   ['Something Isn’t Right', 'Knowledge', 'Any time', 'you', 'Ask what is wrong with this scene. The GM names one thing you can see that doesn’t fit, or tells you there’s nothing.'],

@@ -50,7 +50,7 @@ Write each one on a single line. You need their rating, what they hit with, what
 
 **Fights should be about something.** Decide what the other side wants. Most fights end when somebody gets it, loses it or decides it isn't worth it. Before the first exchange, make sure the players can see at least one way to get out and one way to succeed other than beating everyone.
 
-**Things that can't be beaten.** Some beings have no line. Say so before anyone commits: "You realise bullets will mean nothing to it." Then say what can be done, such as hide, bargain, close the door or give it back what was taken.
+**Things that can't be beaten.** Some beings have no line. Say so before anyone commits: "You realize bullets will mean nothing to it." Then say what can be done, such as hide, bargain, close the door or give it back what was taken.
 
 ## Running an exchange
 
@@ -60,7 +60,11 @@ Write each one on a single line. You need their rating, what they hit with, what
 4. Roll the threats that are left, at 18 (12 if the target can't defend themselves, one step harder for cover).
 5. Move the danger forward: fire spreads, the car pulls away.
 
-Split a threat evenly among the players unless the opponent has a reason not to. If several opponents go for one person, say so first.
+**Threats that aren't harm.** Some threats are things like grabbing the ledger or driving away. If nobody acts to stop it, it happens without a roll. A player who tries to stop it rolls once at 18, whether they call it a block, a grab or a tackle.
+
+**Fire, water and falling things.** Announce them like any other threat. If a player stays after you have warned them exactly what is coming, it does serious harm without a roll. If they are trying to get clear, they roll to escape.
+
+Split threats evenly among the players unless an opponent has a reason not to. If several opponents go for one person, say so first.
 
 **Surprise.** If the players surprise the enemy, there are no threats in the first exchange, and attacks are at 12. If the enemy surprises the players, the threats of the first exchange are already under way.
 
@@ -91,7 +95,7 @@ Before a working appears in play, write six lines and don't change them:
 | **Who can notice** | People, and other things |
 | **What people get wrong** | Any difference between the notes and the truth |
 
-- **All the needs are met and they've practised it:** it works. Under pressure, 18.
+- **All the needs are met and they've practiced it:** it works. Under pressure, 18.
 - **They've only read about it:** 18, or 25 under pressure.
 - **Something is missing:** no roll. Describe exactly what happens. Never say "it fails because".
 - **They missed:** the cost you named. The needs may still be met, so they can try again once something changes.

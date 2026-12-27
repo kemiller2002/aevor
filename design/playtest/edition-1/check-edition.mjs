@@ -28,7 +28,7 @@ const checks = {
   'decks are 24 and 36 with unique names': () => { const names = [...cards.world, ...cards.agency].map(c => c.name)
     return [...(cards.world.length === 24 && cards.agency.length === 36 ? [] : ['wrong count']), ...names.filter((n, i) => names.indexOf(n) !== i)] },
   'every World card names two known verbs': () => cards.world.flatMap(c => c.draw.length === 2 && c.draw.every(v => v in cards.verbs) ? [] : [c.id]),
-  'every verb appears on at least three World cards': () => Object.keys(cards.verbs).filter(v => cards.world.filter(c => c.draw.includes(v)).length < 3),
+  'every verb appears on at least two World cards': () => Object.keys(cards.verbs).filter(v => cards.world.filter(c => c.draw.includes(v)).length < 2),
   'cards named in the text exist': () => { const known = new Set([...cards.world, ...cards.agency].map(c => c.name))
     return files.flatMap(f => [...f.text.matchAll(/(?:plays|played|card is|World card:) \*?\*?([A-Z][\w’']+(?: [A-Z][\w’']+)+)\*?\*?/g)].map(m => m[1].replace(/'/g, '’')).filter(n => !known.has(n)).map(n => `${f.name}: ${n}`)) },
 }

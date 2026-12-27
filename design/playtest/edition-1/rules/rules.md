@@ -42,7 +42,7 @@ Before you roll, the GM tells you three things: the **target**, what you get if 
 | +5 | You are a specialist |
 | +8 | You are among the best alive. Nobody starts here. |
 
-Some things can't be attempted without training, such as surgery or flying an aeroplane. The GM will say so.
+Some things can't be attempted without training, such as surgery or flying an airplane. The GM will say so.
 
 ### Help, preparation and difficulty
 
@@ -64,7 +64,7 @@ Important opponents have Resolve too, and use it in the same ways. The GM tells 
 
 ### Extras
 
-**Every full 10 points above the target earns one extra.** A total of 28 against a target of 18 earns one. A total of 38 earns two.
+**Every full 10 points above the target earns one extra.** A total of 28 against a target of 18 earns one. A total of 38 earns two. The first is the one that was named. For any more, choose from faster, quieter, further, safer or one more useful fact. When you are hurting someone, each one raises the harm.
 
 You may name the extra you want before rolling: faster, quieter, further, one more useful fact, something in your other hand. If you don't, the GM names the natural one when they give you the target. Either way it is settled before the dice are rolled. An extra can't do the impossible or something unrelated.
 
@@ -203,7 +203,7 @@ A **section** is one meaningful part of the story, often one to three evenings. 
 
 1. **Gain Resolve.** Everyone gets **2**. Take **1 more** if your character learned something that mattered by risking or losing something. A costly failure counts.
 2. **Keep what you didn't spend.** There is no refill and no limit.
-3. **Improve, if you want to.** The improvement has to make sense: you practised, had a teacher or did it under pressure.
+3. **Improve, if you want to.** The improvement has to make sense: you practiced, had a teacher or did it under pressure.
 4. **Heal and trade cards.**
 
 | Improvement | Cost |
@@ -226,13 +226,13 @@ To do one, you need all three of these:
 - **What it needs.** Particular things, words, sounds or people.
 - **The right conditions.** Often a place. Sometimes a time or a connection.
 
-If you have **practised** the working, everything is in place and nobody is interfering, it simply works. If you are under pressure or improvising, roll at 18. If you have only **read** about it, you always roll: 18 in calm conditions, 25 under pressure. Add your rating for that working, or your Occult rating if you don't have one.
+If you have **practiced** the working, everything is in place and nobody is interfering, it simply works. If you are under pressure or improvising, roll at 18. If you have only **read** about it, you always roll: 18 in calm conditions, 25 under pressure. Add your rating for that working or your Occult rating, whichever is higher.
 
 If something is missing, no roll will help. The GM tells you what you see happen, which may be nothing. You might not know why.
 
 When a working that used to work stops working, there is always a reason, and you can find it.
 
-**Practising magic gets noticed.** People may notice, and so may other things. What you find is not always what somebody wrote down, so keep notes: what you did, what happened and what you *think* it means.
+**Practicing magic gets noticed.** People may notice, and so may other things. What you find is not always what somebody wrote down, so keep notes: what you did, what happened and what you *think* it means.
 
 To make a working dependable, buy it as something new at +2. You can't buy one you've never seen done or tried yourself.
 

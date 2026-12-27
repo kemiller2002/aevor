@@ -32,7 +32,7 @@ You have +0 in everything else an ordinary adult might try. You can use this lis
 | **Fighting** | fists, knives, clubs, holding on to someone |
 | **Investigation** | search a place, find records, notice what doesn't fit |
 | **Machinery** | engines, electrics, clocks, anything with moving parts |
-| **Medicine** | treat injuries, recognise poison, examine a body |
+| **Medicine** | treat injuries, recognize poison, examine a body |
 | **Occult** | old books, symbols, workings, what people claim to have seen |
 | **Persuasion** | bargain, reassure, charm, ask the right question |
 | **Scholarship** | history, languages, law, science. Name your field. |
@@ -64,7 +64,7 @@ Write one thing you want that isn't about the adventure. Write one thing you'd f
 
 ## 6. Do you know any magic?
 
-Probably not. Most people don't. If you'd like to, use one of your +2 choices for **one working** you have practised. Choose one from [the magic pages](../rules/magic-for-players.md) or make one up with the GM. Decide who taught you.
+Probably not. Most people don't. If you'd like to, use one of your +2 choices for **one working** you have practiced. Choose one from [the magic pages](../rules/magic-for-players.md) or make one up with the GM. Decide who taught you.
 
 ## 7. Start
 
