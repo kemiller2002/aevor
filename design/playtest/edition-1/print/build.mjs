@@ -21,6 +21,8 @@ export const build = async ({ paper = 'letter', out = join(printDir, 'out'), bro
   if (pdf) await Promise.all(pages.map(async p => {
     const tab = await browser.newPage()
     await tab.goto(pathToFileURL(join(out, `${p.file}.html`)).href)
+    // A PDF travels alone, so links to neighboring files keep their words and lose the link.
+    await tab.$$eval('a[href]', links => links.filter(a => a.protocol === 'file:' && !a.getAttribute('href').startsWith('#')).forEach(a => a.removeAttribute('href')))
     await tab.evaluate(() => document.fonts.ready)
     await tab.pdf({ path: join(out, `${p.file}.pdf`), preferCSSPageSize: true, printBackground: true, tagged: true, outline: p.kind === 'document' })
     await tab.close()

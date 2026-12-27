@@ -20,7 +20,7 @@ First the GM decides which of these it is:
 - **It can't work.** Something necessary is missing. No roll and no Resolve can supply it. The GM tells you what your character can see is missing, and you try something else.
 - **It could go either way, and it matters.** Roll.
 
-Before you roll, the GM tells you three things: the **target**, what you get if you succeed and what happens if you miss. These don't change once dice are rolled. You can still change your mind at this point.
+Before you roll, the GM tells you four things: the **target**, what you get if you succeed, what an extra would add and what happens if you miss. These don't change once dice are rolled. You can still change your mind at this point.
 
 | Target | For |
 |---|---|
@@ -167,7 +167,7 @@ There are two decks. Shuffle them separately.
 The GM turns over one World card each exchange, or one for each scene when nobody is in danger. It affects everyone, including your opponents.
 
 - **Everyone:** a kind of action that gets **+3** while the card is showing. You can have this as well as +3 for help, but only one World bonus per action.
-- **Draw:** two kinds of result. The first time you succeed on a roll that does either one while this card is showing, take an Agency card. This is about what you set out to do, so an ordinary attack counts as Assault and nothing else.
+- **Draw:** two kinds of result. The first time you succeed on a roll that does either one while this card is showing, take an Agency card. Each player can do this once for each World card. It is about what you set out to do, so an ordinary attack counts as Assault and nothing else.
 
 The kinds of result are: **Assault**, hurt or overpower someone; **Deceive**, fool someone; **Discover**, find out something new; **Exploit**, use a weakness or an opening; **Maneuver**, get into or out of a place or position; **Manipulate**, change how an object, a machine or a working behaves; **Pressure**, make someone act or back down; **Protect**, stop harm from happening; **Recover**, get something or someone back, or treat harm; **Support**, make someone else’s action succeed or win their trust.
 

@@ -23,7 +23,7 @@ Tell whoever gets Handout B one more thing: "You have done this before," or "You
 >
 > I heard Tomas behind the river door. He said my name. He sounded close.
 >
-> I whistled ours. Low then high, two times. I taught him that when he was five, so he could always find me. He whistled it back.
+> I whistled ours. Low, high, low, high. I taught him that when he was five, so he could always find me. He whistled it back.
 >
 > Then the men slid the door open and there was nobody there. The chain was moving.
 >
@@ -78,5 +78,31 @@ Tell whoever gets Handout B one more thing: "You have done this before," or "You
 > **RIVER DOOR.** Keep iron guide in sill when door is in use.
 >
 > *Belt slipping again. Told them Tuesday. W.*
+
+---
+
+## Handout E: The warehouse from outside
+
+*For the whole table, at the start.*
+
+```
+                 STREET
+   gate              fire alarm box     next wharf ->
+     |                      |
+ front door             side path
+     |                      |
+   OFFICE  (rooms above,    |
+     |      one lit window) |
+     |                      |
+  LOADING FLOOR             |
+     |                      |
+ river door                 |
+     |                      |
+    QUAY -------------------+
+     |
+   RIVER
+```
+
+Each name in capitals is one area. You can move to the next one and still do something.
 
 ---

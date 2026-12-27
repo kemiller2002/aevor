@@ -8,7 +8,7 @@ A warehouse worker named Tomas disappeared from a loading floor by the river an 
 
 These things are true from the start:
 
-- **Tomas can hear the whistle.** When someone gives his signal twice, he reaches for it, and his hand comes through.
+- **Tomas can hear the whistle.** When someone whistles his family's call, he reaches for it, and his hand comes through.
 - **A fire is about to start.** The belt that drives the loading machinery is slipping and getting hot. It will set light to the packing straw under it unless somebody stops it.
 - **A family is upstairs.** The caretaker, Walter, lives above the office with his wife, her mother and two children.
 - **A courier wants the ledger.** The office ledger proves the company has been moving goods under false names. A man calling himself Mr. Lane has been sent to collect it. He knows nothing about the second floor.
@@ -45,7 +45,7 @@ That adds up to 1 hour 45 minutes and leaves some slack. If the players prevent 
 ## Before the players arrive
 
 1. Read this document once. Read [the rules of play](../rules/rules.md), sections 1 to 5, if you haven't.
-2. Copy the map onto a sheet of paper, leaving off everything in brackets.
+2. Look at the map below. The players get their own copy, Handout E, which leaves out the secrets.
 3. Shuffle the two decks separately.
 4. Decide who gets the [researcher's field note](warehouse-handouts.md#handout-b-the-researchers-field-note). It describes a working called the **matching threshold trace**. Give the note to a character who knows that working, such as the ready-made character Theodora Kallas, and tell them they have done it before. If there isn't one, give it to a character with an Occult rating, who has only read about it. If there isn't one of those either, put it in the dispatch box on the quay.
 5. Six of the ready-made characters have a line headed "tonight" that ties them to this case. If you're using them, read those lines. Samuel Coles heard Tomas too, Wojtek Nowicki already knows this drive, and Cora Whitfield's letter persuades Walter to let her read the ledger.
@@ -63,7 +63,7 @@ Then read this aloud.
 >
 > "I heard him," she says. "I was on the quay with his supper. I heard him call through the loading door, right there on the other side. I stood there while they slid it open. There was nobody." She looks at each of you. "They told me he must have gone home. His coat is still on the hook. And they gave me his pay, in this." She shows you an envelope. Somebody has written on it: *Quit, October 6.* That was yesterday.
 
-Turn over the first World card and read its top two lines aloud. Use it until the danger starts. Then ask, "What do you do?" If nobody has an idea, tell them what they can see: a woman hurrying toward the gate with a ring of keys, a light in the upstairs window, and a path down the side of the building to the river.
+Give everyone Handout A, which is Marta's account, and Handout E, the map. Turn over the first World card and read its top two lines aloud. Use it until the danger starts. Then ask, "What do you do?" If nobody has an idea, tell them what they can see: a woman hurrying toward the gate with a ring of keys, a light in the upstairs window, and a path down the side of the building to the river.
 
 Marta will stay with the characters, or wait on the quay, whichever they ask. She won't go home.
 
@@ -114,7 +114,7 @@ The front door is locked. Walter can open it, and so can Bernice's key. Before t
 
 - **The ledger** is on the shelf behind the counter. Give the players Handout C when they open it.
 - **Tomas's coat** is on its hook, with his streetcar fare in the pocket.
-- **The main power switch** is in an iron cabinet behind the counter. Walter has the key. Pulling the switch stops the drive and turns out every light in the building, upstairs as well, so if it wasn't Walter who pulled it he comes down to find out who did. After that, anything that needs good light is one step harder for someone without a lamp or flashlight.
+- **The main power switch** is in an iron cabinet behind the counter. A card is fixed to the door. Give Handout D to anyone who looks at it. Walter has the key. Pulling the switch stops the drive and turns out every light in the building, upstairs as well, so if it wasn't Walter who pulled it he comes down to find out who did. After that, anything that needs good light is one step harder for someone without a lamp or flashlight.
 
 ### Upstairs
 
@@ -124,7 +124,7 @@ Two warm rooms over the office. Ruth is putting the children to bed. Her mother 
 
 A long room with crates on both sides and loose packing straw along the wall. The drive is at the river end: a humming motor, a wide rubber belt and a stop lever. The river door is just beyond it. The chain swings across the space between the crates and the river end, so anyone who comes in from the office has to get past it to reach the lever. So does anyone who comes in from the quay. **The side door opens right beside the lever, clear of the chain.**
 
-**The danger starts the first time anyone does one of these things: steps onto the loading floor by any door, gives Tomas's signal twice or touches the chain or the guide.** Read the passage below aloud and start the exchanges. If they are on the quay, they see all of it through the river door. If the signal is what started it, Tomas's hand is there for the whole of exchange 1.
+**The danger starts the first time anyone does one of these things: steps onto the loading floor by any door, whistles the family call or touches the chain or the guide.** Read the passage below aloud and start the exchanges. If they are on the quay, they see all of it through the river door. If the call is what started it, Tomas's hand is there for the whole of exchange 1.
 
 If the drive has already stopped, read the [passage for a quiet floor](#if-there-is-no-fire) instead.
 
@@ -139,10 +139,10 @@ An "extra" is what a player gets for every full 10 over the target. Tell them wh
 ### Marta, Tomas's sister
 
 - **Wants:** her brother back, and the truth if she can't have him.
-- **Knows:** she heard him, and he answered. She taught him the signal when they were children: two notes, low then high, given twice. She knows a family lives upstairs, because the children waved to her.
-- **If left alone:** she goes to the quay and calls his name. She won't give the signal again until somebody is there to help.
+- **Knows:** she heard him, and he answered. She taught him the signal when they were children: four notes, low, high, low, high. This text calls it **the call**. She knows a family lives upstairs, because the children waved to her.
+- **If left alone:** she goes to the quay and calls his name. She won't whistle the call again until somebody is there to help.
 - **How to win her over:** she is already on your side. If she thinks you're hiding bad news, she'll ask you straight out.
-- **At the table:** once she has been asked, **Marta can whistle once each exchange, and it doesn't use up a player's action.** She does it at whatever moment the players choose. Anyone who has heard her can copy the signal by mouth. That takes their action.
+- **At the table:** once she has been asked, **Marta can whistle the call once each exchange, and it doesn't use up a player's action.** She does it at whatever moment the players choose. Anyone who has heard her can copy the call by mouth. That takes their action.
 - **Line:** ordinary, +2, no Resolve. She doesn't fight.
 
 ### Bernice, who cleans the office
@@ -191,7 +191,7 @@ Give a fact to anyone who looks in the right place or asks the right person. No 
 | Fact | Where it can be found |
 |---|---|
 | Tomas is alive | Marta heard him. Bernice heard him. Call his name at the river door and he answers. |
-| Two calls of the signal bring him to the door | Marta. Bernice. Trying it. |
+| The call brings him to the door | Marta. Bernice. Trying it. |
 | There's a second doorway | The extra marks in the reflection. The field note. The hand itself. |
 | The belt will start a fire | The smell and the smoke. Walter. A mechanic who hears it from outside. |
 | How to stop the drive | Walter. A worn sign on the lever that says STOP. Anyone with Machinery knows on sight. |
@@ -236,7 +236,7 @@ Use the exchanges as a clock. Tick one box at the end of each. **Read the warnin
 
 ### If there is no fire
 
-This is a good result. The players found out what was wrong and prevented it. **Don't start another fire or invent a new deadline.** It makes a shorter evening, and there is still plenty that needs doing. When they first step onto the floor or give the signal, read this instead of the other passage.
+This is a good result. The players found out what was wrong and prevented it. **Don't start another fire or invent a new deadline.** It makes a shorter evening, and there is still plenty that needs doing. When they first step onto the floor or whistle the call, read this instead of the other passage.
 
 > It's dark, and very quiet now that the machine has stopped. You can smell hot rubber. Somewhere ahead of you a chain rattles, stops as if someone had caught it, and rattles back. It crosses the river doorway, and there's nobody on the end of it. From just beyond it, close enough to touch, a man says, "Marta?"
 
@@ -305,7 +305,7 @@ If all three things are in place, say:
 
 ### Whistling
 
-If someone calls his name or gives the signal once, Tomas answers, and nothing else happens. If they give the signal twice, he reaches through. Both calls together are one action, and it needs no roll. Tell the players at once: **"There's a hand. It'll be there until the end of this exchange."**
+If someone shouts his name or whistles only half the call, Tomas answers, and nothing else happens. If they whistle the whole call, he reaches through. That is one action, and it needs no roll. (Marta whistled it at six and he answered, but nobody was looking at the water.) Tell the players at once: **"There's a hand. It'll be there until the end of this exchange."**
 
 > Look at the water, where the doorway is reflected. A man's hand comes up out of the reflection and takes hold of the stone edge of the quay. His sleeve is dry.
 
@@ -402,6 +402,16 @@ If he is grabbed and doesn't have the ledger, he puts his hands up and offers th
 **Go through the open doorway and stay to look.** They find a silent copy of the floor, with no river outside and no dust. They can carry back one small thing. Remind them what the guide is holding up.
 
 **Call the police.** Two officers come in half an hour, when it's all over. They'd like to know why the characters are on company property. The ledger answers that.
+
+**Whistle the call before they've met anyone.** Let it happen. Pulling Tomas out this early is a good rescue, and there is still a fire starting under a family. Point at the lit window and the child's laugh, and have Walter shout from it.
+
+**Jump in the river.** It's only cold water, and Tomas isn't in it. They lose the exchange and climb out by the quay.
+
+**Search Lane's car.** It's a hired car with a road map and today's newspaper. He sees them do it.
+
+**Tie Lane up.** Once he's beaten or has given up, they can. He offers them the key and the truth about who hired him.
+
+**Stay in the doorway when it closes.** You have warned them twice by then. Anyone still inside is with Tomas, alive, and out of reach. Use the ending for that.
 
 **Try something you didn't expect.** Ask what they hope will happen. If it's sensible, let it work. If you're unsure, use 18. Check it against the tables above if it touches the doorway, write down your answer and stay with it.
 
