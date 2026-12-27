@@ -1,0 +1,22 @@
+4000 trials, seed 1927. Columns: enemy rounds faced, won, someone grievous, someone dying, Resolve spent
+brawl, 4 thugs with clubs                    18   0.3  100    1    0   3.5
+brawl, 4 thugs with clubs                    16   0.3  100    2    0   2.9
+brawl, 4 thugs with clubs                    15   0.3  100    2    0   2.6
+eight thugs                                  18   1.2  100   16    0   5.9
+eight thugs                                  16   1.1  100   18    0   5.1
+eight thugs                                  15   1.1  100   19    0   4.7
+named courier (+5, 2 Resolve) and 2 thugs    18   1.1  100   17    0   4.7
+named courier (+5, 2 Resolve) and 2 thugs    16   1.0  100   17    0   3.9
+named courier (+5, 2 Resolve) and 2 thugs    15   1.0  100   18    0   3.6
+three named duellists (+5, 1 Resolve)        18   2.0  100   23    0   6.0
+three named duellists (+5, 1 Resolve)        16   1.9  100   24    0   5.3
+three named duellists (+5, 1 Resolve)        15   1.8  100   25    0   4.9
+great foe: hide, 2 threats, 4 Resolve        18   4.3   93   49    9   7.6
+great foe: hide, 2 threats, 4 Resolve        16   4.0   96   49    7   7.1
+great foe: hide, 2 threats, 4 Resolve        15   3.8   96   48    6   6.7
+no combat specialist, 4 thugs                18   0.6  100    3    0   4.6
+no combat specialist, 4 thugs                16   0.6  100    3    0   4.0
+no combat specialist, 4 thugs                15   0.6  100    4    0   3.6
+party with no Resolve, 4 thugs               18   2.2  100   25   15   0.0
+party with no Resolve, 4 thugs               16   1.7  100   21   14   0.0
+party with no Resolve, 4 thugs               15   1.5  100   21   13   0.0

@@ -1,0 +1,5 @@
+10 rolls an evening, each under a different World card; average success 49%
+fighter       a success draws 18% of the time; cards drawn in an evening: average 0.90, none 39%
+investigator  a success draws 28% of the time; cards drawn in an evening: average 1.37, none 23%
+rescuer       a success draws 20% of the time; cards drawn in an evening: average 1.00, none 35%
+talker        a success draws 23% of the time; cards drawn in an evening: average 1.15, none 29%

@@ -40,7 +40,7 @@ const exchange = (rng, rules, sc, state) => {
     const p = st.party[i], foe = up(st.foes)[0]
     if (!foe) return st
     const budget = sc.spend === 'free' ? p.resolve : sc.spend === 'keep1' ? Math.max(0, p.resolve - 1) : 0
-    const target = foe.cover ? 25 : foe.target ?? 18
+    const target = foe.cover ? 25 : foe.target ?? sc.usual ?? 18
     const { total, spent } = act(rng, { rating: p.fight, target, budget, cap: rules.cap })
     const party = patch(st.party, p, { resolve: p.resolve - spent, spent: p.spent + spent })
     if (total < target) return { ...st, party }
@@ -72,11 +72,11 @@ const exchange = (rng, rules, sc, state) => {
     const victimIdx = st.party.indexOf(alive[sc.focus ? 0 : (n + st.round) % alive.length])
     const blockerIdx = rules.block === 'none' ? undefined : blocksLeft.shift()
     const blocker = blockerIdx === undefined ? null : st.party[blockerIdx]
-    const guard = blocker && !blocker.down ? act(rng, { rating: blocker.fight, target: 18, budget: sc.spend === 'none' ? 0 : blocker.resolve, cap: rules.cap }) : null
+    const guard = blocker && !blocker.down ? act(rng, { rating: blocker.fight, target: sc.usual ?? 18, budget: sc.spend === 'none' ? 0 : blocker.resolve, cap: rules.cap }) : null
     const party1 = guard ? patch(st.party, blocker, { resolve: blocker.resolve - guard.spent, spent: blocker.spent + guard.spent }) : st.party
     const st1 = { ...st, party: party1, attacks: st.attacks + 1 }
-    if (guard && guard.total >= 18) return st1
-    const target = sc.cover ? 25 : 18
+    if (guard && guard.total >= (sc.usual ?? 18)) return st1
+    const target = sc.cover ? 25 : sc.usual ?? 18
     const hit = guard && rules.block === 'replace' ? { total: target + 5, spent: 0 }
       : act(rng, { rating: foe.fight, target, budget: foe.resolve, cap: 1 })
     const foes = patch(st1.foes, st1.foes[state.foes.length === 1 ? 0 : st1.foes.indexOf(foe)], { resolve: foe.resolve - hit.spent })

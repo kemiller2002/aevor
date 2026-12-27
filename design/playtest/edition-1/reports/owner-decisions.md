@@ -87,8 +87,14 @@ You have decided these and PE1 follows them: one d20, keep rolling on 15 or high
 | 16 | 30% | 35% | 50% | 65% |
 | 15 | 30% | 40% | 55% | 70% |
 
-- **For and against (d):** every step in rating is worth something, help is worth something to everyone, and fewer turns are wasted. It changes your tentative ladder, opponents hit more often too, and all the fight results would need to be run again.
+- **For and against (d):** every step in rating is worth something, help is worth something to everyone, and fewer turns are wasted. It changes your tentative ladder. Opponents hit more often too, but the fights come out almost the same: with seven fights rerun at 15, wins and serious outcomes moved by 4 points or less, and groups with Resolve spent about a fifth less against people and an eighth less against a great opponent.
 - **Recommendation:** keep (a) for the starting ratings. **I also recommend trying 15 as the usual target** in one of the first two groups, because both the red team and the simulated new players picked this out as the weakest part of the numbers. **Confidence:** moderate. **Temporary ruling:** 18 in use, with GMs told to use 12 when ordinary competence should count.
+
+### PE1-13. How fast Agency cards arrive
+- **Problem:** drawing depends on a success matching the World card. In a simulated evening of ten rolls, a player draws about one card on average. Between 23% and 39% draw none, and fighters draw least.
+- **Options:** (a) Keep it. (b) Everyone also draws one card when the danger starts. (c) Any successful roll with an extra draws a card.
+- **For and against:** (a) makes cards precious, and may make the deck feel unimportant. (b) is easy to remember and gives everyone something. (c) rewards luck that is already rewarded.
+- **Recommendation:** (a) for the first group, (b) if the questionnaires say people ran out. **Confidence:** low, because the mix of actions is assumed. **Temporary ruling:** in use.
 
 ### PE1-10. Death
 - **Options:** (a) PE1: dying, one full exchange for friends to act, 1 Resolve to hold on, then death. (b) The player always chooses whether the character dies. (c) A dying character dies unless saved at once.

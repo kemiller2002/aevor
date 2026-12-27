@@ -1,0 +1,35 @@
+# Handoff
+
+For whoever carries this on. Branch: `claude/laughing-franklin-jrfn93`. Start with the [readiness report](readiness-report.md).
+
+## Where things are
+
+| Need | File |
+|---|---|
+| The rules everything else must match | [rules.md](../rules/rules.md), [gm-rules.md](../gm/gm-rules.md) |
+| Card source | `cards/build-cards.mjs`, which writes `cards.json` |
+| Character source | `characters/pregens.json` |
+| Print list | `print/manifest.json` |
+| Models | [playtest-edition-1](../../../../research/mechanics/playtest-edition-1/README.md) |
+| Website | `website/`, with notes in [website-notes.md](website-notes.md) |
+
+## When you change a rule
+
+1. Change `rules.md` or `gm-rules.md` first.
+2. Search the edition and `website/pages` for the old wording. The player reference is in `print/src/sheets.mjs`.
+3. Run the four checks listed in the [edition README](../README.md#i-work-on-aevor), then the model tests, then `bash website/build.sh`.
+4. If a number changed, rerun `skirmish.mjs` and `stress.mjs` and update the testing register.
+
+`print/out` is generated and committed. Always rebuild it before a commit. The test fails if it is out of date.
+
+## Not done
+
+- Three or more linked sections with awards, prices and injuries (PE1-08).
+- Examples of a character dying for good, holding someone, a long chase and armor on a player.
+- Walking through the adventure's fourth exchange, the ladder and the winch.
+- A drawn map, card backs and answer lines on the printed questionnaire.
+- Merging this with the Warehouse lead's branch. That waits for PE1-01.
+
+## Rules for working on this
+
+Don't change [aevor-0.1.md](../../aevor-0.1.md) or the W1.2d branch. Don't merge to main, invite anyone or publish an indexable website without the owner's approval. Folio is fetched at a pinned commit and is licensed for noncommercial use. Its owner is Echelon Foundry, so check the license before anything is sold.

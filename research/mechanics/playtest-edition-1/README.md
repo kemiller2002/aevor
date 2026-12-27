@@ -9,6 +9,8 @@ Small, pure JavaScript modules with no dependencies. Run them with Node 22 from 
 | `skirmish.mjs` | Seeded fights: 28 situations under 5 versions of the rules | `node skirmish.mjs [trials]` |
 | `stress.mjs` | Looks for exploits and tests how sensitive the results are | `node stress.mjs [trials]` |
 | `economy.mjs` | Average-value comparison of awards and prices over eight sections | `node economy.mjs` |
+| `usual-target.mjs` | The same fights with 18, 16 or 15 as the usual target | `node usual-target.mjs [trials]` |
+| `deck-flow.mjs` | How many Agency cards players draw in an evening | `node deck-flow.mjs` |
 | `test.mjs` | 18 checks, including hand calculations | `node test.mjs` |
 
 Seed 1927. `skirmish.mjs` uses 5,000 trials for each situation, `stress.mjs` 3,000. At 5,000 trials a figure near 50% is accurate to about 1.4 points either way. Results are saved beside the scripts.

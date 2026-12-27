@@ -13,6 +13,11 @@ Everything here was done by calculation, simulation or AI reading. **No person h
 | T-07 | Rules, cards and adventure under attack | Independent AI red team that read only the play materials first | No P0, 9 P1, 15 P2. Disposition below. | This page |
 | T-08 | Adventure | Four AI walkthroughs with seeded dice | Several text fixes | [walkthroughs](../adventure/walkthroughs.md) |
 | T-09 | Creation | AI use of the player text; legality script | See report | [creation tests](../characters/creation-tests.md) |
+| T-14 | 15 or 16 as the usual target | Seeded, 7 fights, 4,000 trials each | Danger about the same, less Resolve spent. Supports PE1-09 (d). | usual-target-results.txt |
+| T-15 | How often players draw Agency cards | Seeded, 4 assumed mixes of actions, 20,000 evenings each | 0.9 to 1.4 cards an evening | deck-flow-results.txt |
+| T-11 | A new GM using only the GM's materials | Simulated cold read, 13 situations | Nothing stopped them. Four or five small rulings had to be invented. All ten fixes applied. | This row |
+| T-12 | New players using only player materials | Simulated cold read, 12 player types, 5 characters, 10 rules questions | 8 of 10 questions right from memory, 1 half right, 1 unanswered by the text. Its ten fixes applied, with one spoiler hint in Theodora's working softened instead of removed. | This row |
+| T-13 | Printed pages | 14 automated checks on Letter and A4, plus a look at the main pages | All pass | `print/test.mjs` |
 | T-10 | Edition consistency | Script: links, secrets, old rules, decks, named cards | 10 of 10 pass | [check-edition.mjs](../check-edition.mjs) |
 
 ## Fights in brief (T-04 and T-05)
