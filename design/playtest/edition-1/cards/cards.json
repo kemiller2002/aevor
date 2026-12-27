@@ -6,7 +6,7 @@
   "Assault": "hurt or overpower someone",
   "Deceive": "fool someone",
   "Discover": "find out something new",
-  "Exploit": "use a weakness or an opening",
+  "Exploit": "use a weakness or an opening you have already found",
   "Maneuver": "get into or out of a place or position",
   "Manipulate": "change how an object, a machine or a working behaves",
   "Pressure": "make someone act or back down",
@@ -40,7 +40,7 @@
   {
    "id": "W03",
    "name": "Unfinished Business",
-   "everyone": "+3 to dealing directly with an announced threat",
+   "everyone": "+3 to stopping a threat that has just been announced",
    "draw": [
     "Recover",
     "Discover"
@@ -172,7 +172,7 @@
   {
    "id": "W15",
    "name": "New Horizons",
-   "everyone": "+3 to trying a different approach",
+   "everyone": "+3 to trying a way nobody has tried yet, after another way has failed",
    "draw": [
     "Discover",
     "Maneuver"
@@ -196,7 +196,7 @@
    "name": "Broken Rhythm",
    "everyone": "+3 to interrupting someone",
    "draw": [
-    "Pressure",
+    "Assault",
     "Maneuver"
    ],
    "notice": "The working stops as soon as it has done its job.",
@@ -207,7 +207,7 @@
    "name": "A Dangerous Gamble",
    "everyone": "+5 if you accept a worse result if you miss, named before you roll",
    "draw": [
-    "Exploit",
+    "Assault",
     "Manipulate"
    ],
    "notice": "You find out what the working depends on.",
@@ -293,9 +293,9 @@
    "id": "A02",
    "name": "Second Chance",
    "family": "Performance",
-   "when": "After",
+   "when": "First die",
    "for": "you",
-   "text": "Play this on your first die, before any free rolls or Resolve. Roll it again and keep the new roll."
+   "text": "Roll your first die again and keep the new roll."
   },
   {
    "id": "A03",
@@ -333,7 +333,7 @@
    "id": "A07",
    "name": "Not Today",
    "family": "Protection",
-   "when": "Threat",
+   "when": "Harm",
    "for": "you",
    "text": "Say what saves you. Lower one harm to you by one level. You can soften it with Resolve as well."
   },
@@ -367,15 +367,15 @@
    "family": "Protection",
    "when": "Threat",
    "for": "someone near you",
-   "text": "Pull them clear. The threat doesn’t reach them. This uses your action, so you can’t have acted yet this exchange."
+   "text": "Pull them clear. The threat doesn’t reach them. If you have already acted, this uses your action in the next exchange."
   },
   {
    "id": "A12",
    "name": "Take the Hit",
    "family": "Protection",
-   "when": "Threat",
+   "when": "Harm",
    "for": "someone near you",
-   "text": "You get in the way. The harm happens to you instead. You can soften it."
+   "text": "You get in the way. The harm happens to you instead. You can soften it if nobody has yet."
   },
   {
    "id": "A13",
@@ -383,7 +383,7 @@
    "family": "Opportunity",
    "when": "Any time",
    "for": "you",
-   "text": "You were waiting for this. If you haven’t acted this exchange, act right now, before whatever is about to happen."
+   "text": "Act right now, before whatever is about to happen, even something already under way. If you have already acted, this uses your action in the next exchange."
   },
   {
    "id": "A14",
@@ -415,7 +415,7 @@
    "family": "Opportunity",
    "when": "Before",
    "for": "an ally",
-   "text": "Say how you draw attention. Your ally’s target is not looking: the ally adds 5."
+   "text": "Say how you draw attention. Your ally adds 5. The target number stays the same."
   },
   {
    "id": "A18",
@@ -567,7 +567,7 @@
    "family": "Cooperation",
    "when": "Threat",
    "for": "everyone",
-   "text": "Say what holds it back. One threat doesn’t happen until the end of the next exchange. It is still coming."
+   "text": "Say what holds it back. One threat doesn’t happen until the end of the next exchange. It is still coming, and whoever is behind it makes no new threat before then."
   }
  ]
 }

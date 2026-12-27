@@ -22,4 +22,4 @@ Seed 1927. `skirmish.mjs` uses 5,000 trials for each situation, `stress.mjs` 3,0
 
 ## What it leaves out
 
-Cards, counters, help, movement, escape, talking, rescue, weapon noise, and the effect of a serious injury on later rolls. It measures the attack and harm rules only. Leaving out injury effects and cards pushes the results in opposite directions, and I haven't measured by how much. It says nothing about whether a fight is fun.
+Cards, counters, help, movement, escape, talking, rescue, weapon noise, and the effect of a serious injury on later rolls. It measures the attack and harm rules only. Leaving out injury effects and cards pushes the results in opposite directions, and I haven't measured by how much. Which body part is hurt is not tracked, so a second serious harm to the same thing is undercounted. It says nothing about whether a fight is fun.

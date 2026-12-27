@@ -57,7 +57,7 @@ Everyone starts with **3 Resolve**. It is your character's determination, and it
 
 You can also spend Resolve to:
 
-- **Soften harm.** When you are hurt, spend 1 to lower that harm by one level. Once for each time you are hurt.
+- **Soften harm.** When you are hurt, spend 1 to lower that harm by one level. Each harm can be softened this way only once. Softening a minor harm means you weren't hurt.
 - **Counter.** When someone who is directly opposing you spends Resolve on a roll, you may spend 1 of yours before they roll that die. They lose the point and get no die. One counter is allowed per action. You must be able to do something about it: no countering from across town.
 
 Important opponents have Resolve too, and use it in the same ways. The GM tells you when an opponent has some.
@@ -99,7 +99,7 @@ Take one action each exchange. You can also move within the area you are in, or 
 - **Help** someone. They get +3.
 - **Do something else**: pull the lever, talk him down, carry someone out, finish the working.
 - **Leave.** If the way is clear, you get away. If someone is trying to stop you, roll at 18. A miss means you lose time or ground, and you can try again next exchange.
-- **Wait** for something you name. When it happens, you act at once.
+- **Wait** for something you name. When it happens, you act at once. If it doesn't happen this exchange, the action is gone.
 
 **Taking someone out stops their threat.** So does removing the cause: dragging the victim clear or cutting the power. A few threats are described as **already under way**, such as a falling beam or a shot already fired. Taking out whoever started it won't stop those. You have to block, move or shield.
 
@@ -111,7 +111,9 @@ Say who you attack. The target is normally **18**.
 - **One step harder** if they are behind good cover.
 - **One step harder** if you want something specific as well as hurting them: the knife out of his hand, the creature's eyes, a shot past a hostage.
 
-If you want something *instead of* hurting them, such as pinning, tripping, shoving or disarming, the target is a plain 18 and success simply does it.
+If you want something *instead of* hurting them, such as tripping, shoving or disarming, the target is a plain 18 and success simply does it. If that makes their threat impossible, the threat doesn't happen.
+
+**Holding someone** is also 18. It stops their threat this exchange. To keep holding, use your action every exchange. While you hold them they can't move or make threats, and other people attack them at the usual target. On their turn to act they may roll at 18 to break free. The GM will tell you first if something is too big or too strong to hold.
 
 There is no separate damage roll. If you hit, look up what you used:
 
@@ -119,7 +121,7 @@ There is no separate damage roll. If you hit, look up what you used:
 |---|---|---|
 | Fists, feet, a thrown bottle, a chair leg | Minor harm, and never more than serious | Always with you |
 | A club, knife, axe or other real weapon | Minor harm | Quiet |
-| A gun, or something as dangerous as a gun | Serious harm | Loud, needs reloading, and useful at a distance |
+| A gun, or something as dangerous as a gun | Serious harm | Useful at a distance. Everyone nearby hears it. It holds enough for one fight, and reloading takes an action. |
 
 **Each extra raises the harm by one level.** If you named a different extra before rolling, you get that first.
 
@@ -129,16 +131,16 @@ Heavy protection made for the job lowers the harm by one level: a steel breastpl
 
 | Harm | What it means |
 |---|---|
-| **Minor** | Bruised, winded, scratched. No effect. A third minor harm in the same fight counts as serious instead. |
+| **Minor** | Bruised, winded, scratched. No effect. A third minor harm in the same fight counts as serious instead, and then you start counting again. |
 | **Serious** | Something doesn't work properly. Actions that depend on it are one step harder. |
 | **Grievous** | Something doesn't work at all. You can't do things that depend on it. |
 | **Dying** | You are out of action and will die without help. |
 
-Write down each serious or grievous harm in a few words that say what it stops you doing: "Right hand burned, can't grip well." What gets hurt is whatever the GM named when they announced the threat. Two injuries that affect the same action still make it only one step harder.
+Write down each serious or grievous harm in a few words that say what it stops you doing: "Right hand burned, can't grip well." What gets hurt is whatever the GM named when they announced the threat. Two different injuries that affect the same action still make it only one step harder. A second serious harm to the same thing makes it grievous.
 
 A second grievous harm takes you **out** of the scene. You are alive, but you can't act.
 
-**Nobody dies from a single roll.** When you are dying, someone who can reach you has until the end of the next exchange to stop it. That is Medicine at 18. It is certain if they have training, supplies and nobody is attacking them. If nobody reaches you in time, you can spend 1 Resolve to hold on for one more exchange, and again after that. When there is no help and no Resolve left, your character dies. The player always gets a last word.
+**Nobody dies from a single roll.** When you are dying, someone who can reach you has until the end of the next exchange to stop it. That is Medicine at 18, and anyone may try, even at +0. It is certain if they have at least Medicine +2, supplies and nobody attacking them. If they save you, you are out for the rest of the scene with a grievous harm that has been treated. If nobody reaches you in time, you can spend 1 Resolve to hold on for one more exchange, and again after that. When there is no help and no Resolve left, your character dies. The player always gets a last word.
 
 You can also choose to be out at any time. Play unconscious, surrender or stay down. The GM will treat it as real and won't kill you for it, but you lose whatever you were fighting for.
 
@@ -163,7 +165,7 @@ There are two decks. Shuffle them separately.
 The GM turns over one World card each exchange, or one for each scene when nobody is in danger. It affects everyone, including your opponents.
 
 - **Everyone:** a kind of action that gets **+3** while the card is showing. You can have this as well as +3 for help, but only one World bonus per action.
-- **Draw:** two kinds of result. The first time you succeed on a roll that does either one while this card is showing, take an Agency card.
+- **Draw:** two kinds of result. The first time you succeed on a roll that does either one while this card is showing, take an Agency card. This is about what you set out to do, so an ordinary attack counts as Assault and nothing else.
 
 The kinds of result are: **Assault**, hurt or overpower someone; **Deceive**, fool someone; **Discover**, find out something new; **Exploit**, use a weakness or an opening; **Maneuver**, get into or out of a place or position; **Manipulate**, change how an object, a machine or a working behaves; **Pressure**, make someone act or back down; **Protect**, stop harm from happening; **Recover**, get something or someone back, or treat harm; **Support**, make someone else’s action succeed or win their trust.
 
@@ -173,11 +175,13 @@ The other two lines are for the GM.
 
 Agency cards are yours. You start with **two** and can hold **three**. If you draw a fourth, discard one. Keep them hidden or show them, as you like.
 
-You may play **one card on each action**, whether it is yours or somebody else's. Each card says when to play it:
+You may play **one card on each action**, whether it is yours or somebody else's. A threat counts as an action. Each card says when to play it:
 
 - **Before:** before the die is rolled.
+- **First die:** as soon as you see your first die, before you roll any others.
 - **After:** once you know the total, before the GM says what happens.
-- **Threat:** when harm or trouble is about to land.
+- **Threat:** after a threat is announced and before the GM rolls for it.
+- **Harm:** when you know somebody has been hurt and how badly.
 - **Any time:** whenever it makes sense.
 
 Playing a card doesn't use your action unless it says so. Do what the card says, then discard it. A card can add a reasonable detail to the story. It can't change something already established, make someone obey you or make the impossible possible.
@@ -190,10 +194,10 @@ When several things affect one roll, use this order:
 
 1. The GM states the target, the result and the cost of a miss.
 2. Add your rating, any help and any World bonus. Play **Before** cards.
-3. Roll. Take any free rolls you've earned.
+3. Roll. Play a **First die** card if you want to. Take any free rolls you've earned.
 4. If you are short, spend Resolve if you like. Take any free rolls that earns.
 5. Play **After** cards.
-6. Work out extras and harm. Play **Threat** cards. Soften harm.
+6. Work out extras and harm. Play **Harm** cards, then soften what is left.
 
 Then it is final.
 

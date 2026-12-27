@@ -26,6 +26,8 @@ If there's a hidden reason something can't work, don't ask for a roll. Describe 
 | +5, spending up to 2 | 100% | 100% | 100% | 89% |
 | +5 with +3 help, no Resolve | 85% | 55% | 30% | 22% |
 
+**When is help worth it?** At 12, or for somebody who is already good at this. At 18, +3 turns 40% into 55% for a specialist, and changes almost nothing for someone at +0. If a new player wants to help somebody unskilled, suggest doing something of their own.
+
 A +2 is barely better than +0 at 18 without help or Resolve. If you want ordinary competence to matter, use 12.
 
 ## Opponents
@@ -37,12 +39,12 @@ Write each one on a single line. You need their rating, what they hit with, what
 | **Who** | Thugs, guards, stray dogs | A rival, a killer, a lieutenant | A monster or a legend |
 | **Rating** | +2 or +3 | +5 | +5 to +8 |
 | **Resolve** | None | 1 or 2 | One for each player |
-| **Threats each exchange** | One for every two of them, or one for every four in a crowd | One | Two, or three for a climax |
+| **Threats each exchange** | One for every two of them, or one for every four in a crowd. Round up. | One | Two, or three for a climax |
 | **Protection** | None | None, or one level | Usually one level |
 | **Out when** | One serious harm, or two minor | Grievous, or a second serious (three minor count as one serious) | Grievous, or it has lost all its threats |
 | **Stops when** | More than half the group is out | They can't get what they came for | It can't get what it came for |
 
-**A great opponent's body is its list of threats.** Write down what it does: *bite, tail, scream*. Each serious harm takes one away for good. The attacker chooses which one if they aimed for it, and you choose if they didn't. Minor harm doesn't slow it down.
+**A great opponent's body is its list of threats.** Write down what it does: *bite, tail, scream*. Each serious harm takes one away for good. The attacker chooses which one if they aimed for it, and you choose if they didn't. Minor harm doesn't slow it down, and never adds up to something serious.
 
 **Opponents use the same rules as players.** They roll, take free rolls, spend Resolve, soften harm and counter. They have no cards. Only one of them can counter each action.
 
@@ -60,9 +62,9 @@ Write each one on a single line. You need their rating, what they hit with, what
 4. Roll the threats that are left, at 18 (12 if the target can't defend themselves, one step harder for cover).
 5. Move the danger forward: fire spreads, the car pulls away.
 
-**Threats that aren't harm.** Some threats are things like grabbing the ledger or driving away. If nobody acts to stop it, it happens without a roll. A player who tries to stop it rolls once at 18, whether they call it a block, a grab or a tackle.
+**Threats that aren't harm.** Some threats are things like grabbing the ledger or driving away. If nobody acts to stop it, it happens without a roll. A player who tries to stop it rolls once at 18, whether they call it a block, a grab or a tackle, and if they miss, it happens. The exception is taking something out of a person's hands, which you roll like an attack.
 
-**Fire, water and falling things.** Announce them like any other threat. If a player stays after you have warned them exactly what is coming, it does serious harm without a roll. If they are trying to get clear, they roll to escape.
+**Fire, water and falling things.** Announce them like any other threat. If a player stays after you have warned them exactly what is coming, it does serious harm without a roll. If they are trying to get clear, they roll to escape. Nobody can block a fire. They can put it out, get away from it or protect someone from it.
 
 Split threats evenly among the players unless an opponent has a reason not to. If several opponents go for one person, say so first.
 
