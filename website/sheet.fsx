@@ -1,14 +1,15 @@
-// The Aevor character record: design specimen S1 (WEB-DESC-005, WEB-CS-001..018).
+// The Aevor character sheet for Playtest Edition 1 (WEB-DESC-005,
+// WEB-CS-001..018; design/playtest/edition-1/characters/create-a-character.md).
 // This is the editable source of the sheet. The field model below is data;
 // `sheetSpecimen` renders it as semantic HTML that the stylesheet lays out as
 // a one-page field dossier on wide screens and on paper, and as a single
-// readable column on a phone. Nothing here is a rule: the model names where
-// information is written, never a rating, a starting value or a limit.
-// Row counts are layout capacities under test, not mechanical caps.
+// readable column on a phone. It has a place for each thing the creation
+// steps ask for and nothing the edition doesn't use. Row counts are layout
+// capacities, not limits in the rules.
 open System
 
-let sheetVersion = "S1 design specimen"
-let sheetDate = "2026-12-13"
+let sheetVersion = "S2, Playtest Edition 1"
+let sheetDate = "2026-12-27"
 
 // What a region is for, said in the sheet's own margin.
 type Region =
@@ -27,89 +28,100 @@ type Sheet =
       Footer: string list }
 
 let sheet : Sheet =
-    { Identity = [ "Name"; "Occupation or role"; "Campaign"; "Background or current objective" ]
+    { Identity = [ "Name"; "Player"; "I’m a"; "Who"; "What I want" ]
       Resolve =
         { Id = "resolve"
           Title = "Resolve"
-          Purpose = "One large writable value, kept where you can see it. The same number is spent in the moment and invested in permanent development, so there is no separate experience track."
+          Purpose = "Start with 3. Spend it in trouble, or keep it to improve. It doesn’t come back after a fight."
           Columns = []
           Rows = 0
           Fields = [] }
       Main =
         [ { Id = "capabilities"
-            Title = "Capabilities"
-            Purpose = "What the character can do, written once as a ready-to-use rating with a short note on scope. Nothing is recalculated during play."
-            Columns = [ "Capability"; "Rating"; "Scope" ]
-            Rows = 15
+            Title = "Skills"
+            Purpose = "One at +5 and four at +2. A working you have practiced goes here too. Everything else an ordinary adult might try is +0."
+            Columns = [ "Skill"; "Rating"; "Notes" ]
+            Rows = 13
             Fields = [] }
           { Id = "conditions"
-            Title = "Conditions and injuries"
-            Purpose = "A condition is a sentence, not a counter: what happened, what it limits and what would clear it."
-            Columns = [ "State and what it limits"; "Recovery" ]
+            Title = "Harm"
+            Purpose = "Write what you can’t do. Serious makes it one step harder. Grievous makes it impossible."
+            Columns = [ "What it stops me doing"; "Level, treated?" ]
             Rows = 4
             Fields = [] }
           { Id = "traits"
-            Title = "Traits and techniques"
-            Purpose = "Distinctive qualities and practiced methods, each with its actual effect in a few words."
-            Columns = []
-            Rows = 4
-            Fields = [] }
-          { Id = "knowledge"
-            Title = "Knowledge and practice"
-            Purpose = "What the character knows and where it came from. Knowing of something, understanding it and being practiced at it are written differently."
-            Columns = []
-            Rows = 4
-            Fields = [] } ]
-      Record =
-        [ { Id = "possessions"
-            Title = "Signature possessions"
-            Purpose = "The few things that matter to this person. Routine professional kit is ordinarily assumed."
-            Columns = []
-            Rows = 3
-            Fields = [ "Means" ] }
-          { Id = "access"
-            Title = "Access and credentials"
-            Purpose = "Licenses, memberships, keys and standing: what the character may use or enter without owning it."
+            Title = "Hard to walk away from"
+            Purpose = "One thing you would find it hard to leave alone."
             Columns = []
             Rows = 2
             Fields = [] }
-          { Id = "connections"
-            Title = "Connections and obligations"
-            Purpose = "The people who would answer a letter, and what is owed in either direction."
+          { Id = "knowledge"
+            Title = "What I’ve found out"
+            Purpose = "What you did, what happened and what you think it means."
+            Columns = []
+            Rows = 5
+            Fields = [] } ]
+      Record =
+        [ { Id = "possessions"
+            Title = "What I carry"
+            Purpose = "One thing that matters to you. The ordinary tools of your trade are assumed."
             Columns = []
             Rows = 3
-            Fields = [] } ]
-      Footer = [ "Character revision"; "Sheet version"; "Rules snapshot" ] }
+            Fields = [] }
+          { Id = "access"
+            Title = "What I can get into"
+            Purpose = "One place or thing that other people can’t."
+            Columns = []
+            Rows = 3
+            Fields = [] }
+          { Id = "connections"
+            Title = "People"
+            Purpose = "Someone who’d help you, someone you owe and another player’s character you trust."
+            Columns = []
+            Rows = 0
+            Fields = [ "Would help me"; "I owe"; "I trust" ] } ]
+      Footer = [ "Improvements bought"; "Sections played"; "Rules" ] }
 
 let private enc (text: string) = Net.WebUtility.HtmlEncode text
 
 // A sheet with some lines written in (WEB-IMAG-015). The same regions and
-// fields as the blank record; only the handwriting differs. Ratings and
-// Resolve are never filled here.
+// fields as the blank sheet; only the handwriting differs.
 type Entries =
     { Prefix: string                        // keeps ids unique beside the blank sheet
       Heading: string
+      ResolveNow: string option             // the number in the box
       Fields: Map<string, string>           // field label -> what is written
       Rows: Map<string, string list list> } // region id -> written rows, cell by cell
 
 let blank : Entries =
-    { Prefix = "sheet"; Heading = "Character record"; Fields = Map.empty; Rows = Map.empty }
+    { Prefix = "sheet"; Heading = "Character sheet"; ResolveNow = None
+      Fields = Map [ "Rules", "Playtest Edition 1" ]; Rows = Map.empty }
 
 let harborPilot : Entries =
     { Prefix = "pilot"
       Heading = "A harbor pilot"
+      ResolveNow = Some "2"
       Fields =
-        Map [ "Occupation or role", "Harbor pilot"
-              "Background or current objective", "Buy back her father's launch before the yard sells it"
-              "Means", "Paid by the tide, and short this month" ]
+        Map [ "Name", "Dorothea Pike"
+              "I’m a", "harbor pilot"
+              "Who", "knows every wreck in the outer harbor"
+              "What I want", "To buy back my father’s launch before the yard sells it"
+              "Would help me", "The harbor master’s clerk"
+              "I owe", "A tug captain, one night’s work, no questions"
+              "I trust", "Walt. He can’t swim and he came anyway."
+              "Rules", "Playtest Edition 1" ]
       Rows =
-        Map [ "capabilities", [ [ "Small-boat handling"; ""; "Rivers and harbors, not open sea" ]
-                                [ "Reading weather"; ""; "This lake, this season" ] ]
-              "conditions", [ [ "Left wrist, sprained: no rope work with that hand"; "Bound and rested a week" ] ]
-              "knowledge", [ [ "Every wreck in the outer harbor, from her father's soundings" ] ]
-              "possessions", [ [ "Her father's sounding line, marked in his hand" ] ]
-              "access", [ [ "Harbor master's office: may read the day book, may not remove it" ] ]
-              "connections", [ [ "Owes a tug captain one night's work, no questions asked" ] ] ] }
+        Map [ "capabilities", [ [ "Driving (boats)"; "+5"; "Rivers and harbors" ]
+                                [ "Wilds"; "+2"; "This lake, its weather" ]
+                                [ "Machinery"; "+2"; "Marine engines" ]
+                                [ "Athletics"; "+2"; "" ]
+                                [ "Streetwise"; "+2"; "The docks" ] ]
+              "conditions", [ [ "Left wrist sprained, can’t trust it on a rope"; "Serious. Bound." ] ]
+              "traits", [ [ "A light where there shouldn’t be a boat" ] ]
+              "knowledge", [ [ "Rang the old bell buoy twice. Heard it answer from inland." ]
+                             [ "I think: an echo. Nora thinks not." ] ]
+              "possessions", [ [ "My father’s sounding line, marked in his hand" ] ]
+              "access", [ [ "The harbor master’s office and its day book" ] ] ] }
 
 // Empty writing lines are drawn, not announced: a screen reader hears the
 // region's heading and purpose, not a dozen blank cells. Written lines are
@@ -157,6 +169,11 @@ let private region (entries: Entries) (r: Region) =
 {heads}{writtenBlock}<div class="aevor-sheet__rows" aria-hidden="true">{blankRows columns (r.Rows - written.Length)}</div>{fields}
 </section>"""
 
+let private resolveBox (entries: Entries) =
+    match entries.ResolveNow with
+    | Some value -> $"""<div class="aevor-sheet__box aevor-sheet__box--written">{enc value}</div>"""
+    | None -> """<div class="aevor-sheet__box" aria-hidden="true"></div>"""
+
 let renderSheet (entries: Entries) =
     let identity = sheet.Identity |> List.map (field entries) |> String.concat "\n"
     let main = sheet.Main |> List.map (region entries) |> String.concat "\n"
@@ -172,7 +189,7 @@ let renderSheet (entries: Entries) =
 </div>
 <section class="aevor-sheet__resolve" data-aevor-region="resolve" aria-labelledby="{entries.Prefix}-resolve">
 <h3 class="aevor-sheet__title" id="{entries.Prefix}-resolve">{enc sheet.Resolve.Title}</h3>
-<div class="aevor-sheet__box" aria-hidden="true"></div>
+{resolveBox entries}
 <div class="aevor-sheet__purpose">{enc sheet.Resolve.Purpose}</div>
 </section>
 <div class="aevor-sheet__main">

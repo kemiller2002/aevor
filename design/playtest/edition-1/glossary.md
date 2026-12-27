@@ -22,7 +22,7 @@
 | **Dying** | The worst level of harm. You will die unless someone helps you before the end of the next exchange. You can spend Resolve to hold on longer. If you're saved, you are out for the rest of the scene with a grievous harm that has been treated. |
 | **Everyone** | The line on a World card with a bonus that anybody can use, opponents included. |
 | **Exchange** | One round of danger. A card is turned over, threats are announced, each player acts, and then the remaining threats happen. |
-| **Exploit** | A kind of result on World cards: use a weakness or an opening. |
+| **Exploit** | A kind of result on World cards: use a weakness or an opening you have already found. |
 | **Extra** | Something more that you get for every full 10 points above the target. The first is named before you roll. You choose any more. In an attack, extras raise the harm. |
 | **First die** | A phrase on an Agency card. Play the card as soon as you see your first die, before you roll any others. |
 | **Free roll** | Another die you may add when a die shows 15 or higher. |
@@ -74,7 +74,7 @@ These appear on World cards, two on each. The first time you succeed on a roll t
 | **Assault** | hurt or overpower someone |
 | **Deceive** | fool someone |
 | **Discover** | find out something new |
-| **Exploit** | use a weakness or an opening |
+| **Exploit** | use a weakness or an opening you have already found |
 | **Maneuver** | get into or out of a place or position |
 | **Manipulate** | change how an object, a machine or a working behaves |
 | **Pressure** | make someone act or back down |

@@ -30,6 +30,12 @@ For whoever carries this on. Branch: `claude/laughing-franklin-jrfn93`. Start wi
 - A drawn map, card backs and answer lines on the printed questionnaire.
 - Merging this with the Warehouse lead's branch. That waits for PE1-01.
 
+## Before merging
+
+Merging to main deploys the website automatically, and the site presents PE1 as the current rules. Decide [PE1-01](owner-decisions.md#pe1-01-is-pe1-the-edition-people-should-play) first.
+
+The website workflow only runs when `website/` changes, yet the site now reads the cards and characters from this folder. After changing those, start the workflow by hand or add this folder to its paths.
+
 ## Rules for working on this
 
 Don't change [aevor-0.1.md](../../aevor-0.1.md) or the W1.2d branch. Don't merge to main, invite anyone or publish an indexable website without the owner's approval. Folio is fetched at a pinned commit and is licensed for noncommercial use. Its owner is Echelon Foundry, so check the license before anything is sold.

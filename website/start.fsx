@@ -3,9 +3,10 @@
 // page cannot disagree. Page fragments place them with {{warehouse-asks}} and
 // {{invitation}}.
 //
-// Every figure is the Warehouse trial TARGET (design/playtest candidate,
-// rechecked 2026-12-19: three to six sheets of six, 90-120 minutes, one d20
-// per player, separate World and Agency decks). No group has been observed,
+// Every figure is the Warehouse trial TARGET (rechecked 2026-12-27 against
+// Playtest Edition 1: three to six players, 90-120 minutes, six premade
+// characters made for it, one d20 per player, separate World and Agency
+// decks). No group has been observed,
 // so nothing here is stated as a result. The six trial roles are not named:
 // WEB-ENG-05 keeps trial roles distinct and naming them is an open owner
 // question. No date, download or link to internal material appears.
@@ -16,7 +17,7 @@ type Ask = { Term: string; Detail: string }
 let asks =
     [ { Term = "Players"; Detail = "Three to six, and one person to run the game." }
       { Term = "Time at the table"; Detail = "One evening. The target is 90 to 120 minutes. No group has been timed yet." }
-      { Term = "Characters"; Detail = "Six premade roles to choose from. Nobody builds a character first." }
+      { Term = "Characters"; Detail = "Six premade roles to choose from. Anyone who would sooner make their own needs about fifteen minutes." }
       { Term = "On the table"; Detail = "One twenty-sided die for each player (the GM can share with a player), pencils, sketch paper and two decks of cards." }
       { Term = "To learn beforehand"; Detail = "Players would learn at the table with a short rules sheet. That plan still needs a trial." }
       { Term = "Preparation for the GM"; Detail = "Not yet measured. Allow time to read the scenario, print the materials and cut out the cards." }

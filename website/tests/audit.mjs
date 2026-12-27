@@ -7,6 +7,7 @@ import { pageUrl, routeName, startServer } from "./site.mjs";
 
 const ALL_ROUTES = [
   "", "play/", "play/resolve-and-cards/", "play/character-sheet/", "play/running-aevor/",
+  "play/learn/", "play/create-a-character/", "play/combat/", "play/investigation-and-magic/", "play/questions/",
   "characters/", "characters/eleanor-voss/", "characters/jack-mercer/", "characters/isaiah-brooks/",
   "characters/isabel-reyes/", "characters/lillian-chen/", "characters/edmund-hale/",
   "world/", "world/chicago/", "world/hidden-knowledge/",

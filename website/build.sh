@@ -29,6 +29,7 @@ cp brand/cinematic.css brand/scenes.css brand/editorial.css dist/assets/brand/
 AEVOR_COMPOSITION="${AEVOR_COMPOSITION:-site}" dotnet fsi generate.fsx pages dist
 touch dist/.nojekyll
 dotnet fsi cards.test.fsx
+dotnet fsi pe1.test.fsx
 dotnet fsi tests/kit.fsx
 dotnet fsi verify.fsx
 

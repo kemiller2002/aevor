@@ -36,7 +36,7 @@ Nothing else we know of would stop a group. These things are likely to make it b
 | 11. GM usability | Ready with documented limitations | Cold GM read: nothing stopped them; all ten fixes applied | Long preparation |
 | 12. Introductory adventure | Ready with documented limitations | Four simulated runs, red team, cold read | The last exchange, the ladder and the winch haven't been walked through |
 | 13. Character sheets | Ready with documented limitations | Starter, campaign, notebook, reference and GM sheets; automated layout checks on Letter and A4 | Not tried on paper or with a screen reader |
-| 14. Website accuracy | WEBSITE_STATUS | WEBSITE_EVIDENCE | WEBSITE_LIMITS |
+| 14. Website accuracy | Ready with documented limitations | 47 pages verified; tables compared with the rules at build time; planted errors are caught; browser tests. [Notes](website-notes.md) | It presents PE1 as current, which depends on PE1-01. Prose has to be reread by a person when a rule changes. It isn't deployed. |
 | 15. Human playtest preparation | Requires owner decision | Questionnaire, observation guide and instructions; no names collected | PE1-02 |
 
 No gate is "Not ready", and none is unconditionally "Ready", because people have not tested any of them.
