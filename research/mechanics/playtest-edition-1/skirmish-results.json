@@ -1,0 +1,2866 @@
+{
+ "trials": 5000,
+ "seed": 1927,
+ "rules": {
+  "every 10 (PE1)": {
+   "step": 10,
+   "cuts": null,
+   "block": "then",
+   "soak": true,
+   "landing": "after",
+   "minorsPerSerious": 3,
+   "breaksAt": 0.5,
+   "cap": 2
+  },
+  "owner candidate cuts 5/10/20": {
+   "step": 10,
+   "cuts": [
+    5,
+    10,
+    20
+   ],
+   "block": "then",
+   "soak": true,
+   "landing": "after",
+   "minorsPerSerious": 3,
+   "breaksAt": 0.5,
+   "cap": 2
+  },
+  "every 10, no Resolve soak": {
+   "step": 10,
+   "cuts": null,
+   "block": "then",
+   "soak": false,
+   "landing": "after",
+   "minorsPerSerious": 3,
+   "breaksAt": 0.5,
+   "cap": 2
+  },
+  "threats land even if the maker is out (rejected)": {
+   "step": 10,
+   "cuts": null,
+   "block": "then",
+   "soak": true,
+   "landing": "together",
+   "minorsPerSerious": 3,
+   "breaksAt": 0.5,
+   "cap": 2
+  },
+  "W1.2d replacement block": {
+   "step": 10,
+   "cuts": null,
+   "block": "replace",
+   "soak": true,
+   "landing": "after",
+   "minorsPerSerious": 3,
+   "breaksAt": 0.5,
+   "cap": 2
+  }
+ },
+ "scenes": {
+  "brawl, 4 thugs with clubs": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    }
+   ]
+  },
+  "brawl, one player blocks": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    }
+   ],
+   "blockers": 1
+  },
+  "fists only, 4 dockhands": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "fists",
+    "fists",
+    "fists",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "fists"
+    },
+    {
+     "fight": 3,
+     "weapon": "fists"
+    },
+    {
+     "fight": 3,
+     "weapon": "fists"
+    },
+    {
+     "fight": 3,
+     "weapon": "fists"
+    }
+   ]
+  },
+  "gunfight in the open, 4 gunmen": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "gun"
+    },
+    {
+     "fight": 3,
+     "weapon": "gun"
+    },
+    {
+     "fight": 3,
+     "weapon": "gun"
+    },
+    {
+     "fight": 3,
+     "weapon": "gun"
+    }
+   ]
+  },
+  "gunfight, both in cover": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "cover": true,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "gun",
+     "cover": true
+    },
+    {
+     "fight": 3,
+     "weapon": "gun",
+     "cover": true
+    },
+    {
+     "fight": 3,
+     "weapon": "gun",
+     "cover": true
+    },
+    {
+     "fight": 3,
+     "weapon": "gun",
+     "cover": true
+    }
+   ]
+  },
+  "named courier (+5, 2 Resolve) and 2 thugs": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 5,
+     "weapon": "gun",
+     "named": true,
+     "resolve": 2
+    }
+   ]
+  },
+  "three named duellists (+5, 1 Resolve)": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 5,
+     "weapon": "hand",
+     "named": true,
+     "resolve": 1
+    },
+    {
+     "fight": 5,
+     "weapon": "hand",
+     "named": true,
+     "resolve": 1
+    },
+    {
+     "fight": 5,
+     "weapon": "hand",
+     "named": true,
+     "resolve": 1
+    }
+   ]
+  },
+  "creature: +5, tough hide, 2 threats, 2 Resolve": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 5,
+     "weapon": "gun",
+     "named": true,
+     "great": true,
+     "resolve": 2,
+     "armour": 1,
+     "threats": 2,
+     "maxThreats": 2
+    }
+   ]
+  },
+  "great foe: hide, 2 threats, 4 Resolve": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 5,
+     "weapon": "gun",
+     "named": true,
+     "great": true,
+     "resolve": 4,
+     "armour": 1,
+     "threats": 2,
+     "maxThreats": 2
+    }
+   ]
+  },
+  "great foe, party of six": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 5,
+     "weapon": "gun",
+     "named": true,
+     "great": true,
+     "resolve": 6,
+     "armour": 1,
+     "threats": 3,
+     "maxThreats": 3
+    }
+   ]
+  },
+  "great foe, party of three": {
+   "ratings": [
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 5,
+     "weapon": "gun",
+     "named": true,
+     "great": true,
+     "resolve": 3,
+     "armour": 1,
+     "threats": 2,
+     "maxThreats": 2
+    }
+   ]
+  },
+  "great foe, nobody spends": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "none",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 5,
+     "weapon": "gun",
+     "named": true,
+     "great": true,
+     "resolve": 4,
+     "armour": 1,
+     "threats": 2,
+     "maxThreats": 2
+    }
+   ]
+  },
+  "great foe, 3 threats, 4 Resolve": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 5,
+     "weapon": "gun",
+     "named": true,
+     "great": true,
+     "resolve": 4,
+     "armour": 1,
+     "threats": 3,
+     "maxThreats": 3
+    }
+   ]
+  },
+  "great foe, 3 threats, no hide": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 5,
+     "weapon": "gun",
+     "named": true,
+     "great": true,
+     "resolve": 4,
+     "threats": 3,
+     "maxThreats": 3
+    }
+   ]
+  },
+  "great foe at target 25": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 5,
+     "weapon": "gun",
+     "named": true,
+     "great": true,
+     "resolve": 4,
+     "threats": 2,
+     "maxThreats": 2,
+     "target": 25
+    }
+   ]
+  },
+  "great foe, party blocks with one": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "blockers": 1,
+   "foes": [
+    {
+     "fight": 5,
+     "weapon": "gun",
+     "named": true,
+     "great": true,
+     "resolve": 4,
+     "armour": 1,
+     "threats": 3,
+     "maxThreats": 3
+    }
+   ]
+  },
+  "creature, all attack with +5": {
+   "ratings": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "weapons": [
+    "gun",
+    "gun",
+    "gun",
+    "gun"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 5,
+     "weapon": "gun",
+     "named": true,
+     "great": true,
+     "resolve": 2,
+     "armour": 1,
+     "threats": 2,
+     "maxThreats": 2
+    }
+   ]
+  },
+  "twelve thugs, one threat per three": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 3,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    }
+   ]
+  },
+  "eight thugs": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    }
+   ]
+  },
+  "no combat specialist, 4 thugs": {
+   "ratings": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "weapons": [
+    "hand",
+    "hand",
+    "hand",
+    "hand"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    }
+   ]
+  },
+  "party with no Resolve, 4 thugs": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 0,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    }
+   ]
+  },
+  "hoarding party (never spends), 4 thugs": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "none",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    }
+   ]
+  },
+  "free spending party, 4 thugs": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "free",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    }
+   ]
+  },
+  "two players block, 4 thugs": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    }
+   ],
+   "blockers": 2
+  },
+  "two block with no Resolve, 4 thugs": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 0,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    }
+   ],
+   "blockers": 2
+  },
+  "every foe attacks separately, 4 thugs": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 1,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    }
+   ]
+  },
+  "3 players, 4 thugs": {
+   "ratings": [
+    5,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    }
+   ]
+  },
+  "6 players, 4 thugs": {
+   "ratings": [
+    5,
+    5,
+    2,
+    2,
+    2,
+    2
+   ],
+   "weapons": [
+    "gun",
+    "hand",
+    "hand",
+    "fists",
+    "hand",
+    "fists"
+   ],
+   "resolve": 3,
+   "spend": "keep1",
+   "perThreat": 2,
+   "foes": [
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    },
+    {
+     "fight": 3,
+     "weapon": "hand"
+    }
+   ]
+  }
+ },
+ "results": [
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "brawl, 4 thugs with clubs",
+   "exchanges": 0.2982,
+   "won": 1,
+   "anyGrievous": 0.0126,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9152,
+   "seriousPlus": 0.01395,
+   "spent": 3.5104,
+   "broke": 0.00035
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "brawl, one player blocks",
+   "exchanges": 0.803,
+   "won": 1,
+   "anyGrievous": 0,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9996,
+   "seriousPlus": 0.0001,
+   "spent": 4.0742,
+   "broke": 0.00015
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "fists only, 4 dockhands",
+   "exchanges": 0.5598,
+   "won": 1,
+   "anyGrievous": 0,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.8294,
+   "seriousPlus": 0.03015,
+   "spent": 4.0018,
+   "broke": 0
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "gunfight in the open, 4 gunmen",
+   "exchanges": 0.2966,
+   "won": 1,
+   "anyGrievous": 0.0218,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9168,
+   "seriousPlus": 0.0208,
+   "spent": 3.5344,
+   "broke": 0.0006
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "gunfight, both in cover",
+   "exchanges": 0.3978,
+   "won": 1,
+   "anyGrievous": 0.0256,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.902,
+   "seriousPlus": 0.02485,
+   "spent": 5.1126,
+   "broke": 0.0045
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "named courier (+5, 2 Resolve) and 2 thugs",
+   "exchanges": 1.1058,
+   "won": 1,
+   "anyGrievous": 0.1758,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.232,
+   "seriousPlus": 0.211,
+   "spent": 4.6854,
+   "broke": 0.01225
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "three named duellists (+5, 1 Resolve)",
+   "exchanges": 2.0082,
+   "won": 1,
+   "anyGrievous": 0.2336,
+   "anyMortal": 0.0026,
+   "pcMortal": 0.00065,
+   "untouched": 0.0408,
+   "seriousPlus": 0.23335,
+   "spent": 6.0648,
+   "broke": 0.0324
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "creature: +5, tough hide, 2 threats, 2 Resolve",
+   "exchanges": 3.1308,
+   "won": 0.977,
+   "anyGrievous": 0.3776,
+   "anyMortal": 0.0398,
+   "pcMortal": 0.0121,
+   "untouched": 0.2862,
+   "seriousPlus": 0.4462,
+   "spent": 6.6858,
+   "broke": 0.1531
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "great foe: hide, 2 threats, 4 Resolve",
+   "exchanges": 4.288,
+   "won": 0.9324,
+   "anyGrievous": 0.4862,
+   "anyMortal": 0.088,
+   "pcMortal": 0.0302,
+   "untouched": 0.2098,
+   "seriousPlus": 0.59245,
+   "spent": 7.6,
+   "broke": 0.24945
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "great foe, party of six",
+   "exchanges": 5.7818,
+   "won": 0.9044,
+   "anyGrievous": 0.6268,
+   "anyMortal": 0.1512,
+   "pcMortal": 0.039099999999999815,
+   "untouched": 0.1458,
+   "seriousPlus": 0.616300000000001,
+   "spent": 12.8318,
+   "broke": 0.3018333333333349
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "great foe, party of three",
+   "exchanges": 3.8348,
+   "won": 0.9332,
+   "anyGrievous": 0.4808,
+   "anyMortal": 0.0902,
+   "pcMortal": 0.038600000000000134,
+   "untouched": 0.202,
+   "seriousPlus": 0.6540666666666627,
+   "spent": 5.8834,
+   "broke": 0.2763333333333323
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "great foe, nobody spends",
+   "exchanges": 6.0534,
+   "won": 0.6328,
+   "anyGrievous": 0.8708,
+   "anyMortal": 0.696,
+   "pcMortal": 0.3709,
+   "untouched": 0.052,
+   "seriousPlus": 0.83825,
+   "spent": 0,
+   "broke": 0
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "great foe, 3 threats, 4 Resolve",
+   "exchanges": 5.8442,
+   "won": 0.8384,
+   "anyGrievous": 0.6854,
+   "anyMortal": 0.2138,
+   "pcMortal": 0.08365,
+   "untouched": 0.095,
+   "seriousPlus": 0.7782,
+   "spent": 9.2192,
+   "broke": 0.4306
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "great foe, 3 threats, no hide",
+   "exchanges": 1.0778,
+   "won": 0.9988,
+   "anyGrievous": 0.2716,
+   "anyMortal": 0.0102,
+   "pcMortal": 0.00285,
+   "untouched": 0.4542,
+   "seriousPlus": 0.3449,
+   "spent": 4.1452,
+   "broke": 0.05755
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "great foe at target 25",
+   "exchanges": 1.4488,
+   "won": 0.9944,
+   "anyGrievous": 0.2454,
+   "anyMortal": 0.0196,
+   "pcMortal": 0.0063,
+   "untouched": 0.4566,
+   "seriousPlus": 0.29315,
+   "spent": 5.019,
+   "broke": 0.09955
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "great foe, party blocks with one",
+   "exchanges": 5.7632,
+   "won": 0.8408,
+   "anyGrievous": 0.5722,
+   "anyMortal": 0.1932,
+   "pcMortal": 0.0787,
+   "untouched": 0.161,
+   "seriousPlus": 0.65515,
+   "spent": 8.88,
+   "broke": 0.4129
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "creature, all attack with +5",
+   "exchanges": 1.0268,
+   "won": 1,
+   "anyGrievous": 0.1452,
+   "anyMortal": 0.0018,
+   "pcMortal": 0.00045,
+   "untouched": 0.641,
+   "seriousPlus": 0.16965,
+   "spent": 4.0624,
+   "broke": 0.02125
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "twelve thugs, one threat per three",
+   "exchanges": 2.4534,
+   "won": 0.9998,
+   "anyGrievous": 0.2882,
+   "anyMortal": 0.0052,
+   "pcMortal": 0.0013,
+   "untouched": 0.1256,
+   "seriousPlus": 0.30965,
+   "spent": 7.1756,
+   "broke": 0.0602
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "eight thugs",
+   "exchanges": 1.2372,
+   "won": 1,
+   "anyGrievous": 0.1574,
+   "anyMortal": 0.0006,
+   "pcMortal": 0.00015,
+   "untouched": 0.3112,
+   "seriousPlus": 0.1694,
+   "spent": 5.864,
+   "broke": 0.01585
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "no combat specialist, 4 thugs",
+   "exchanges": 0.5738,
+   "won": 1,
+   "anyGrievous": 0.028,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.8302,
+   "seriousPlus": 0.0285,
+   "spent": 4.5628,
+   "broke": 0.0023
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "party with no Resolve, 4 thugs",
+   "exchanges": 2.1802,
+   "won": 0.9986,
+   "anyGrievous": 0.2478,
+   "anyMortal": 0.148,
+   "pcMortal": 0.0427,
+   "untouched": 0.4006,
+   "seriousPlus": 0.16175,
+   "spent": 0,
+   "broke": 1
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "hoarding party (never spends), 4 thugs",
+   "exchanges": 2.1802,
+   "won": 0.9986,
+   "anyGrievous": 0.2478,
+   "anyMortal": 0.148,
+   "pcMortal": 0.0427,
+   "untouched": 0.4006,
+   "seriousPlus": 0.16175,
+   "spent": 0,
+   "broke": 0
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "free spending party, 4 thugs",
+   "exchanges": 0.298,
+   "won": 1,
+   "anyGrievous": 0.0132,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9144,
+   "seriousPlus": 0.0143,
+   "spent": 3.5444,
+   "broke": 0.01895
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "two players block, 4 thugs",
+   "exchanges": 1.3968,
+   "won": 1,
+   "anyGrievous": 0.0002,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9946,
+   "seriousPlus": 0.001,
+   "spent": 4.296,
+   "broke": 0.0199
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "two block with no Resolve, 4 thugs",
+   "exchanges": 4.2582,
+   "won": 0.9498,
+   "anyGrievous": 0.31,
+   "anyMortal": 0.2016,
+   "pcMortal": 0.0635,
+   "untouched": 0.3092,
+   "seriousPlus": 0.22015,
+   "spent": 0,
+   "broke": 1
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "every foe attacks separately, 4 thugs",
+   "exchanges": 0.293,
+   "won": 1,
+   "anyGrievous": 0.0334,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.8536,
+   "seriousPlus": 0.03015,
+   "spent": 3.541,
+   "broke": 0.0017
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "3 players, 4 thugs",
+   "exchanges": 0.7962,
+   "won": 1,
+   "anyGrievous": 0.0394,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.7604,
+   "seriousPlus": 0.05446666666666705,
+   "spent": 3.6838,
+   "broke": 0.003666666666666667
+  },
+  {
+   "variant": "every 10 (PE1)",
+   "scene": "6 players, 4 thugs",
+   "exchanges": 0,
+   "won": 1,
+   "anyGrievous": 0,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 1,
+   "seriousPlus": 0,
+   "spent": 4.2542,
+   "broke": 0
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "brawl, 4 thugs with clubs",
+   "exchanges": 0.0624,
+   "won": 1,
+   "anyGrievous": 0.0044,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9824,
+   "seriousPlus": 0.0039,
+   "spent": 3.1096,
+   "broke": 0
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "brawl, one player blocks",
+   "exchanges": 0.4372,
+   "won": 1,
+   "anyGrievous": 0,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 1,
+   "seriousPlus": 0,
+   "spent": 3.1456,
+   "broke": 0.00005
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "fists only, 4 dockhands",
+   "exchanges": 0.1516,
+   "won": 1,
+   "anyGrievous": 0,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.958,
+   "seriousPlus": 0.0099,
+   "spent": 3.2438,
+   "broke": 0
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "gunfight in the open, 4 gunmen",
+   "exchanges": 0.0626,
+   "won": 1,
+   "anyGrievous": 0.0106,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9824,
+   "seriousPlus": 0.0044,
+   "spent": 3.1138,
+   "broke": 0
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "gunfight, both in cover",
+   "exchanges": 0.1348,
+   "won": 1,
+   "anyGrievous": 0.011,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.971,
+   "seriousPlus": 0.00735,
+   "spent": 4.5932,
+   "broke": 0.00105
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "named courier (+5, 2 Resolve) and 2 thugs",
+   "exchanges": 0.856,
+   "won": 1,
+   "anyGrievous": 0.2338,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.5212,
+   "seriousPlus": 0.12205,
+   "spent": 3.9398,
+   "broke": 0.0058
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "three named duellists (+5, 1 Resolve)",
+   "exchanges": 1.2536,
+   "won": 1,
+   "anyGrievous": 0.2338,
+   "anyMortal": 0.0036,
+   "pcMortal": 0.00095,
+   "untouched": 0.242,
+   "seriousPlus": 0.1881,
+   "spent": 4.9812,
+   "broke": 0.02615
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "creature: +5, tough hide, 2 threats, 2 Resolve",
+   "exchanges": 1.1612,
+   "won": 0.9976,
+   "anyGrievous": 0.1932,
+   "anyMortal": 0.0072,
+   "pcMortal": 0.0025,
+   "untouched": 0.7216,
+   "seriousPlus": 0.1325,
+   "spent": 4.243,
+   "broke": 0.0346
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "great foe: hide, 2 threats, 4 Resolve",
+   "exchanges": 1.6852,
+   "won": 0.9928,
+   "anyGrievous": 0.2884,
+   "anyMortal": 0.0198,
+   "pcMortal": 0.0077,
+   "untouched": 0.5948,
+   "seriousPlus": 0.21805,
+   "spent": 5.101,
+   "broke": 0.08515
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "great foe, party of six",
+   "exchanges": 2.4274,
+   "won": 0.9956,
+   "anyGrievous": 0.309,
+   "anyMortal": 0.0346,
+   "pcMortal": 0.008733333333333326,
+   "untouched": 0.5856,
+   "seriousPlus": 0.18636666666666615,
+   "spent": 9.2686,
+   "broke": 0.08690000000000053
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "great foe, party of three",
+   "exchanges": 1.543,
+   "won": 0.9846,
+   "anyGrievous": 0.3108,
+   "anyMortal": 0.0312,
+   "pcMortal": 0.013466666666666682,
+   "untouched": 0.5724,
+   "seriousPlus": 0.28726666666666756,
+   "spent": 4.1316,
+   "broke": 0.10666666666666622
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "great foe, nobody spends",
+   "exchanges": 3.592,
+   "won": 0.701,
+   "anyGrievous": 0.7542,
+   "anyMortal": 0.657,
+   "pcMortal": 0.4088,
+   "untouched": 0.1948,
+   "seriousPlus": 0.62075,
+   "spent": 0,
+   "broke": 0
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "great foe, 3 threats, 4 Resolve",
+   "exchanges": 2.7124,
+   "won": 0.9638,
+   "anyGrievous": 0.4276,
+   "anyMortal": 0.0786,
+   "pcMortal": 0.03195,
+   "untouched": 0.467,
+   "seriousPlus": 0.36065,
+   "spent": 6.871,
+   "broke": 0.17145
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "great foe, 3 threats, no hide",
+   "exchanges": 0.3528,
+   "won": 1,
+   "anyGrievous": 0.1376,
+   "anyMortal": 0.0012,
+   "pcMortal": 0.0003,
+   "untouched": 0.7934,
+   "seriousPlus": 0.09625,
+   "spent": 2.2124,
+   "broke": 0.0107
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "great foe at target 25",
+   "exchanges": 0.453,
+   "won": 0.999,
+   "anyGrievous": 0.1344,
+   "anyMortal": 0.0062,
+   "pcMortal": 0.0021,
+   "untouched": 0.7798,
+   "seriousPlus": 0.0896,
+   "spent": 3.0976,
+   "broke": 0.03325
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "great foe, party blocks with one",
+   "exchanges": 2.6518,
+   "won": 0.97,
+   "anyGrievous": 0.3508,
+   "anyMortal": 0.0718,
+   "pcMortal": 0.0333,
+   "untouched": 0.526,
+   "seriousPlus": 0.26625,
+   "spent": 6.136,
+   "broke": 0.13735
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "creature, all attack with +5",
+   "exchanges": 0.2414,
+   "won": 1,
+   "anyGrievous": 0.0376,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9408,
+   "seriousPlus": 0.02265,
+   "spent": 2.4198,
+   "broke": 0.0013
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "twelve thugs, one threat per three",
+   "exchanges": 1.8054,
+   "won": 0.9996,
+   "anyGrievous": 0.3474,
+   "anyMortal": 0.0118,
+   "pcMortal": 0.00305,
+   "untouched": 0.2236,
+   "seriousPlus": 0.3037,
+   "spent": 6.8574,
+   "broke": 0.08355
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "eight thugs",
+   "exchanges": 1.05,
+   "won": 1,
+   "anyGrievous": 0.212,
+   "anyMortal": 0.0008,
+   "pcMortal": 0.0002,
+   "untouched": 0.4092,
+   "seriousPlus": 0.1777,
+   "spent": 5.806,
+   "broke": 0.0183
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "no combat specialist, 4 thugs",
+   "exchanges": 0.1162,
+   "won": 1,
+   "anyGrievous": 0.0118,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9622,
+   "seriousPlus": 0.00895,
+   "spent": 3.6354,
+   "broke": 0.0006
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "party with no Resolve, 4 thugs",
+   "exchanges": 1.898,
+   "won": 0.994,
+   "anyGrievous": 0.4122,
+   "anyMortal": 0.2054,
+   "pcMortal": 0.06305,
+   "untouched": 0.4618,
+   "seriousPlus": 0.1849,
+   "spent": 0,
+   "broke": 1
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "hoarding party (never spends), 4 thugs",
+   "exchanges": 1.898,
+   "won": 0.994,
+   "anyGrievous": 0.4122,
+   "anyMortal": 0.2054,
+   "pcMortal": 0.06305,
+   "untouched": 0.4618,
+   "seriousPlus": 0.1849,
+   "spent": 0,
+   "broke": 0
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "free spending party, 4 thugs",
+   "exchanges": 0.0622,
+   "won": 1,
+   "anyGrievous": 0.0036,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9826,
+   "seriousPlus": 0.00385,
+   "spent": 3.1222,
+   "broke": 0.004
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "two players block, 4 thugs",
+   "exchanges": 1.1262,
+   "won": 1,
+   "anyGrievous": 0.0018,
+   "anyMortal": 0.0004,
+   "pcMortal": 0.0001,
+   "untouched": 0.997,
+   "seriousPlus": 0.0008,
+   "spent": 3.7128,
+   "broke": 0.00625
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "two block with no Resolve, 4 thugs",
+   "exchanges": 4.3792,
+   "won": 0.8944,
+   "anyGrievous": 0.5248,
+   "anyMortal": 0.2826,
+   "pcMortal": 0.10665,
+   "untouched": 0.3456,
+   "seriousPlus": 0.28505,
+   "spent": 0,
+   "broke": 1
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "every foe attacks separately, 4 thugs",
+   "exchanges": 0.0618,
+   "won": 1,
+   "anyGrievous": 0.0086,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9718,
+   "seriousPlus": 0.0074,
+   "spent": 3.1162,
+   "broke": 0.00055
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "3 players, 4 thugs",
+   "exchanges": 0.379,
+   "won": 1,
+   "anyGrievous": 0.0342,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.8878,
+   "seriousPlus": 0.03406666666666676,
+   "spent": 2.9844,
+   "broke": 0.002666666666666668
+  },
+  {
+   "variant": "owner candidate cuts 5/10/20",
+   "scene": "6 players, 4 thugs",
+   "exchanges": 0,
+   "won": 1,
+   "anyGrievous": 0,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 1,
+   "seriousPlus": 0,
+   "spent": 3.5886,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "brawl, 4 thugs with clubs",
+   "exchanges": 0.2964,
+   "won": 1,
+   "anyGrievous": 0.0212,
+   "anyMortal": 0.0118,
+   "pcMortal": 0.00295,
+   "untouched": 0.9158,
+   "seriousPlus": 0.01385,
+   "spent": 3.4916,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "brawl, one player blocks",
+   "exchanges": 0.803,
+   "won": 1,
+   "anyGrievous": 0.0002,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9996,
+   "seriousPlus": 0.0001,
+   "spent": 4.074,
+   "broke": 0.0001
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "fists only, 4 dockhands",
+   "exchanges": 0.5598,
+   "won": 1,
+   "anyGrievous": 0,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.8294,
+   "seriousPlus": 0.03015,
+   "spent": 4.0018,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "gunfight in the open, 4 gunmen",
+   "exchanges": 0.2968,
+   "won": 1,
+   "anyGrievous": 0.0558,
+   "anyMortal": 0.0214,
+   "pcMortal": 0.00535,
+   "untouched": 0.9154,
+   "seriousPlus": 0.02115,
+   "spent": 3.491,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "gunfight, both in cover",
+   "exchanges": 0.402,
+   "won": 1,
+   "anyGrievous": 0.042,
+   "anyMortal": 0.0256,
+   "pcMortal": 0.0064,
+   "untouched": 0.899,
+   "seriousPlus": 0.0256,
+   "spent": 5.085,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "named courier (+5, 2 Resolve) and 2 thugs",
+   "exchanges": 0.8796,
+   "won": 1,
+   "anyGrievous": 0.3238,
+   "anyMortal": 0.1556,
+   "pcMortal": 0.03945,
+   "untouched": 0.2908,
+   "seriousPlus": 0.18415,
+   "spent": 3.684,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "three named duellists (+5, 1 Resolve)",
+   "exchanges": 1.5698,
+   "won": 0.9994,
+   "anyGrievous": 0.334,
+   "anyMortal": 0.1942,
+   "pcMortal": 0.05435,
+   "untouched": 0.0794,
+   "seriousPlus": 0.2006,
+   "spent": 4.93,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "creature: +5, tough hide, 2 threats, 2 Resolve",
+   "exchanges": 1.5072,
+   "won": 0.9582,
+   "anyGrievous": 0.3718,
+   "anyMortal": 0.2298,
+   "pcMortal": 0.0896,
+   "untouched": 0.4722,
+   "seriousPlus": 0.29395,
+   "spent": 3.4448,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "great foe: hide, 2 threats, 4 Resolve",
+   "exchanges": 1.486,
+   "won": 0.9492,
+   "anyGrievous": 0.3744,
+   "anyMortal": 0.2358,
+   "pcMortal": 0.09705,
+   "untouched": 0.4774,
+   "seriousPlus": 0.29965,
+   "spent": 3.4164,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "great foe, party of six",
+   "exchanges": 1.4406,
+   "won": 0.9586,
+   "anyGrievous": 0.3778,
+   "anyMortal": 0.2622,
+   "pcMortal": 0.08370000000000051,
+   "untouched": 0.5326,
+   "seriousPlus": 0.2527333333333334,
+   "spent": 4.9846,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "great foe, party of three",
+   "exchanges": 1.4444,
+   "won": 0.9122,
+   "anyGrievous": 0.3978,
+   "anyMortal": 0.2478,
+   "pcMortal": 0.12979999999999992,
+   "untouched": 0.453,
+   "seriousPlus": 0.3842000000000001,
+   "spent": 2.8074,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "great foe, nobody spends",
+   "exchanges": 3.32,
+   "won": 0.8114,
+   "anyGrievous": 0.6736,
+   "anyMortal": 0.4954,
+   "pcMortal": 0.2434,
+   "untouched": 0.2074,
+   "seriousPlus": 0.6098,
+   "spent": 0,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "great foe, 3 threats, 4 Resolve",
+   "exchanges": 1.9112,
+   "won": 0.859,
+   "anyGrievous": 0.4954,
+   "anyMortal": 0.3614,
+   "pcMortal": 0.17655,
+   "untouched": 0.423,
+   "seriousPlus": 0.4454,
+   "spent": 3.7414,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "great foe, 3 threats, no hide",
+   "exchanges": 0.265,
+   "won": 0.9998,
+   "anyGrievous": 0.1132,
+   "anyMortal": 0.0604,
+   "pcMortal": 0.01695,
+   "untouched": 0.7926,
+   "seriousPlus": 0.0747,
+   "spent": 1.816,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "great foe at target 25",
+   "exchanges": 0.1794,
+   "won": 0.9994,
+   "anyGrievous": 0.0638,
+   "anyMortal": 0.0326,
+   "pcMortal": 0.00885,
+   "untouched": 0.8684,
+   "seriousPlus": 0.0406,
+   "spent": 2.435,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "great foe, party blocks with one",
+   "exchanges": 2.0124,
+   "won": 0.8898,
+   "anyGrievous": 0.4114,
+   "anyMortal": 0.2752,
+   "pcMortal": 0.1275,
+   "untouched": 0.4386,
+   "seriousPlus": 0.3453,
+   "spent": 4.0882,
+   "broke": 0.07465
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "creature, all attack with +5",
+   "exchanges": 0.3336,
+   "won": 0.9976,
+   "anyGrievous": 0.1344,
+   "anyMortal": 0.0736,
+   "pcMortal": 0.02285,
+   "untouched": 0.7672,
+   "seriousPlus": 0.09175,
+   "spent": 2.1208,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "twelve thugs, one threat per three",
+   "exchanges": 2.638,
+   "won": 0.9886,
+   "anyGrievous": 0.4426,
+   "anyMortal": 0.2894,
+   "pcMortal": 0.09415,
+   "untouched": 0.1266,
+   "seriousPlus": 0.3287,
+   "spent": 6.628,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "eight thugs",
+   "exchanges": 1.2632,
+   "won": 0.9996,
+   "anyGrievous": 0.2578,
+   "anyMortal": 0.157,
+   "pcMortal": 0.04305,
+   "untouched": 0.324,
+   "seriousPlus": 0.1698,
+   "spent": 5.5854,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "no combat specialist, 4 thugs",
+   "exchanges": 0.5718,
+   "won": 1,
+   "anyGrievous": 0.0514,
+   "anyMortal": 0.0282,
+   "pcMortal": 0.00705,
+   "untouched": 0.8288,
+   "seriousPlus": 0.02885,
+   "spent": 4.5178,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "party with no Resolve, 4 thugs",
+   "exchanges": 2.1802,
+   "won": 0.9986,
+   "anyGrievous": 0.2478,
+   "anyMortal": 0.148,
+   "pcMortal": 0.0427,
+   "untouched": 0.4006,
+   "seriousPlus": 0.16175,
+   "spent": 0,
+   "broke": 1
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "hoarding party (never spends), 4 thugs",
+   "exchanges": 2.1802,
+   "won": 0.9986,
+   "anyGrievous": 0.2478,
+   "anyMortal": 0.148,
+   "pcMortal": 0.0427,
+   "untouched": 0.4006,
+   "seriousPlus": 0.16175,
+   "spent": 0,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "free spending party, 4 thugs",
+   "exchanges": 0.2974,
+   "won": 1,
+   "anyGrievous": 0.0214,
+   "anyMortal": 0.0134,
+   "pcMortal": 0.00335,
+   "untouched": 0.9134,
+   "seriousPlus": 0.0145,
+   "spent": 3.527,
+   "broke": 0.0174
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "two players block, 4 thugs",
+   "exchanges": 1.3974,
+   "won": 1,
+   "anyGrievous": 0.0012,
+   "anyMortal": 0.0002,
+   "pcMortal": 0.00005,
+   "untouched": 0.9946,
+   "seriousPlus": 0.001,
+   "spent": 4.2954,
+   "broke": 0.01975
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "two block with no Resolve, 4 thugs",
+   "exchanges": 4.2582,
+   "won": 0.9498,
+   "anyGrievous": 0.31,
+   "anyMortal": 0.2016,
+   "pcMortal": 0.0635,
+   "untouched": 0.3092,
+   "seriousPlus": 0.22015,
+   "spent": 0,
+   "broke": 1
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "every foe attacks separately, 4 thugs",
+   "exchanges": 0.2906,
+   "won": 1,
+   "anyGrievous": 0.0522,
+   "anyMortal": 0.0312,
+   "pcMortal": 0.008,
+   "untouched": 0.856,
+   "seriousPlus": 0.02945,
+   "spent": 3.4862,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "3 players, 4 thugs",
+   "exchanges": 0.797,
+   "won": 1,
+   "anyGrievous": 0.0686,
+   "anyMortal": 0.0414,
+   "pcMortal": 0.01380000000000002,
+   "untouched": 0.7664,
+   "seriousPlus": 0.053800000000000445,
+   "spent": 3.6122,
+   "broke": 0
+  },
+  {
+   "variant": "every 10, no Resolve soak",
+   "scene": "6 players, 4 thugs",
+   "exchanges": 0,
+   "won": 1,
+   "anyGrievous": 0,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 1,
+   "seriousPlus": 0,
+   "spent": 4.2542,
+   "broke": 0
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "brawl, 4 thugs with clubs",
+   "exchanges": 1.305,
+   "won": 1,
+   "anyGrievous": 0.0732,
+   "anyMortal": 0.0002,
+   "pcMortal": 0.00005,
+   "untouched": 0.618,
+   "seriousPlus": 0.0723,
+   "spent": 3.6162,
+   "broke": 0.00395
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "brawl, one player blocks",
+   "exchanges": 1.8036,
+   "won": 1,
+   "anyGrievous": 0.0236,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.8538,
+   "seriousPlus": 0.0242,
+   "spent": 4.585,
+   "broke": 0.02155
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "fists only, 4 dockhands",
+   "exchanges": 1.5684,
+   "won": 1,
+   "anyGrievous": 0,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.537,
+   "seriousPlus": 0.09365,
+   "spent": 4.0284,
+   "broke": 0
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "gunfight in the open, 4 gunmen",
+   "exchanges": 1.303,
+   "won": 1,
+   "anyGrievous": 0.123,
+   "anyMortal": 0.0002,
+   "pcMortal": 0.00005,
+   "untouched": 0.6146,
+   "seriousPlus": 0.10815,
+   "spent": 3.7718,
+   "broke": 0.00965
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "gunfight, both in cover",
+   "exchanges": 1.3984,
+   "won": 1,
+   "anyGrievous": 0.0998,
+   "anyMortal": 0.0002,
+   "pcMortal": 0.00005,
+   "untouched": 0.6572,
+   "seriousPlus": 0.0966,
+   "spent": 5.228,
+   "broke": 0.0163
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "named courier (+5, 2 Resolve) and 2 thugs",
+   "exchanges": 2.0922,
+   "won": 1,
+   "anyGrievous": 0.2506,
+   "anyMortal": 0.0002,
+   "pcMortal": 0.00005,
+   "untouched": 0.1572,
+   "seriousPlus": 0.2922,
+   "spent": 4.8552,
+   "broke": 0.0283
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "three named duellists (+5, 1 Resolve)",
+   "exchanges": 3.0366,
+   "won": 1,
+   "anyGrievous": 0.3212,
+   "anyMortal": 0.007,
+   "pcMortal": 0.00175,
+   "untouched": 0.0206,
+   "seriousPlus": 0.32565,
+   "spent": 6.268,
+   "broke": 0.0552
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "creature: +5, tough hide, 2 threats, 2 Resolve",
+   "exchanges": 4.0608,
+   "won": 0.9736,
+   "anyGrievous": 0.398,
+   "anyMortal": 0.0436,
+   "pcMortal": 0.01335,
+   "untouched": 0.2702,
+   "seriousPlus": 0.46405,
+   "spent": 6.7146,
+   "broke": 0.1627
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "great foe: hide, 2 threats, 4 Resolve",
+   "exchanges": 5.2564,
+   "won": 0.9354,
+   "anyGrievous": 0.5096,
+   "anyMortal": 0.0964,
+   "pcMortal": 0.0333,
+   "untouched": 0.1946,
+   "seriousPlus": 0.6122,
+   "spent": 7.7504,
+   "broke": 0.2652
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "great foe, party of six",
+   "exchanges": 6.7384,
+   "won": 0.9032,
+   "anyGrievous": 0.6414,
+   "anyMortal": 0.1648,
+   "pcMortal": 0.04399999999999978,
+   "untouched": 0.1424,
+   "seriousPlus": 0.6309666666666692,
+   "spent": 12.9958,
+   "broke": 0.3235333333333347
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "great foe, party of three",
+   "exchanges": 4.8586,
+   "won": 0.923,
+   "anyGrievous": 0.5058,
+   "anyMortal": 0.1076,
+   "pcMortal": 0.04746666666666686,
+   "untouched": 0.184,
+   "seriousPlus": 0.6808666666666618,
+   "spent": 6.0122,
+   "broke": 0.30846666666666506
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "great foe, nobody spends",
+   "exchanges": 6.6114,
+   "won": 0.6194,
+   "anyGrievous": 0.8738,
+   "anyMortal": 0.7034,
+   "pcMortal": 0.38105,
+   "untouched": 0.0534,
+   "seriousPlus": 0.84315,
+   "spent": 0,
+   "broke": 0
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "great foe, 3 threats, 4 Resolve",
+   "exchanges": 6.6446,
+   "won": 0.8378,
+   "anyGrievous": 0.6916,
+   "anyMortal": 0.2208,
+   "pcMortal": 0.08605,
+   "untouched": 0.091,
+   "seriousPlus": 0.7879,
+   "spent": 9.2448,
+   "broke": 0.4424
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "great foe, 3 threats, no hide",
+   "exchanges": 2.0726,
+   "won": 0.9988,
+   "anyGrievous": 0.3498,
+   "anyMortal": 0.0182,
+   "pcMortal": 0.0053,
+   "untouched": 0.4208,
+   "seriousPlus": 0.43245,
+   "spent": 4.4102,
+   "broke": 0.083
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "great foe at target 25",
+   "exchanges": 2.4434,
+   "won": 0.994,
+   "anyGrievous": 0.3218,
+   "anyMortal": 0.0316,
+   "pcMortal": 0.0094,
+   "untouched": 0.3994,
+   "seriousPlus": 0.371,
+   "spent": 5.2352,
+   "broke": 0.1313
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "great foe, party blocks with one",
+   "exchanges": 6.6214,
+   "won": 0.8394,
+   "anyGrievous": 0.5882,
+   "anyMortal": 0.2126,
+   "pcMortal": 0.0841,
+   "untouched": 0.154,
+   "seriousPlus": 0.668,
+   "spent": 8.9934,
+   "broke": 0.4327
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "creature, all attack with +5",
+   "exchanges": 2.032,
+   "won": 1,
+   "anyGrievous": 0.1798,
+   "anyMortal": 0.0036,
+   "pcMortal": 0.00095,
+   "untouched": 0.5766,
+   "seriousPlus": 0.2021,
+   "spent": 4.1744,
+   "broke": 0.02935
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "twelve thugs, one threat per three",
+   "exchanges": 3.4776,
+   "won": 0.9998,
+   "anyGrievous": 0.3694,
+   "anyMortal": 0.0116,
+   "pcMortal": 0.0029,
+   "untouched": 0.0522,
+   "seriousPlus": 0.40155,
+   "spent": 7.3562,
+   "broke": 0.09595
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "eight thugs",
+   "exchanges": 2.2502,
+   "won": 1,
+   "anyGrievous": 0.2584,
+   "anyMortal": 0.0036,
+   "pcMortal": 0.0009,
+   "untouched": 0.1448,
+   "seriousPlus": 0.27295,
+   "spent": 6.072,
+   "broke": 0.0458
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "no combat specialist, 4 thugs",
+   "exchanges": 1.569,
+   "won": 1,
+   "anyGrievous": 0.0856,
+   "anyMortal": 0.0002,
+   "pcMortal": 0.00005,
+   "untouched": 0.5536,
+   "seriousPlus": 0.0903,
+   "spent": 4.6684,
+   "broke": 0.0095
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "party with no Resolve, 4 thugs",
+   "exchanges": 3.2184,
+   "won": 0.9992,
+   "anyGrievous": 0.3064,
+   "anyMortal": 0.188,
+   "pcMortal": 0.0554,
+   "untouched": 0.2796,
+   "seriousPlus": 0.20795,
+   "spent": 0,
+   "broke": 1
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "hoarding party (never spends), 4 thugs",
+   "exchanges": 3.2184,
+   "won": 0.9992,
+   "anyGrievous": 0.3064,
+   "anyMortal": 0.188,
+   "pcMortal": 0.0554,
+   "untouched": 0.2796,
+   "seriousPlus": 0.20795,
+   "spent": 0,
+   "broke": 0
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "free spending party, 4 thugs",
+   "exchanges": 1.3022,
+   "won": 1,
+   "anyGrievous": 0.0758,
+   "anyMortal": 0.0014,
+   "pcMortal": 0.00035,
+   "untouched": 0.6166,
+   "seriousPlus": 0.0725,
+   "spent": 3.6512,
+   "broke": 0.0229
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "two players block, 4 thugs",
+   "exchanges": 2.3998,
+   "won": 1,
+   "anyGrievous": 0.0052,
+   "anyMortal": 0.0022,
+   "pcMortal": 0.00055,
+   "untouched": 0.9762,
+   "seriousPlus": 0.0045,
+   "spent": 5.0704,
+   "broke": 0.0663
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "two block with no Resolve, 4 thugs",
+   "exchanges": 5.216,
+   "won": 0.9526,
+   "anyGrievous": 0.3222,
+   "anyMortal": 0.209,
+   "pcMortal": 0.06365,
+   "untouched": 0.2676,
+   "seriousPlus": 0.23565,
+   "spent": 0,
+   "broke": 1
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "every foe attacks separately, 4 thugs",
+   "exchanges": 1.3026,
+   "won": 1,
+   "anyGrievous": 0.151,
+   "anyMortal": 0.001,
+   "pcMortal": 0.00025,
+   "untouched": 0.343,
+   "seriousPlus": 0.16295,
+   "spent": 3.7768,
+   "broke": 0.01115
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "3 players, 4 thugs",
+   "exchanges": 1.8032,
+   "won": 1,
+   "anyGrievous": 0.0906,
+   "anyMortal": 0.0002,
+   "pcMortal": 0.00006666666666666666,
+   "untouched": 0.5386,
+   "seriousPlus": 0.12339999999999991,
+   "spent": 3.7592,
+   "broke": 0.012533333333333367
+  },
+  {
+   "variant": "threats land even if the maker is out (rejected)",
+   "scene": "6 players, 4 thugs",
+   "exchanges": 1,
+   "won": 1,
+   "anyGrievous": 0.0558,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.6782,
+   "seriousPlus": 0.03879999999999962,
+   "spent": 4.3378,
+   "broke": 0.0012000000000000003
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "brawl, 4 thugs with clubs",
+   "exchanges": 0.2982,
+   "won": 1,
+   "anyGrievous": 0.0126,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9152,
+   "seriousPlus": 0.01395,
+   "spent": 3.5104,
+   "broke": 0.00035
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "brawl, one player blocks",
+   "exchanges": 0.8028,
+   "won": 1,
+   "anyGrievous": 0,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9996,
+   "seriousPlus": 0,
+   "spent": 4.0734,
+   "broke": 0.0001
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "fists only, 4 dockhands",
+   "exchanges": 0.5598,
+   "won": 1,
+   "anyGrievous": 0,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.8294,
+   "seriousPlus": 0.03015,
+   "spent": 4.0018,
+   "broke": 0
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "gunfight in the open, 4 gunmen",
+   "exchanges": 0.2966,
+   "won": 1,
+   "anyGrievous": 0.0218,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9168,
+   "seriousPlus": 0.0208,
+   "spent": 3.5344,
+   "broke": 0.0006
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "gunfight, both in cover",
+   "exchanges": 0.3978,
+   "won": 1,
+   "anyGrievous": 0.0256,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.902,
+   "seriousPlus": 0.02485,
+   "spent": 5.1126,
+   "broke": 0.0045
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "named courier (+5, 2 Resolve) and 2 thugs",
+   "exchanges": 1.1058,
+   "won": 1,
+   "anyGrievous": 0.1758,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.232,
+   "seriousPlus": 0.211,
+   "spent": 4.6854,
+   "broke": 0.01225
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "three named duellists (+5, 1 Resolve)",
+   "exchanges": 2.0082,
+   "won": 1,
+   "anyGrievous": 0.2336,
+   "anyMortal": 0.0026,
+   "pcMortal": 0.00065,
+   "untouched": 0.0408,
+   "seriousPlus": 0.23335,
+   "spent": 6.0648,
+   "broke": 0.0324
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "creature: +5, tough hide, 2 threats, 2 Resolve",
+   "exchanges": 3.1308,
+   "won": 0.977,
+   "anyGrievous": 0.3776,
+   "anyMortal": 0.0398,
+   "pcMortal": 0.0121,
+   "untouched": 0.2862,
+   "seriousPlus": 0.4462,
+   "spent": 6.6858,
+   "broke": 0.1531
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "great foe: hide, 2 threats, 4 Resolve",
+   "exchanges": 4.288,
+   "won": 0.9324,
+   "anyGrievous": 0.4862,
+   "anyMortal": 0.088,
+   "pcMortal": 0.0302,
+   "untouched": 0.2098,
+   "seriousPlus": 0.59245,
+   "spent": 7.6,
+   "broke": 0.24945
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "great foe, party of six",
+   "exchanges": 5.7818,
+   "won": 0.9044,
+   "anyGrievous": 0.6268,
+   "anyMortal": 0.1512,
+   "pcMortal": 0.039099999999999815,
+   "untouched": 0.1458,
+   "seriousPlus": 0.616300000000001,
+   "spent": 12.8318,
+   "broke": 0.3018333333333349
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "great foe, party of three",
+   "exchanges": 3.8348,
+   "won": 0.9332,
+   "anyGrievous": 0.4808,
+   "anyMortal": 0.0902,
+   "pcMortal": 0.038600000000000134,
+   "untouched": 0.202,
+   "seriousPlus": 0.6540666666666627,
+   "spent": 5.8834,
+   "broke": 0.2763333333333323
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "great foe, nobody spends",
+   "exchanges": 6.0534,
+   "won": 0.6328,
+   "anyGrievous": 0.8708,
+   "anyMortal": 0.696,
+   "pcMortal": 0.3709,
+   "untouched": 0.052,
+   "seriousPlus": 0.83825,
+   "spent": 0,
+   "broke": 0
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "great foe, 3 threats, 4 Resolve",
+   "exchanges": 5.8442,
+   "won": 0.8384,
+   "anyGrievous": 0.6854,
+   "anyMortal": 0.2138,
+   "pcMortal": 0.08365,
+   "untouched": 0.095,
+   "seriousPlus": 0.7782,
+   "spent": 9.2192,
+   "broke": 0.4306
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "great foe, 3 threats, no hide",
+   "exchanges": 1.0778,
+   "won": 0.9988,
+   "anyGrievous": 0.2716,
+   "anyMortal": 0.0102,
+   "pcMortal": 0.00285,
+   "untouched": 0.4542,
+   "seriousPlus": 0.3449,
+   "spent": 4.1452,
+   "broke": 0.05755
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "great foe at target 25",
+   "exchanges": 1.4488,
+   "won": 0.9944,
+   "anyGrievous": 0.2454,
+   "anyMortal": 0.0196,
+   "pcMortal": 0.0063,
+   "untouched": 0.4566,
+   "seriousPlus": 0.29315,
+   "spent": 5.019,
+   "broke": 0.09955
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "great foe, party blocks with one",
+   "exchanges": 5.7888,
+   "won": 0.883,
+   "anyGrievous": 0.517,
+   "anyMortal": 0.1262,
+   "pcMortal": 0.0462,
+   "untouched": 0.1522,
+   "seriousPlus": 0.68535,
+   "spent": 8.694,
+   "broke": 0.3618
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "creature, all attack with +5",
+   "exchanges": 1.0268,
+   "won": 1,
+   "anyGrievous": 0.1452,
+   "anyMortal": 0.0018,
+   "pcMortal": 0.00045,
+   "untouched": 0.641,
+   "seriousPlus": 0.16965,
+   "spent": 4.0624,
+   "broke": 0.02125
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "twelve thugs, one threat per three",
+   "exchanges": 2.4534,
+   "won": 0.9998,
+   "anyGrievous": 0.2882,
+   "anyMortal": 0.0052,
+   "pcMortal": 0.0013,
+   "untouched": 0.1256,
+   "seriousPlus": 0.30965,
+   "spent": 7.1756,
+   "broke": 0.0602
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "eight thugs",
+   "exchanges": 1.2372,
+   "won": 1,
+   "anyGrievous": 0.1574,
+   "anyMortal": 0.0006,
+   "pcMortal": 0.00015,
+   "untouched": 0.3112,
+   "seriousPlus": 0.1694,
+   "spent": 5.864,
+   "broke": 0.01585
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "no combat specialist, 4 thugs",
+   "exchanges": 0.5738,
+   "won": 1,
+   "anyGrievous": 0.028,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.8302,
+   "seriousPlus": 0.0285,
+   "spent": 4.5628,
+   "broke": 0.0023
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "party with no Resolve, 4 thugs",
+   "exchanges": 2.1802,
+   "won": 0.9986,
+   "anyGrievous": 0.2478,
+   "anyMortal": 0.148,
+   "pcMortal": 0.0427,
+   "untouched": 0.4006,
+   "seriousPlus": 0.16175,
+   "spent": 0,
+   "broke": 1
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "hoarding party (never spends), 4 thugs",
+   "exchanges": 2.1802,
+   "won": 0.9986,
+   "anyGrievous": 0.2478,
+   "anyMortal": 0.148,
+   "pcMortal": 0.0427,
+   "untouched": 0.4006,
+   "seriousPlus": 0.16175,
+   "spent": 0,
+   "broke": 0
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "free spending party, 4 thugs",
+   "exchanges": 0.298,
+   "won": 1,
+   "anyGrievous": 0.0132,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9144,
+   "seriousPlus": 0.0143,
+   "spent": 3.5444,
+   "broke": 0.01895
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "two players block, 4 thugs",
+   "exchanges": 1.3914,
+   "won": 1,
+   "anyGrievous": 0,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.9796,
+   "seriousPlus": 0,
+   "spent": 4.2874,
+   "broke": 0.01905
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "two block with no Resolve, 4 thugs",
+   "exchanges": 3.7612,
+   "won": 0.997,
+   "anyGrievous": 0,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.0288,
+   "seriousPlus": 0.0612,
+   "spent": 0,
+   "broke": 1
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "every foe attacks separately, 4 thugs",
+   "exchanges": 0.293,
+   "won": 1,
+   "anyGrievous": 0.0334,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.8536,
+   "seriousPlus": 0.03015,
+   "spent": 3.541,
+   "broke": 0.0017
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "3 players, 4 thugs",
+   "exchanges": 0.7962,
+   "won": 1,
+   "anyGrievous": 0.0394,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 0.7604,
+   "seriousPlus": 0.05446666666666705,
+   "spent": 3.6838,
+   "broke": 0.003666666666666667
+  },
+  {
+   "variant": "W1.2d replacement block",
+   "scene": "6 players, 4 thugs",
+   "exchanges": 0,
+   "won": 1,
+   "anyGrievous": 0,
+   "anyMortal": 0,
+   "pcMortal": 0,
+   "untouched": 1,
+   "seriousPlus": 0,
+   "spent": 4.2542,
+   "broke": 0
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+# GM rules reference
+
+**Playtest Edition 1. For the GM.** Players can read this without spoiling anything, but they don't need it. It adds only what the [rules of play](../rules/rules.md) leave to you.
+
+## Decide before the dice
+
+For every roll, fix these before anyone picks up a die, and say all of them aloud except hidden facts:
+
+1. **Target:** 12, 18, 25 or 32, after moving it for "one step harder".
+2. **Success:** what they get.
+3. **Extra:** what every full 10 over gets them.
+4. **Miss:** what it costs.
+
+After the roll, apply what you said. Don't soften it, sharpen it or bargain. If a miss would stop the story, you have chosen the wrong cost: use lost time, a worse position, attention or a debt, and let them carry on.
+
+If there's a hidden reason something can't work, don't ask for a roll. Describe what they see.
+
+**Which target?** Start at 18. Use 12 if a capable person would usually manage and only the pressure makes it doubtful. Use 25 if a specialist would be proud of it. Use 32 only when you would be amazed. If you would accept no result at all, it's impossible, and you should say so.
+
+| Chance of success | 12 | 18 | 25 | 32 |
+|---|---|---|---|---|
+| +0, no Resolve | 45% | 29% | 20% | 11% |
+| +2, no Resolve | 55% | 30% | 23% | 13% |
+| +5, no Resolve | 70% | 40% | 28% | 17% |
+| +5, spending up to 1 | 100% | 95% | 71% | 49% |
+| +5, spending up to 2 | 100% | 100% | 100% | 89% |
+| +5 with +3 help, no Resolve | 85% | 55% | 30% | 22% |
+
+A +2 is barely better than +0 at 18 without help or Resolve. If you want ordinary competence to matter, use 12.
+
+## Opponents
+
+Write each one on a single line. You need their rating, what they hit with, what they want and when they stop.
+
+| | Ordinary | Important | Great |
+|---|---|---|---|
+| **Who** | Thugs, guards, stray dogs | A rival, a killer, a lieutenant | A monster or a legend |
+| **Rating** | +2 or +3 | +5 | +5 to +8 |
+| **Resolve** | None | 1 or 2 | One for each player |
+| **Threats each exchange** | One for every two of them, or one for every four in a crowd | One | Two, or three for a climax |
+| **Protection** | None | None, or one level | Usually one level |
+| **Out when** | One serious harm, or two minor | Grievous, or a second serious (three minor count as one serious) | Grievous, or it has lost all its threats |
+| **Stops when** | More than half the group is out | They can't get what they came for | It can't get what it came for |
+
+**A great opponent's body is its list of threats.** Write down what it does: *bite, tail, scream*. Each serious harm takes one away for good. The attacker chooses which one if they aimed for it, and you choose if they didn't. Minor harm doesn't slow it down.
+
+**Opponents use the same rules as players.** They roll, take free rolls, spend Resolve, soften harm and counter. They have no cards. Only one of them can counter each action.
+
+**How many?** Two ordinary opponents for each player is a hard fight. One for each player is a quick one. One important opponent with two or three ordinary ones is a good scene. A great opponent alone is a major event. Expect somebody to be badly hurt.
+
+**Fights should be about something.** Decide what the other side wants. Most fights end when somebody gets it, loses it or decides it isn't worth it. Before the first exchange, make sure the players can see at least one way to get out and one way to succeed other than beating everyone.
+
+**Things that can't be beaten.** Some beings have no line. Say so before anyone commits: "You realise bullets will mean nothing to it." Then say what can be done, such as hide, bargain, close the door or give it back what was taken.
+
+## Running an exchange
+
+1. Turn over a World card. Read the first two lines aloud.
+2. Announce every threat: who, to whom and what it would hurt. Put a token by each target.
+3. Let every player act.
+4. Roll the threats that are left, at 18 (12 if the target can't defend themselves, one step harder for cover).
+5. Move the danger forward: fire spreads, the car pulls away.
+
+Split a threat evenly among the players unless the opponent has a reason not to. If several opponents go for one person, say so first.
+
+**Surprise.** If the players surprise the enemy, there are no threats in the first exchange, and attacks are at 12. If the enemy surprises the players, the threats of the first exchange are already under way.
+
+**Big battles.** Don't roll for armies. Give the players three things to do that would change the battle, and let them choose. Treat any group beside them as a single opponent with one threat. If nobody opposes a group, it simply gets where it's going.
+
+**Chases** use the same exchanges. Escape means getting two areas ahead or out of sight.
+
+## Injuries to the players
+
+Name what a threat would hurt when you announce it. When it lands, that's what gets hurt. Vary it: hands, legs, eyes, breath, nerve.
+
+When a character is dying, say it plainly and say who can reach them. When an injury will get worse, warn the player before it does.
+
+## Finding things out
+
+If the characters look in the right place in a sensible way, **give them the clue without a roll**. Roll when time, danger or another person stands in the way, or for something extra. Put every essential fact in at least two places. A miss can cost time, attention or safety. It never makes a visible fact disappear.
+
+## Workings
+
+Before a working appears in play, write six lines and don't change them:
+
+| | |
+|---|---|
+| **Does** | The effect, and how big |
+| **Needs** | Every thing, word, sound or person it really requires |
+| **Where and when** | The conditions |
+| **Leaves behind** | What it uses up or changes |
+| **Who can notice** | People, and other things |
+| **What people get wrong** | Any difference between the notes and the truth |
+
+- **All the needs are met and they've practised it:** it works. Under pressure, 18.
+- **They've only read about it:** 18, or 25 under pressure.
+- **Something is missing:** no roll. Describe exactly what happens. Never say "it fails because".
+- **They missed:** the cost you named. The needs may still be met, so they can try again once something changes.
+- **They mix two workings, or leave a step out:** check it against the six lines. If the needs are met, it works. If you can't tell, choose an answer now, write it down and keep to it.
+
+**Attention.** Each time the characters do a *new* working, or use one in a new place, turn over a World card privately, read its **Notice** line and apply it if it makes sense. "Nothing notices" is a perfectly good answer. Don't draw for repeats or for looking.
+
+**When a working stops working.** Magic wears out when a great many people lean on the same thing. Nobody knows this for sure, so don't explain it. If a working stops, decide the true cause first, then make sure the characters could find it: it works elsewhere, a different material works or someone else has the same trouble. You are never punishing a player for using something twice.
+
+## Ending a section
+
+End it when a real question has been answered or left behind. Go round the table once and ask what changed and what it cost. Give everyone 2 Resolve, and 1 more to anyone who learned something important by risking or losing something. Treat injuries, make improvements and trade cards. If you like, turn over a World card and use its **Later** line for something the world does next.
+
+## If you're stuck
+
+- **A rule is missing.** Pick the closest one here, say it aloud, use it for the rest of the night and write it down for us.
+- **The plan is brilliant and breaks your scenario.** Let it work.
+- **The players argue.** Ask each person what their character is doing right now, then make the threats move.
+- **Someone has been quiet.** Point the next threat, or the next question, at them.

@@ -1,0 +1,81 @@
+// The card source for Playtest Edition 1. Names and intent are carried forward from W1.2d;
+// the wording is rewritten so each card can be used without the designer. Run: node build-cards.mjs
+import { writeFileSync } from 'node:fs'
+const world = [
+  // name, everyone (+3 to ...), draw verbs, notice (workings), later (end of section)
+  ['They Have Noticed', 'spotting or avoiding whoever is watching', 'Discover', 'Deceive', 'Something intelligent notices the working.', 'Someone who lost interest in the characters takes it up again.'],
+  ['Fortune Smiles', 'taking advantage of a lucky opening', 'Exploit', 'Support', 'The working also does something small and helpful.', 'Something the characters did well brings an unexpected benefit.'],
+  ['Unfinished Business', 'dealing directly with an announced threat', 'Recover', 'Discover', 'A connection made by the working stays open for now.', 'An old matter comes back.'],
+  ['Common Ground', 'finding something you both want', 'Support', 'Pressure', 'Whatever notices finds something in common with you.', 'Two groups start to cooperate.'],
+  ['A Fragile Balance', 'protecting or holding something steady', 'Protect', 'Manipulate', 'The working holds, but anyone can see it won’t for long.', 'An arrangement comes under strain.'],
+  ['The Missing Piece', 'finding out something you don’t know', 'Discover', 'Exploit', 'You learn one true thing about how the working works.', 'Someone else makes a discovery of their own.'],
+  ['A Debt Remembered', 'calling on a promise or a debt', 'Pressure', 'Support', 'If anything out there owes or is owed, it remembers.', 'A promise is kept.'],
+  ['The Quiet Before', 'preparing for what comes next', 'Recover', 'Discover', 'Nothing notices.', 'Something settles down.'],
+  ['Paths Cross', 'doing something together', 'Maneuver', 'Support', 'Two strange things nearby affect each other.', 'Two separate stories meet.'],
+  ['Against the Current', 'standing up to pressure', 'Protect', 'Pressure', 'The working meets resistance. It succeeds, but slowly.', 'An institution refuses to change.'],
+  ['A Better World', 'protecting other people', 'Protect', 'Support', 'The working does some good beyond what you intended.', 'A community is better off.'],
+  ['Misunderstood', 'using what someone wrongly believes', 'Deceive', 'Exploit', 'Someone notices and gets the wrong idea.', 'The characters gain a reputation that isn’t accurate.'],
+  ['The Unseen Hand', 'noticing that somebody has interfered', 'Discover', 'Manipulate', 'Something that was already involved takes a hand.', 'Someone the characters haven’t met changes events.'],
+  ['Familiar Ground', 'using what you know about this place', 'Maneuver', 'Discover', 'Something recognizes how you work.', 'Someone from before comes back.'],
+  ['New Horizons', 'trying a different approach', 'Discover', 'Maneuver', 'You glimpse something else this working could do.', 'Research opens a new possibility.'],
+  ['Let Sleeping Things Lie', 'avoiding a confrontation', 'Deceive', 'Recover', 'Something is asleep nearby. It stays asleep this time.', 'A conflict fades.'],
+  ['Broken Rhythm', 'interrupting someone', 'Pressure', 'Maneuver', 'The working stops as soon as it has done its job.', 'A familiar pattern changes.'],
+  ['A Dangerous Gamble', 'an action where you accept a worse result if you miss, named before you roll (+5 instead of +3)', 'Exploit', 'Manipulate', 'You find out what the working depends on.', 'A risk someone took earlier turns out to matter.'],
+  ['Stand Together', 'an action somebody is helping you with', 'Support', 'Protect', 'If two workings are active, they strengthen each other.', 'An alliance grows stronger.'],
+  ['The Opening', 'attacking or using an exposed weakness', 'Assault', 'Exploit', 'Something that was closed can now be opened.', 'A new way in or out appears.'],
+  ['Word Travels', 'asking around or gathering information', 'Discover', 'Pressure', 'Someone hears about it later.', 'The characters’ reputation spreads.'],
+  ['A Moment Beyond', 'making sense of something strange', 'Discover', 'Manipulate', 'For a moment you perceive something people normally can’t.', 'Somebody understands a little more than they did.'],
+  ['Tables Turn', 'changing your position', 'Maneuver', 'Assault', 'Whatever you were reaching towards can reach back.', 'The balance of power shifts.'],
+  ['Life Goes On', 'getting away or recovering', 'Recover', 'Maneuver', 'Nothing notices.', 'The world moves on without the characters.'],
+]
+const agency = [
+  // name, family, when, for whom, text
+  ['Against the Odds', 'Performance', 'After', 'you', 'You are still short of the target. Add 5.'],
+  ['Second Chance', 'Performance', 'After', 'you', 'Play this on your first die, before any free rolls or Resolve. Roll it again and keep the new roll.'],
+  ['Make It Count', 'Performance', 'Before', 'you', 'You are using a weakness you have actually discovered. Say what it is. Add 7.'],
+  ['In the Zone', 'Performance', 'Before', 'you', 'Ignore everything that makes this action a step harder because of noise, pain, fear or confusion.'],
+  ['One Last Effort', 'Performance', 'After', 'you', 'You spent Resolve on this roll and are still short. Add 5.'],
+  ['Trust Your Instincts', 'Knowledge', 'Any time', 'you', 'Name two things you could do next. The GM tells you which one your character thinks is safer, and why.'],
+  ['Not Today', 'Protection', 'Threat', 'you', 'Say what saves you. Lower one harm to you by one level. You can soften it with Resolve as well.'],
+  ['Close Call', 'Protection', 'After', 'you', 'You missed. You still fail, but you aren’t hurt by it.'],
+  ['Take Cover', 'Protection', 'Threat', 'you', 'There is cover within reach and you get to it. The threat becomes one step harder.'],
+  ['Stand Your Ground', 'Protection', 'Threat', 'you', 'Something is about to push, drag or drive you back. It doesn’t.'],
+  ['I’ve Got You', 'Protection', 'Threat', 'someone near you', 'Pull them clear. The threat doesn’t reach them. This uses your action, so you can’t have acted yet this exchange.'],
+  ['Take the Hit', 'Protection', 'Threat', 'someone near you', 'You get in the way. The harm happens to you instead. You can soften it.'],
+  ['Perfect Timing', 'Opportunity', 'Any time', 'you', 'You were waiting for this. If you haven’t acted this exchange, act right now, before whatever is about to happen.'],
+  ['A Way Out', 'Opportunity', 'Any time', 'you', 'The GM shows you a way out you hadn’t noticed. If there really is none, take this card back.'],
+  ['Keep Moving', 'Opportunity', 'Before', 'you', 'Move up to two areas as part of this action, even past someone who wants to stop you.'],
+  ['Turn the Tables', 'Opportunity', 'Before', 'you', 'Say how something in the scene helps you. One reason this action is a step harder no longer counts.'],
+  ['Distraction', 'Opportunity', 'Before', 'an ally', 'Say how you draw attention. Your ally’s target is not looking: the ally adds 5.'],
+  ['Out of Reach', 'Opportunity', 'Threat', 'you', 'You slip into the next area if you could get there. A threat that can’t follow you misses.'],
+  ['An Old Favor', 'Story', 'Any time', 'you', 'You know someone here slightly. Say how. They are willing to listen, but they don’t have to help.'],
+  ['Just What I Needed', 'Story', 'Any time', 'you', 'You have an ordinary object with you that you could reasonably be carrying. Not a weapon or something rare.'],
+  ['I Know This Place', 'Story', 'Any time', 'you', 'You have been here before. Say why, and name one ordinary thing you remember that is true.'],
+  ['A Face in the Crowd', 'Story', 'Any time', 'you', 'There are people around, and you vanish among them. Nobody finds you until you do something noticeable.'],
+  ['Word Gets Around', 'Story', 'Any time', 'you', 'Name someone who would have heard something. The GM tells you one rumour they know. It may be wrong.'],
+  ['Remember What You Owe', 'Story', 'Any time', 'you', 'Remind someone of a debt or promise already part of the story. They take it seriously. What they do is up to them.'],
+  ['A Moment of Clarity', 'Knowledge', 'Any time', 'you', 'The GM points out a connection between two things you already know.'],
+  ['Something Isn’t Right', 'Knowledge', 'Any time', 'you', 'Ask what is wrong with this scene. The GM names one thing you can see that doesn’t fit, or tells you there’s nothing.'],
+  ['I’ve Seen This Before', 'Knowledge', 'Before', 'you', 'Say when you dealt with something like this. Add 5.'],
+  ['Read the Room', 'Knowledge', 'Any time', 'you', 'The GM tells you who here is most afraid, angry or eager, and how it shows.'],
+  ['What Are We Missing?', 'Knowledge', 'Any time', 'you', 'The GM tells you what kind of thing you still need to find, and one place you could look.'],
+  ['Know Your Enemy', 'Knowledge', 'Any time', 'you', 'You have seen this opponent in action. The GM tells you one thing it can’t do or doesn’t like.'],
+  ['Better Together', 'Cooperation', 'Before', 'an ally you are helping', 'Your help gives them 5 instead of 3.'],
+  ['On My Signal', 'Cooperation', 'Before', 'you and an ally', 'You both act now, at the same moment. If either of you succeeds, the other’s miss has no cost.'],
+  ['Cover Me', 'Cooperation', 'Before', 'an ally', 'Nobody can counter or interrupt this action.'],
+  ['Keep It Together', 'Cooperation', 'Threat', 'anyone who can hear you', 'Fear or panic is about to make someone do something. It doesn’t.'],
+  ['Make Do', 'Cooperation', 'Before', 'you', 'You don’t have the right tool. Say what you use instead. It works just as well this once.'],
+  ['Buy Us Time', 'Cooperation', 'Threat', 'everyone', 'Say what holds it back. One threat doesn’t happen until the end of the next exchange. It is still coming.'],
+]
+const id = (prefix, i) => `${prefix}${String(i + 1).padStart(2, '0')}`
+const deck = {
+  edition: 'PE1', date: '2026-12-27', source: 'Names and intent carried forward from Warehouse W1.2d; wording rewritten for Playtest Edition 1.',
+  verbs: {
+    Assault: 'hurt or overpower someone', Deceive: 'fool someone', Discover: 'find out something new', Exploit: 'use a weakness or an opening',
+    Maneuver: 'get into or out of a place or position', Manipulate: 'change how an object, a machine or a working behaves', Pressure: 'make someone act or back down',
+    Protect: 'stop harm from happening', Recover: 'get something or someone back, or treat harm', Support: 'make someone else’s action succeed or win their trust' },
+  world: world.map(([name, bonus, a, b, notice, later], i) => ({ id: id('W', i), name, everyone: `+3 to ${bonus}`.replace(/^\+3 to an action where you accept/, '+5 if you accept').replace(' (+5 instead of +3)', ''), draw: [a, b], notice, later })),
+  agency: agency.map(([name, family, when, whom, text], i) => ({ id: id('A', i), name, family, when, for: whom, text })),
+}
+writeFileSync(new URL('./cards.json', import.meta.url), JSON.stringify(deck, null, 1) + '\n')
+console.log(deck.world.length, deck.agency.length, deck.world[17].everyone)
