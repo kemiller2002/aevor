@@ -1,0 +1,53 @@
+## Margin bands: percent of all attempts landing in each band (share of successes in brackets)
+
+owner candidate 0/5/10/20
+  ordinary foe +3 vs 18, no Resolve      hit  30.0 | 2.5 [8]  7.3 [24]  11.5 [38]  8.8 [29]
+  ordinary foe +3 vs 25 (cover)          hit  24.8 | 7.5 [30]  6.8 [27]  4.2 [17]  6.3 [25]
+  ordinary foe +3 vs 12 (exposed)        hit  60.0 | 25.0 [42]  6.5 [11]  14.3 [24]  14.3 [24]
+  named foe +5 vs 18, spends 1           hit  94.8 | 27.5 [29]  24.2 [26]  22.5 [24]  20.5 [22]
+  specialist +5 vs 18, no Resolve        hit  40.0 | 10.8 [27]  6.0 [15]  13.6 [34]  9.7 [24]
+  specialist +5 vs 18, spends up to 2    hit 100.0 | 27.5 [28]  26.9 [27]  23.7 [24]  21.9 [22]
+  capable +2 vs 18, no Resolve           hit  30.0 | 3.8 [13]  7.5 [25]  10.2 [34]  8.6 [29]
+  untrained 0 vs 18, no Resolve          hit  29.2 | 6.0 [21]  7.5 [26]  7.8 [27]  8.0 [27]
+
+0/5/15/25
+  ordinary foe +3 vs 18, no Resolve      hit  30.0 | 2.5 [8]  14.8 [49]  5.6 [19]  7.2 [24]
+  ordinary foe +3 vs 25 (cover)          hit  24.8 | 7.5 [30]  9.0 [36]  4.2 [17]  4.1 [17]
+  ordinary foe +3 vs 12 (exposed)        hit  60.0 | 25.0 [42]  13.3 [22]  12.6 [21]  9.1 [15]
+  named foe +5 vs 18, spends 1           hit  94.8 | 27.5 [29]  36.6 [39]  15.4 [16]  15.2 [16]
+  specialist +5 vs 18, no Resolve        hit  40.0 | 10.8 [27]  13.5 [34]  7.8 [19]  8.0 [20]
+  specialist +5 vs 18, spends up to 2    hit 100.0 | 27.5 [28]  40.3 [40]  16.0 [16]  16.2 [16]
+  capable +2 vs 18, no Resolve           hit  30.0 | 3.8 [13]  14.8 [49]  4.8 [16]  6.7 [23]
+  untrained 0 vs 18, no Resolve          hit  29.2 | 6.0 [21]  13.6 [46]  3.9 [13]  5.8 [20]
+
+0/10/20/30
+  ordinary foe +3 vs 18, no Resolve      hit  30.0 | 9.8 [33]  11.5 [38]  3.8 [13]  4.9 [17]
+  ordinary foe +3 vs 25 (cover)          hit  24.8 | 14.3 [58]  4.2 [17]  3.6 [14]  2.7 [11]
+  ordinary foe +3 vs 12 (exposed)        hit  60.0 | 31.5 [52]  14.3 [24]  6.7 [11]  7.6 [13]
+  named foe +5 vs 18, spends 1           hit  94.8 | 51.7 [55]  22.5 [24]  9.6 [10]  11.0 [12]
+  specialist +5 vs 18, no Resolve        hit  40.0 | 16.8 [42]  13.6 [34]  3.9 [10]  5.8 [15]
+  specialist +5 vs 18, spends up to 2    hit 100.0 | 54.4 [54]  23.7 [24]  10.3 [10]  11.5 [12]
+  capable +2 vs 18, no Resolve           hit  30.0 | 11.3 [38]  10.2 [34]  4.1 [14]  4.5 [15]
+  untrained 0 vs 18, no Resolve          hit  29.2 | 13.5 [46]  7.8 [27]  4.3 [15]  3.7 [13]
+
+## One announced attack at 18 against a defender who spends an action. Percent of attacks that still land
+attacker(R) defender(R) | none | replace@18 (W1.2d) | replace@12 | block then attack rolls (@18) | +3 target | +5 target
++3(0) +5(0) | 30.0 | 60.0 | 30.0 | 18.0 | 29.2 | 27.5
++3(0) +5(1) | 30.0 | 5.2 | -0.0 | 1.6 | 29.2 | 27.5
++3(0) +2(0) | 30.0 | 70.0 | 45.0 | 21.0 | 29.2 | 27.5
++3(0) +2(1) | 30.0 | 15.0 | 0.0 | 4.5 | 29.2 | 27.5
++3(1) +5(0) | 88.5 | 60.0 | 30.0 | 53.1 | 78.0 | 70.9
++3(1) +5(1) | 88.5 | 5.2 | -0.0 | 4.6 | 78.0 | 70.9
++3(1) +2(0) | 88.5 | 70.0 | 45.0 | 62.0 | 78.0 | 70.9
++3(1) +2(1) | 88.5 | 15.0 | 0.0 | 13.3 | 78.0 | 70.9
++5(2) +5(0) | 100.0 | 60.0 | 30.0 | 60.0 | 100.0 | 100.0
++5(2) +5(1) | 100.0 | 5.2 | -0.0 | 5.2 | 100.0 | 100.0
++5(2) +2(0) | 100.0 | 70.0 | 45.0 | 70.0 | 100.0 | 100.0
++5(2) +2(1) | 100.0 | 15.0 | 0.0 | 15.0 | 100.0 | 100.0
+
+## Is declining a free die ever better than taking it? +5 vs 25, first die 15-19, one Resolve available
+first 15: strong result if free die taken 75.0  if free die refused and Resolve spent 100.0
+first 16: strong result if free die taken 75.0  if free die refused and Resolve spent 100.0
+first 17: strong result if free die taken 75.0  if free die refused and Resolve spent 100.0
+first 18: strong result if free die taken 75.0  if free die refused and Resolve spent 100.0
+first 19: strong result if free die taken 75.0  if free die refused and Resolve spent 100.0

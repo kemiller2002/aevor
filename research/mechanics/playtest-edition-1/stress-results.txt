@@ -1,0 +1,46 @@
+4 players, 3000 trials each, seed 1927. Percent unless noted.
+scene                                                  exchanges won someoneGrievous someoneDying spent(party)
+eight thugs: threats spread                            1.2     100      16             0         5.9
+eight thugs: all on one player                         1.3     100      17             0         5.9
+eight thugs with guns                                  1.3     100      27             0         6.2
+eight thugs with guns, all on one player               1.3     100      29             2         6.2
+eight thugs, fanatics who never run                    3.1     100      25             0         7.2
+three named: spread                                    2.0     100      23             0         6.0
+three named: all on one player                         2.1     100      25             1         6.1
+great foe: spread                                      4.3      93      48             8         7.6
+great foe: all on one player                           5.1      81      52            23         7.6
+great foe, one player blocks, all on one player        4.7      89      35            11         7.4
+great foe, everyone at +5 with guns                    1.6     100      23             1         5.0
+great foe, everyone at +2 with clubs                   4.8      90      54            12         8.2
+great foe, party starts with 1 Resolve                 6.0      86      72            27         2.2
+great foe, party starts with 5 Resolve                 3.3      98      41             2         10.0
+great foe +8 rating                                    4.4      92      52            12         7.7
+eight thugs, party at +8 with 6 Resolve (late campaign) 1.1     100      14             0         4.9
+
+One action at 18 / 25 / 32: percent success and percent with one or more extras, no Resolve
+specialist alone                              40/ 23    27/ 13    17/  8
++ help                                        55/ 27    30/ 17    22/  9
++ help + World                                70/ 30    35/ 22    26/ 12
++ Better Together + World                     80/ 30    45/ 25    28/ 14
++ Better Together + World + Make It Count    100/ 65    80/ 30    45/ 25
+... + Distraction from a third player        100/ 90   100/ 55    70/ 30
+
+Two people, one foe at 18, no Resolve: both act, or one helps?
++5 and +5    both act: at least one  64, expected 0.80, extra  41   help:  55, extra  27
++5 and +2    both act: at least one  58, expected 0.70, extra  38   help:  55, extra  27
++5 and +0    both act: at least one  58, expected 0.69, extra  35   help:  55, extra  27
++2 and +2    both act: at least one  51, expected 0.60, extra  34   help:  40, extra  23
+
+Value of the first and second Resolve (points of success chance per point spent)
++0 at 18: first 69  second 100
++0 at 25: first 40  second 86
++0 at 32: first 35  second 59
++2 at 18: first 79  second 100
++2 at 25: first 48  second 93
++2 at 32: first 37  second 66
++5 at 18: first 91  second 100
++5 at 25: first 60  second 100
++5 at 32: first 39  second 78
++8 at 18: first 100  second 0
++8 at 25: first 74  second 100
++8 at 32: first 44  second 90

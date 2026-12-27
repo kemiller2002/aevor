@@ -69,7 +69,7 @@ const exchange = (rng, rules, sc, state) => {
   const blocksLeft = [...blockers]
   return threats.reduce((st, foe, n) => {
     const alive = up(st.party); if (!alive.length) return { ...st, over: true }
-    const victimIdx = st.party.indexOf(alive[(n + st.round) % alive.length])
+    const victimIdx = st.party.indexOf(alive[sc.focus ? 0 : (n + st.round) % alive.length])
     const blockerIdx = rules.block === 'none' ? undefined : blocksLeft.shift()
     const blocker = blockerIdx === undefined ? null : st.party[blockerIdx]
     const guard = blocker && !blocker.down ? act(rng, { rating: blocker.fight, target: 18, budget: sc.spend === 'none' ? 0 : blocker.resolve, cap: rules.cap }) : null
