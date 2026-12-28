@@ -80,6 +80,8 @@ const runA = { name: 'A. A good evening', seed: 'walk-A1', players: ['Rosa', 'Sa
   draw('Samuel'),
   roll('Wojtek', 'holds the chain', [['Machinery', 5], ['World', 3]], 18),
   roll('Rosa', 'gets Otto and Frank to wait', [['Persuasion', 5], ['Walter speaks up', 3]], 18, { spend: 1 }),
+  roll('The hook', 'swings at Wojtek', [['rating', 5]], 18),
+  soften('Wojtek'),
   notice('First time the guide moves'),
 ] }
 const runB1 = { name: 'B, first try, not used in the text', seed: 'walk-B1', players: ['Hannah', 'Henry', 'Agnes'], others: { Lane: 2 }, events: [

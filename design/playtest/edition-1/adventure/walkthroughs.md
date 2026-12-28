@@ -6,13 +6,13 @@
 
 The dice and shuffled decks come from [a small script](walkthrough-dice.mjs). Run `node walkthrough-dice.mjs` to see every roll and card. The seeds are `walk-A1`, `walk-B3` and `walk-C1`.
 
-**B took three tries.** We wanted an evening that went wrong. In the first two (`walk-B1` and `walk-B2`), Hannah held the chain at once, and nobody was hurt by the time we stopped. We kept the third, so B shows this group at its worst. A and C are first tries. The hook's rule changed after our first draft, so we replayed what it touched with the same seeds. In exchange 2 of A we already knew the next dice, so we kept the players in the same order.
+**B took three tries.** We wanted an evening that went wrong. In the first two (`walk-B1` and `walk-B2`), Hannah held the chain at once, and nobody was hurt by the time we stopped. We kept the third, so B shows this group at its worst. A and C are first tries. The hook's rule changed after our first draft, so we replayed what it touched with the same seeds. In exchange 2 of A we already knew the next dice, so we kept the players in the same order. A second change to the rule meant one more roll there, the next die in line, and it was a bad one.
 
 The characters are [ready-made](../characters/README.md). In the sums, the dice come first, then the rating, then anything else. A die bought with 1 Resolve counts as at least 10.
 
 | | Players | Tomas | Family | Hurt | Ledger |
 |---|---|---|---|---|---|
-| **A** | 4 | Home | Safe | Nobody | Cora has it |
+| **A** | 4 | Home | Safe | Wojtek's arm | Cora has it |
 | **B** | 3 | Home | Safe, homeless | Henry's arm, Agnes's and Tomas's lungs | Lane has it |
 | **C** | 5 | Home | Safe | Nobody | Lane has it |
 
@@ -74,19 +74,27 @@ From here on the GM keeps the [reference page](warehouse-reference.md) in front 
 "I've got him," says Samuel. "Somebody watch my back." Wojtek will take the chain.
 
 1. **Samuel pulls.** 6 + 5 + 3 = **14** against 12. **Success.** Tomas is on the quay. Getting someone back is Recover, and that's on the World card, so Samuel draws an Agency card. The hook is still coming at him.
-2. **Wojtek holds the chain.** Machinery at 18. Success stops one swing, and he'd choose Samuel's. The extra stops both. The World card gives +3 to stopping an announced threat. 19 + 9 + 5 + 3 = **36. Success, one extra.** Both swings stop.
+2. **Wojtek holds the chain.** Machinery at 18. Success stops one swing, and he'd choose Samuel's. The World card gives +3 to stopping an announced threat. 19 + 9 + 5 + 3 = **36. Success, one extra.** Samuel is safe. The extra would be +3 to hold it again, and one hold never stops both, so the other swing is still coming at Wojtek.
 3. **Rosa meets the truck** at the gate, with Walter beside her. Persuasion at 18, and +3 because he speaks up. If she misses, the men come in and want the ledger. 5 + 5 + 3 = **13**. She promised Walter he'd keep his home, so she spends 1 Resolve. The die shows 9, which counts as 10. 5 + 10 + 5 + 3 = **23. Success.** They'll wait at the gate.
 4. **Cora** walks out past them with the ledger under her coat.
 
-Tomas is out and the last swing is settled, so the GM stops using exchanges. Nobody is left on the other side. Wojtek reaches for the guide, and the GM stops him.
+**The swing that's left.** The GM rolls for the hook. 15 earns another die, and 16 earns another. 15 + 16 + 4 + 5 = **40. A hit, with two extras.** Serious harm goes up two levels, to dying.
+
+> **GM:** "Say your last thought, or spend 1 Resolve. That brings it down a level, to grievous."
+
+Wojtek spends it. He has 2 left. He writes down: "Left arm crushed, can't use it."
+
+> **What the GM is thinking:** That's a brutal roll on a good evening. I said the hook was coming at him and what it would do, so it stands. Nobody dies from one roll here. Even if he had no Resolve, the others would have until the end of the next exchange to save him.
+
+Tomas is out and the last swing is settled, so the GM stops using exchanges. Nobody is left on the other side. Wojtek reaches for the guide with his good hand, and the GM stops him.
 
 > **GM:** "It slides easily. As it shifts, you hear the works whistle on the far side getting fainter. Nobody is blowing it. Do you go on?"
 
 He does. **No roll.** The chain drops and hangs still. The GM privately turns a World card for the first time the guide moves: "You find out what the working depends on." Wojtek is holding it.
 
-**The end.** Tomas is home, nobody is hurt, and there is proof that he was at work on Friday. Everyone gains 2 Resolve, so Rosa has 4 and the others have 5.
+**The end.** Tomas is home, and there is proof that he was at work on Friday. A hospital doctor treats Wojtek's arm without a roll. It becomes serious when the section ends and is gone at the end of the next. Everyone gains 2 Resolve. Wojtek gains 1 more, because he learned what holds the doorway together and paid for it with his arm. Rosa has 4 and the others have 5.
 
-**Worth noticing.** The first swing missed by 1. Rosa could have helped Samuel, but his rope already gave him +3, and you get that only once.
+**Worth noticing.** The first swing missed by 1, and the last one was the worst roll of the night. If Cora had stayed to block for Wojtek, that would have been an 18. Rosa could have helped Samuel in exchange 1, but his rope already gave him +3, and you get that only once.
 
 ---
 
@@ -153,7 +161,7 @@ Hannah looks up at the lit window. "The children," she says, and the plan falls 
 
 Agnes uses her card, **What Are We Missing?** The GM answers, "A way past that chain. Look at who's standing next to you." If somebody holds it, nobody needs a roll to get by. Then Agnes can move in and still act.
 
-1. **Hannah comes back round to the quay and holds the chain.** Henry helps with his good arm. 2 + 5 + 3 = **10**. This time she pays at once. The die shows 4, which counts as 10. 2 + 10 + 5 + 3 = **20. Success.** She has 1 Resolve left. That stops one swing and clears the way in. The extra would have stopped both.
+1. **Hannah comes back round to the quay and holds the chain.** Henry helps with his good arm. 2 + 5 + 3 = **10**. This time she pays at once. The die shows 4, which counts as 10. 2 + 10 + 5 + 3 = **20. Success.** She has 1 Resolve left. That stops one swing and clears the way in.
 2. **Agnes** can go in now.
 
    > **GM:** "You can bring him out. No roll. But the other swing is coming at you, and you'll both be on the loading floor when the beams go. That will hurt you both. Do you go?"

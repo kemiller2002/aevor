@@ -13,7 +13,7 @@
 Nothing else we know of would stop a group. These things are likely to make it bumpy:
 
 - The GM's adventure is about 8,500 words, which is long for a beginner.
-- The adventure's danger was redesigned on December 28, after three simulated groups ended it in one exchange with nobody hurt. How hard it feels to real people is the biggest open question about the evening.
+- The adventure's danger was redesigned on December 28, because simulated groups ended it in one exchange. It now lasts two to four. Even so, none of the players’ characters was hurt at any of the blind tables, and most of those players called it a little too easy. Only the calculations say that people will get hurt. How hard it feels to real people is the biggest open question about the evening.
 - At the simulated tables, players drew few Agency cards and played fewer.
 - At target 18 with no Resolve, a +2 is worth almost nothing. Players may feel that before they can explain it. [PE1-09](owner-decisions.md#pe1-09-starting-ratings) has a proposed fix.
 - Everything about time is a guess.
@@ -36,7 +36,7 @@ Nothing else we know of would stop a group. These things are likely to make it b
 | 9. Investigation and noncombat | Ready with documented limitations | Three examples; essential facts in at least two places | Reputation is left to the story |
 | 10. Advancement | Requires owner decision | Prices and awards are written; two independent campaign models agree about them | [PE1-08](owner-decisions.md#pe1-08-awards-and-prices). It doesn't affect a first evening, and it matters a great deal in a long campaign. |
 | 11. GM usability | Ready with documented limitations | Cold GM read: nothing stopped them; all ten fixes applied | Long preparation |
-| 12. Introductory adventure | Ready with documented limitations | Three [simulated runs](../adventure/walkthroughs.md) of the redesigned danger, two red teams, cold read, blind tables with separate players ([A](blind-table-a.md), [B](blind-table-b.md), [C](blind-table-c.md)) | The new danger is lightly tested. The ladder hasn't come up. |
+| 12. Introductory adventure | Ready with documented limitations | Three [simulated runs](../adventure/walkthroughs.md) of the redesigned danger, two red teams, cold read, blind tables with separate players ([A](blind-table-a.md), [B](blind-table-b.md), [C](blind-table-c.md), [E](blind-table-e.md), [G](blind-table-g.md), [H](blind-table-h.md), [I](blind-table-i.md)) | The new danger is lightly tested. The ladder hasn't come up. |
 | 13. Character sheets | Ready with documented limitations | Starter, campaign, notebook, reference and GM sheets; automated layout checks on Letter and A4; large print; no color needed | Not tried on paper or with a screen reader |
 | 14. Website accuracy | Ready with documented limitations | 47 pages verified; tables compared with the rules at build time; planted errors are caught; browser tests. [Notes](website-notes.md) | It presents PE1 as current, which depends on PE1-01. Prose has to be reread by a person when a rule changes. It isn't deployed. |
 | 15. Human playtest preparation | Requires owner decision | Questionnaire, observation guide and instructions; no names collected | PE1-02 |
