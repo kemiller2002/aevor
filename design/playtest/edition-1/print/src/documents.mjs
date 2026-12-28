@@ -49,7 +49,7 @@ export const documentPage = (documents, paper) => ({ source, out, title, audienc
   const foot = `Aevor Playtest Edition 1 · ${name}${audience === 'gm' ? ' · For the GM' : ''}`
   return {
     file: out, title: `Aevor: ${name}`, kind: 'document', large,
-    cls: ['document', layout === 'dense' && 'dense', layout === 'list' && 'list', large && 'large', answers && 'writing'].filter(Boolean).join(' '),
+    cls: ['document', layout === 'dense' && 'dense', layout === 'list' && 'list', layout === 'form' && 'form', large && 'large', answers && 'writing'].filter(Boolean).join(' '),
     css: pageCss({ paper, margin: MARGINS[layout] ?? '.75in .75in .8in', foot, large }),
     body: `<main><ef-print-document>${/^#\s/m.test(text) ? '' : `<h1>${e(name)}</h1>`}${layout === 'cut' ? cutOut(html) : html}</ef-print-document></main>`,
   }

@@ -1759,6 +1759,17 @@ ef-print-bounded-sheet.deckpage { --ef-print-sheet-padding: .1in; }
   .cross { display: none; }
 }
 @media (forced-colors: active) { input { border: 1px solid; } }
+
+/* layout "form": everything after the last heading is a page to write on */
+.form h2:last-of-type { break-before: page; }
+.form h2:last-of-type ~ ef-print-table, .form h2:last-of-type ~ ef-print-table > table { width: 100%; max-width: none; }
+.form h2:last-of-type ~ ef-print-table table { table-layout: fixed; }
+.form h2:last-of-type ~ ef-print-table :is(td, th) { border-right: var(--hair); }
+.form h2:last-of-type ~ ef-print-table :is(td, th):last-child { border-right: 0; }
+.form h2:last-of-type ~ ef-print-table tbody tr { height: 23pt; }
+.form h2:last-of-type ~ p { margin: 4pt 0; }
+.form h2:last-of-type ~ p > .blank:only-of-type { width: 60%; }
+.form h2:last-of-type ~ p > .blank:not(:only-of-type) { width: 22%; }
 </style>
 </head>
 <body class="">

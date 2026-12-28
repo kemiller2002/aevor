@@ -26,7 +26,7 @@ Start with the [GM quick start](gm/gm-quick-start.md). It tells you what to read
 
 ## If your group wants to go on
 
-Aevor is meant for long campaigns, and [After the Warehouse](campaign/campaign-gm.md) gives the GM two more sections that follow from what the players did. Players get [their own page](campaign/campaign-player.md) and a guide to [what happens between sections](campaign/between-sections.md). It's trial material and has had less testing than the first evening.
+Aevor is meant for long campaigns, and [After the Warehouse](campaign/campaign-gm.md) gives the GM two more sections that follow from what the players did. Players get [their own page](campaign/campaign-player.md) and a guide to [what happens between sections](campaign/between-sections.md). It's trial material and has had less testing than the first evening. After that, [Make your own section](gm/make-your-own-section.md) takes a GM from nothing to an evening's play in about an hour.
 
 ## Printing
 

@@ -1,5 +1,5 @@
 {
-  "about": "Every Markdown file listed in documents is printed to print/out/<out>.html and <out>.pdf. Paths are relative to edition-1. audience \"gm\" marks every page For the GM. title overrides the first heading. layout \"dense\" is a compact page to keep at the table, and \"cut\" is for handouts: each part between rules stays in one piece. large true also prints <out>-large in 18 point type. drawing puts a map from src/maps.mjs in place of the diagram typed in letters. answers adds lines to write on after each numbered question. largeSheets names the sheets that also get a large-print version. kits is the shopping list on the print-this page: page counts are worked out from the PDFs.",
+  "about": "Every Markdown file listed in documents is printed to print/out/<out>.html and <out>.pdf. Paths are relative to edition-1. audience \"gm\" marks every page For the GM. title overrides the first heading. layout \"dense\" is a compact page to keep at the table, \"form\" makes everything after the last heading a page to write on, and \"cut\" is for handouts: each part between rules stays in one piece. large true also prints <out>-large in 18 point type. drawing puts a map from src/maps.mjs in place of the diagram typed in letters. answers adds lines to write on after each numbered question. largeSheets names the sheets that also get a large-print version. kits is the shopping list on the print-this page: page counts are worked out from the PDFs.",
   "documents": [
     { "source": "player-quick-start.md", "out": "player-quick-start", "large": true },
     { "source": "rules/rules.md", "out": "rules", "large": true },
@@ -9,6 +9,7 @@
     { "source": "adventure/warehouse-player.md", "out": "warehouse-player", "large": true },
     { "source": "gm/gm-quick-start.md", "out": "gm-quick-start", "audience": "gm" },
     { "source": "gm/gm-rules.md", "out": "gm-rules", "audience": "gm" },
+    { "source": "gm/make-your-own-section.md", "out": "make-your-own-section", "audience": "gm", "layout": "form" },
     { "source": "rules/magic-for-gms.md", "out": "magic-for-gms", "audience": "gm" },
     { "source": "adventure/warehouse-gm.md", "out": "warehouse-gm", "audience": "gm", "drawing": "warehouse-map-gm" },
     { "source": "adventure/warehouse-reference.md", "out": "warehouse-reference", "audience": "gm", "layout": "dense" },
@@ -75,7 +76,8 @@
       { "file": "campaign-section-3-reference", "name": "GM reference for Section 3" },
       { "file": "campaign-handouts", "name": "Handouts F to J", "note": "Cut out." },
       { "file": "campaign-player", "name": "After the Warehouse, for players" },
-      { "file": "between-sections", "name": "Between sections", "note": "One for the table." } ] },
+      { "file": "between-sections", "name": "Between sections", "note": "One for the table." },
+      { "file": "make-your-own-section", "name": "Make your own section", "note": "For the GM, when the campaign runs out." } ] },
     { "for": "For feedback", "about": "Only after the owner has approved the session.", "items": [
       { "file": "questionnaire", "part": "For players", "name": "Questionnaire, player form", "note": "One for each player." },
       { "file": "questionnaire", "part": "For GMs", "name": "Questionnaire, GM form" },

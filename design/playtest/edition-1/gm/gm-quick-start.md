@@ -62,3 +62,5 @@ Leave the rules for danger until there is some. The top of the reference page te
 ## Afterwards
 
 Wrap up with [the steps in the adventure](../adventure/warehouse-gm.md#wrapping-up). Then give each player the [questionnaire](../feedback/questionnaire.md). If somebody is watching the game to take notes, give them the [observation guide](../feedback/observation-guide.md) before you start. Write down every ruling you had to invent. Those notes are the most useful thing you can send us.
+
+If your group wants more, there's [a campaign](../campaign/campaign-gm.md) that carries on from here, and a page on [making your own section](make-your-own-section.md).
