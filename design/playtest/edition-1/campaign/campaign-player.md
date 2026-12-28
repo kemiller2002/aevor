@@ -6,7 +6,7 @@
 
 - **The same people, a few days later.** What you did last time has been noticed. The people you helped are still around, and so are the ones you didn't.
 - **Two more sections.** Each may take one evening or two. Nobody has timed them yet.
-- **The first is mostly talking, looking and choosing.** You could play it without a fight.
+- **The first is mostly talking, looking and choosing.** You could play it without a fight, though people will push back.
 - **The second is more dangerous.** How hard it is depends a good deal on what you do before it starts.
 - **Someone will ask you for a favor.** Your character owes somebody, and that person has a life too. You can help them or put them off. You won't have time for everything.
 

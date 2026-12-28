@@ -28,21 +28,16 @@ One group is one example. A group that comes back three times already likes some
 ## Things we expect to go wrong
 
 - Section 2 may give people too much to do in five scenes.
-- Players may solve Section 3 by letter in the afternoon. That's allowed. Note whether it felt like a win.
+- Players may use the Tellwright letter in the afternoon. It hangs the door and makes peace, and the clock still runs. Note whether it felt worth a scene.
 - The count at the end may drag with six players.
-- Three players may run out of exchanges on Section 3's night. Note which box they reached, and whether anyone held the frame up.
+- Section 3's night was made harder after a blind table found it too easy. Note which box they reached, how often they held off the draft and who was hurt.
 
 ## Rule gaps found in the cold read
 
-The [cold read](cold-read.md) ran into these. Most now have an answer in the [GM rules](../gm/gm-rules.md#small-questions-that-come-up). Write down what your GM did.
+The seven questions the [cold read](cold-read.md) raised, such as moving twice and what rescued people can do, are now answered in the [GM rules](../gm/gm-rules.md#small-questions-that-come-up). These are still open:
 
-- **Two areas in one exchange.** Can a player spend their action on a second move? The rules only say you can also move.
-- **People the GM plays.** Do rescued people walk by themselves, and can they carry, hold or haul without using a player's action? Do they take harm from the cold?
-- **Talking someone down.** If it works, does a threat that has already been announced still happen? The campaign says it stops.
-- **More than one extra on a working.** A total of 52 against 18 on the step earned three extras, and only one is written down.
-- **Asking again.** After a success without the extra, can another player roll for the extra?
-- **Carrying and moving.** Does carrying something heavy use up your move as well?
-- **Several opponents beside a great one.** The GM rules don't say how to add up the threats. The campaign sets its own limit.
+- **Healing between sections.** An injury treated right away is gone before it matters. The blind table's fix hasn't been applied.
+- **The extra Resolve for a costly lesson.** Six of nine awards went out. It may be too easy to earn.
 
 ## What this can't tell you
 

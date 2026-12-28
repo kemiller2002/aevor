@@ -14,6 +14,7 @@ Small, pure JavaScript modules with no dependencies. Run them with Node 22 from 
 | `usual-target-full.mjs` | All 28 fights with 18 beside 15 | `node usual-target-full.mjs` |
 | `guns.mjs` | One person with a gun or fists against ordinary opponents, and three ways to rein guns in | `node guns.mjs` |
 | `warehouse-danger.mjs` | How many exchanges the Warehouse's danger lasts, before and after the December 28 change | `node warehouse-danger.mjs` |
+| `campaign-night.mjs` | How hard the last night of the campaign is, after a good day or a bad one | `node campaign-night.mjs` |
 | `chase.mjs` | How chases end, under two rules for losing ground when level | `node chase.mjs` |
 | `campaign.mjs` | Twelve linked sections with Resolve, prices, injuries and fights carried over, under 14 sets of rules | `node campaign.mjs [campaigns] [seed]` |
 | `campaign-check.mjs` | A second campaign model, written from the rules by someone who hadn't seen the first. See [campaign-check.md](campaign-check.md) | `node campaign-check.mjs` |

@@ -6,22 +6,19 @@ This carries on from [The Warehouse That Remembered](../adventure/warehouse-gm.m
 
 ## The secret, in one page
 
-**The fourteen crates in the ledger are the same fourteen crates every time.** That's why the weight never changed. Everyone at the company thinks they're liquor, and nobody there knows about any doorway.
+**The fourteen crates in the ledger are the same fourteen every time.** That's why the weight never changed. Everyone at the company thinks they're liquor.
 
 Packed inside them is the front doorway of a house, Number 9 Larkin Court. The house was pulled down in spring. A surveyor, **Edmund Halloran**, had the doorway packed up, because it didn't agree with itself. He found that if the crates stood still for two nights running, the doorway went home. He invented a firm called **Tellwright Sundries** and paid the company six months in advance to keep the crates moving. In June he went in to look, and he hasn't come out.
 
 - **On the other side of the doorway, the house is still standing.** Supper is on the table. Halloran is there, and thinks he has been gone one long evening. If Tomas was left behind, so is he.
 - **Someone lives there. Call it the Tenant.** It's tall and patterned like the wallpaper, with a brass letter slot for a face. It speaks by posting notes. It likes order, and it hates a draft.
 - **Crate 14 holds the front door.** It was on the chain when Tomas vanished, and it never landed. Now Number 9 has a doorway and nothing to close it with. The Tenant is cold.
-- **The missing door is in the Tenant's own kitchen.** The crate was left on its back step, so it took the parcel in. The label says MACHINE PARTS. The Tenant would never open somebody else's mail. If your players brought the crate over in Section 1, see the next table.
-- **The money ran out on September 30.** **Harold Pruitt**, the company's office manager, is selling the crates to **Everett Stroud**, who is building a hotel where Number 9 used to be. Stroud has heard that there are empty rooms behind that doorway, and he'd like to rent them out.
-
-Nobody knows why, or what the Tenant is. You don't need to.
+- **The missing door is in the Tenant's own kitchen.** The crate was left on its back step, so it took the parcel in. The label says MACHINE PARTS, and the Tenant would never open somebody else's mail.
+- **The money ran out on September 30.** **Harold Pruitt**, the company's office manager, is selling the crates to **Everett Stroud**, who is building a hotel where Number 9 used to be. He has heard there are empty rooms behind that doorway, and wants to rent them out.
 
 | | Section 2: Thirteen Crates | Section 3: The Street With No Front Doors |
 |---|---|---|
-| **When** | Monday to Friday, October 10 to 14 | The next day, usually |
-| **Time (a guess)** | One or two evenings | One or two evenings |
+| **When** | October 10 to 14 | The next day, usually |
 
 **To prepare:** read this, print the [handouts](handouts.md) and bring back Handout C.
 
@@ -35,13 +32,13 @@ Tick what's true for your group.
 | ☐ **Left him stranded**, or never found out | The step (below) lets Marta talk to him. He followed the smell of soup. | He's in the kitchen, playing cards with Halloran for matches. He can be brought home. |
 | ☐ **Have the ledger or the copy** | They hold the timetable, and Pruitt is afraid of them. | |
 | ☐ **Have neither** | Miss Oakes's daybook (Handout F) has the same timetable. | |
-| ☐ **Were fair to Lane**, or he just left | He comes by on Monday, and it uses nobody's scene. Pruitt's clerk sent him, and the man at the lunch counter was Stroud's foreman, Haskell. He tells them so for nothing. | He keeps the foreman busy for one exchange. |
+| ☐ **Were fair to Lane**, or he just left | He comes by on Monday, and it uses nobody's scene. Pruitt's clerk sent him to meet Haskell, Stroud's foreman. He tells them so for nothing. | He keeps the foreman busy for one exchange. |
 | ☐ **Hurt or cheated Lane** | He comes too, but first he wants a promise never to name him. | He works for Stroud. Use his line. |
-| ☐ **Went to the lunch counter** in Lane's place | They've met Haskell, and know his boss's name. | Haskell knows their faces. |
-| ☐ **Saved the building** | Pruitt has given Walter's family a week to get out, unless the players have leverage. | If they had to go, they've rented No. 4. |
-| ☐ **Lost the building** | Walter's family is sleeping wherever the players put them. | They've rented No. 4, Larkin Court. |
-| ☐ **Left that doorway open** | Pruitt's two men have padlocked the river door, and nobody works there. Walter can open it, or a burglar. See [the back step](#the-back-step). | |
-| ☐ **Brought crate 14 over**, or get it later | They may have seen the green door. Let them be ahead. Leave out card 3 and the crate in the Tenant's kitchen. If they left it at the warehouse, it's sold with the rest. | They start with the door. If it was sold, it's in Stroud's lobby. |
+| ☐ **Went to the lunch counter** in Lane's place | They've met Haskell. | He knows their faces. |
+| ☐ **Saved the building** | Pruitt has given Walter's family a week to get out, unless the players have leverage. | As below, if they had to go. |
+| ☐ **Lost the building** | Walter's family needs somewhere to sleep. | They've rented No. 4, Larkin Court. |
+| ☐ **Left that doorway open** | Pruitt's two men, Otto and Frank, come back to padlock it on Friday morning. That takes the guide out and closes it. Until then, Walter can let them in. See [the back step](#the-back-step). | |
+| ☐ **Brought crate 14 over**, or get it later | They may have seen the green door. Leave out card 3 and the crate in the Tenant's kitchen. If they left it at the warehouse, it's sold with the rest. | They start with the door. If it was sold, it's in Stroud's lobby. |
 | ☐ **Have the iron guide** | It's a twin of Mrs. Halloran's paperweight. | It fits Number 9. |
 | ☐ **Were noticed by something** | It was the Tenant. A note comes on Monday: *Kindly do not leave doors open.* | It knows them already. |
 | ☐ **Turned Marta down** | Tomas is stranded and the building is gone. Marta asks again. | As for stranded. |
@@ -66,13 +63,15 @@ Tellwright is in the telephone book.
 
 Each day, **every character gets one scene**, alone or with friends. They can't do everything. Whoever they meet first should mention that the crates get sold on Friday. Handouts C and F lead to the first four places.
 
-| Day | Where the thirteen crates are | What's odd there |
-|---|---|---|
-| **Monday** | North Side office | The elevator stops at a floor the building hasn't got. |
-| **Tuesday** | On a cart, all day | The horse walks as if it's going uphill. |
-| **Wednesday** | West Side yard | Every puddle has a lit window in it. |
-| **Thursday** | South Side store | Footsteps on the stairs. The store has no stairs. |
-| **Friday, 6 p.m.** | Stroud's truck collects them from the store | |
+**Something pushes back every day.** Use it in whichever scene it fits.
+
+| Day | Where the thirteen crates are | What's odd there | What pushes back |
+|---|---|---|---|
+| **Monday** | North Side office | The elevator stops at a floor the building hasn't got. | **Haskell**, Stroud's foreman, comes to count the crates, and wants the daybook. Deception or Command 18. *Miss:* he takes it, and Stroud is one step harder to persuade all week. |
+| **Tuesday** | On a cart, all day | The horse walks as if it's going uphill. | **Pruitt** sends Otto and Frank to a player's home for the ledger, or to warn them off. Talk, run or fight, 18. *Miss:* they get it, or it's serious harm, ribs. The player chooses. |
+| **Wednesday** | West Side yard | Every puddle has a lit window in it. | **The crates.** As one is opened, a cold gust slams the lid. Athletics 18. *Miss:* serious harm, hand. |
+| **Thursday** | South Side store | Footsteps on the stairs. The store has no stairs. | **The Tenant** reaches out of a wardrobe for somebody's possession. Athletics or Fighting 18 to hang on. *Miss:* it's lost property now, in the Tenant's hall. |
+| **Friday, 6 p.m.** | Stroud's truck collects them from the store | | [The truck](#friday-six-oclock). |
 
 ## The places and the people
 
@@ -82,16 +81,15 @@ One room above a button shop. On Monday Miss Oakes is typing on a crate.
 
 **Miss Winifred Oakes** was hired by letter in April and has never met her employer. She's delighted to see anybody.
 
-- **Wants:** to be useful, and to know whether she still has a job.
 - **Aloud:** "Callers! Oh, my. Sit down. That one's quite solid."
-- **Gives without a roll:** the daybook and her folder of complaints (Handouts F and H). Three of the notes have come since Friday. They're all about a draft.
+- **Gives without a roll:** the daybook and her folder of complaints (Handouts F and H). Three of the notes have come since Friday. They're all about a draft. "He paid the whole six months in April, in cash. I've had no word since June."
 - **The locked drawer.** It holds Halloran's list of the crates (Handout G). She has a key. **Persuasion 12.** *Success:* she opens it. *Extra:* she'll write any letter you need on Tellwright paper, today or later. *Miss:* she wants it in writing first, and that costs somebody tomorrow's scene. A burglar can open it with no roll when she goes to lunch.
 
 ### 2. The yard, West Side
 
-A fence, a shed, mud, and a guard goose called **the Alderman**. Everyone on the West Side knows he can be bribed.
+A fence, a shed, mud, and a guard goose called **the Alderman**. The whole West Side knows he takes bribes.
 
-- **Getting past him.** With corn, no roll. Without it, **Stealth or Wilds 18**. *Success:* you're in. *Extra:* he follows you home. *Miss:* Caz comes out, and one of you takes minor harm somewhere undignified.
+- **Getting past him.** With corn, no roll. Without it, **Stealth or Wilds 18**. *Success:* you're in. *Extra:* he follows you home. *Miss:* one of you takes minor harm somewhere undignified.
 - **Caz Wrobel**, the yardman, wants to stop lying awake about the crates. **Aloud:** "I put a chalk fish on one in May. It comes back every Wednesday. New label. Same fish."
 - **He saw Halloran go in.** In June, late, the crates were standing open. "He took his boots off, said he'd be ten minutes and stepped into a box. I've still got his boots."
 - **Opening a crate.** With Caz's leave or Nora's, no roll. They find a stone step, carved wood, a brass number 9. Halloran chalked a number under each one. There are thirteen.
@@ -104,7 +102,6 @@ The South Side store in the timetable. **Nora Halloran** was told her husband dr
 - **Aloud:** "Thursdays, I hear him on the stairs. You can see for yourself that I haven't any stairs."
 - **Gives without a roll** to anyone who'll sit with her on Thursday night: Edmund's page of instructions (Handout J). She was forever darning his stockings.
 - **If they push her:** Persuasion 12. *Success:* the page. *Extra:* the iron guide on her desk as well. *Miss:* she'll only talk to somebody who has brought her news of him.
-- **If they hide what they know,** she finds out by Friday. She won't help them.
 
 Try [the step](#the-working-the-stocking-foot-step) here.
 
@@ -116,12 +113,12 @@ At the warehouse, or in two rented rooms if it burned.
 
 - **Wants:** Stroud's four hundred dollars, and never to hear the word Tellwright again.
 - **Aloud:** "They're sundries. That's what it says. Sundries."
-- **Getting the truth out of him: Persuasion, Deception or Command 18, or 12 with the ledger or the copy.** *Success:* who's buying, when, where and for how much. *Extra:* he fixes one wrong in writing: Tomas's job, or Walter's home. *Miss:* he telephones Stroud, and the truck comes on Friday with two more men.
-- **Reading his letters at lunchtime: Investigation or Stealth 18.** *Success:* the bill of sale. *Extra:* Stroud's guest list. *Miss:* as above.
+- **Getting the truth out of him: Persuasion, Deception or Command 18, or 12 with the ledger or the copy.** *Success:* who's buying, when, where and for how much. *Extra:* he fixes one wrong in writing: Tomas's job, or Walter's home. If they already know all that, a success fixes one wrong and an extra fixes two. *Miss:* he telephones Stroud, and the truck comes on Friday with two more men.
+- **Reading his letters at lunchtime: Investigation or Stealth 18.** *Success:* the bill of sale. *Miss:* as above.
 
 ### 5. Larkin Court
 
-A short dead-end street with six old houses. Opposite, scaffolding, and a painted board: THE STROUD. 200 ROOMS. *More Than You'd Think.*
+Six old houses on a dead-end street. Opposite, scaffolding, and a painted board: THE STROUD. 200 ROOMS. *More Than You'd Think.*
 
 - **Everett Stroud** is charming and he means it. **Wants:** a full hotel. **Aloud:** "The city charges me for the land. Nobody's charging me for what's behind that door." To make him hold off, **Persuasion 25, or 18 if you show him something strange**. *Success:* he promises that you can be in the lobby before any guest. *Extra:* he signs it. *Miss:* you're barred from the site.
 - **Mrs. Dudek at No. 1** is 81. **Aloud:** "Every night she'd stand at that door and count heads. 'That's everyone,' she'd say. If one was missing, that door wouldn't shut for her."
@@ -150,9 +147,9 @@ If they're stuck, send a note.
 | **Who can notice** | Anybody in earshot. The Tenant, who will write. |
 | **What people get wrong** | Halloran wrote, "Wipe your feet." He always took his boots off as well. |
 
-**Rolling.** They've only read about it, so it's **18** in calm conditions. Add Occult if you have it. *Success:* it works. *Extra:* ten minutes instead of five. *Miss:* the knocks come out uneven, so somebody else tries, or you wait an hour. Then turn over a World card and read its **Notice** line to yourself.
+**Rolling. 18,** with Occult if you have it. *Success:* it works. *Extra:* ten minutes instead of five. *Miss:* your feet are freezing to the stone. Step off, and it's over for tonight. Stay, and it works, with serious harm to your feet. Then turn over a World card and read its **Notice** line to yourself.
 
-**If they keep their shoes on, there's no roll.** Say: "It sounds exactly like a person knocking on a stone." The clues are the boots drawn in Handout J, the boots in Caz's shed, and Nora's darning.
+**If they keep their shoes on, there's no roll.** Say: "It sounds exactly like a person knocking on a stone." The clues are the boots drawn in Handout J, the boots in Caz's shed, and Nora's darning. Let Nora talk about darning. Don't point at the drawing.
 
 **What they hear.** A clock. A spoon in a bowl. Then a man:
 
@@ -162,9 +159,9 @@ He's well. He says there's somebody else in the house, very polite, that it's bi
 
 ## The back step
 
-Use this only if the Warehouse doorway is still open. Past the chain (18, as before), the silent floor has a street door with light under it. Knock, and a card slides out: *No lodgers. Parcels by arrangement.*
+Use this only if the Warehouse doorway is still open. Past the chain (18 to hold or dodge it, and it still breaks bones), the silent floor has a street door with light under it. Knock, and a card slides out: *No lodgers. Parcels by arrangement.*
 
-If they ask for the parcel and know its label, **MACHINE PARTS**, crate 14 is pushed out. No roll. Two people can carry it. The Tenant won't let anyone in or out this way: *Guests use the front.*
+If they ask for the parcel and know its label, **MACHINE PARTS**, crate 14 is pushed out. Two people can carry it. Nobody goes in or out this way: *Guests use the front.*
 
 ## Friday, six o'clock
 
@@ -173,19 +170,20 @@ The truck comes to Nora's store with a driver, a foreman called **Haskell** and 
 | They… | How |
 |---|---|
 | **Let them go** | No roll. If they ask nicely, they can ride along. |
-| **Bargain** | Haskell telephones Stroud. Persuasion 18. *Success:* they're Stroud's crates, and the players are his experts. *Extra:* he pays Nora what Edmund is owed. *Miss:* he takes the crates and thanks them. |
-| **Get there first** | They move the crates on Friday morning. No roll with a truck and friends. Stroud guesses who did it. |
-| **Trick the driver** | Deception 18. *Success:* he leaves with thirteen crates of Nora's worst chairs. *Extra:* nobody knows until Monday. *Miss:* Haskell opens one. |
+| **Bargain** | Haskell telephones Stroud. Persuasion 18. *Success:* they're Stroud's crates, and the players are his experts. *Extra:* he pays Nora too. *Miss:* he takes the crates, and on the night his men start in exchange 1. |
+| **Get there first** | They move the crates on Friday morning. No roll with a truck and friends, but Haskell follows. Losing him is 18, Driving or Streetwise. *Success:* he's lost. *Extra:* he reports the wrong address. *Miss:* Stroud knows where they are, and the truck comes tonight. |
+| **Put it up somewhere else** | No roll with tools and friends. It opens on whatever is behind it. Edmund, through the step: "It's only Number 9 at Number 9." By morning the frame has gone home. The door and guide stay behind. |
+| **Trick the driver** | Deception 18. *Success:* he leaves with thirteen crates of Nora's worst chairs. *Extra:* nobody knows until Monday. *Miss:* Haskell opens one, and somebody gets a club across the arm: serious harm. |
 | **Fight** | See [the opponents](#the-opponents). |
-| **Smash or burn them** | Easy. In the morning the doorway is home anyway, a little scorched. |
+| **Smash or burn them** | Easy. The doorway goes home anyway, a little scorched. |
 
 ## How it can end
 
-**Whatever they decide, the doorway gets home.** Say: "The nails are all in place. You open the first crate and it's empty. So is the second." Only crate 14 is still full. The door stays wherever it was left.
+**Whatever they decide, the doorway gets home.** Say: "The nails are all in place. You open the first crate and it's empty." Only crate 14 is still full.
 
 - **Stroud has them.** He put the frame up in his lobby. He'll listen to anyone who helped him.
-- **The players or Nora have them.** On the second morning they're empty, and the doorway is in Stroud's lobby. He thinks it was delivered.
-- **They keep them moving.** With only thirteen, that buys one more day, and each player gets an extra scene in Section 3. With all fourteen, it works until they stop. Ask how long they'll leave Edmund in there.
+- **The players or Nora have them.** On the second morning they're empty, and the doorway is in Stroud's lobby.
+- **They keep them moving.** With thirteen, that buys a day, and each player gets an extra scene in Section 3. With fourteen, it works until they stop. Ask how long they'll leave Edmund in there.
 - **They walk away.** Nora goes to the hotel by herself on Saturday. She's inside when Section 3 begins.
 
 Now do [the end of the section](between-sections.md). Anyone who tried the step can buy it at +2.
@@ -198,7 +196,7 @@ Now do [the end of the section](between-sections.md). Anyone who tried the step 
 
 | Character | What they ask | If it's done | If it isn't |
 |---|---|---|---|
-| **Cora** | Aunt Lucille wants her at dinner. | Lucille's friend taught piano at Number 9, and knows the counting. Take home a pie: the Tenant accepts pie. | Lucille walks into Larkin Court on the worst night, with the pie. |
+| **Cora** | Aunt Lucille wants her at dinner. | Lucille's friend at Number 9 knew the counting. Take home a pie: the Tenant accepts pie. | Lucille walks into Larkin Court on the worst night, with the pie. |
 | **Wojtek** | Karl Benda's old elevator. It's in the button-shop building. | On Monday, he looks through the grille into a kitchen with a crate in it. | Karl is stuck in it. |
 | **Hannah** | Sadie Horn wants walking home late on Friday. She lives at No. 3, Larkin Court. | Sadie clears the Court with no roll, and says nobody has seen Mr. Abernathy. | Sadie walks into Number 9 with everyone else. |
 | **Theodora** | Mrs. Halloran wants to know what the notebooks say. | Nora forgives the debt and gives her the guide. | She pays a stranger to read them, and Stroud hears. |
@@ -219,7 +217,7 @@ Now do [the end of the section](between-sections.md). Anyone who tried the step 
 
 It's Saturday, October 15, or a day or so later if the players hid the crates. The doorway is home. Stroud's party is that night.
 
-> Somebody has stolen every front door on Larkin Court. Six houses, six empty doorways, six sets of hinges with the pins laid neatly on the step. Nobody took the silver. Nobody heard a thing.
+> Somebody has stolen every front door on Larkin Court. Six empty doorways, six sets of hinges with the pins laid neatly on the step. Nobody took the silver.
 >
 > The whole street is out on the sidewalk in coats and blankets. Mrs. Dudek is wearing two hats. On each mat there's a white card. They all say the same thing.
 >
@@ -232,9 +230,9 @@ Give them the roll of the Court (Handout I).
 ## What each person wants
 
 - **The Tenant:** its door shut, a quiet house and an apology.
-- **Stroud:** to open, tonight, in front of his investors. If somebody might die, he hesitates. He means no harm.
+- **Stroud:** to open, tonight, in front of his investors. If somebody might die, he hesitates.
 - **Edmund Halloran:** to go home, once someone has broken it to Nora.
-- **Nora:** him. Then an explanation.
+- **Nora:** him, and an explanation.
 - **Mr. Abernathy of No. 5:** to be left alone. He came home late, walked into Number 9 and thinks the parlor is his own, with better furniture. **He's already inside, and nobody has missed him.**
 - **The Alderman:** corn. If they've met him, he turns up. He counts, too: he wants to go home.
 
@@ -264,25 +262,25 @@ Each name in capitals is one area. You can only leave by the front, which puts y
 
 ## The day: two scenes each
 
-By daylight there's a brick wall behind the frame and a cold draft at the bottom. **A note pushed under it gets an answer.** Let the players write to the Tenant.
+By daylight there's a brick wall behind the frame. **A note pushed under it gets an answer.** Let the players write to the Tenant.
 
 | They want to… | Target | Success | Extra | Miss |
 |---|---|---|---|---|
 | **Empty the Court for the night** | Command or Persuasion 12 | Nobody else walks in tonight | They check the roll, and find Mr. Abernathy is missing | They'll believe it when they see it |
-| **Get Stroud to delay** | Persuasion 18, or 12 with his promise in writing | He holds the guests outside until nine | He sends his men home | He starts at seven |
+| **Get Stroud to delay** | Persuasion 18, or 12 with his promise in writing | He keeps his guests and his men outside | He lends two men to clear the Court | He starts at seven, and his men start in exchange 1 |
+| **Get leave to hang the door** | Persuasion 12, in its own scene | They may work on the frame | He holds the ladder: hanging it uses no scene | Only with Haskell watching: his men start in exchange 1 |
+| **Hang the door,** if they have it and leave | One scene, no roll | It's up, with the guide in if they have one. It can't be latched until dark | | |
 | **Get an iron guide** | No roll if Nora trusts them, or if they have the Warehouse's | They have it | | |
-| **Make peace by letter** | Persuasion or Scholarship 18, or 12 with an apology or a pie | The Tenant won't threaten anyone who wipes their feet | It agrees to help | *Noted.* It's still cross |
-| **Tell it to open crate 14** | No roll with a letter from Tellwright. Miss Oakes will write one. That takes a scene, unless she has promised. | It has its door. It'll hang it tonight and won't shut it until everyone's out | | |
+| **Make peace by letter** | Persuasion or Scholarship 18, or 12 with an apology or a pie | It's at peace: no threats, and it takes one end of the door | It gives back anything it took | *Noted.* It's still cross, and talking to it tonight is 18 |
+| **Tell it to open crate 14** | No roll with a letter from Tellwright. Miss Oakes will write one. That takes a scene, unless she has promised. | It's at peace, and hangs its own door at dusk. The clock still runs | | |
 | **Build a new door** | The [trace](../rules/magic-for-gms.md#the-matching-threshold-trace) shows the true size (no roll if practiced and calm, 18 if only read). Then Machinery 12. Takes both scenes. | A door that fits | It's hung already | It sticks. Hanging it is one step harder |
-
-**If they have the door already** and Stroud lets them in, they can hang it by day with no roll. It can't be latched until dark.
 
 **What they should be able to learn**
 
 | Fact | Where |
 |---|---|
-| Front doorways lead to Number 9 after dark | Eddie put his arm in one at dawn. Handout H. Trying it. |
-| Only its own door fits, or one built to its true size | The cards on the mats. Handout G gives odd measurements. The trace. |
+| Front doorways lead to Number 9 after dark | Eddie put his arm in one. Handout H. |
+| Only its own door fits, or one its true size | The cards on the mats. Handout G. The trace. |
 | The door is in crate 14, in the kitchen | Handouts C and G together. Halloran: "There's a parcel in the kitchen. It isn't ours." Tomas. A note, if asked. |
 | Everyone has to be out, and somebody has to count | Mrs. Dudek. The sewing on the wall. Handout J. |
 | The iron guide goes in the sill | Handout G. The empty groove. The Warehouse. |
@@ -292,13 +290,15 @@ By daylight there's a brick wall behind the frame and a cold draft at the bottom
 | | |
 |---|---|
 | **Does** | Shuts the doorway. It stays shut, and the empty front doorways are only doorways again. |
-| **Needs** | The frame standing. A door that fits. An iron guide in the groove of the sill. Nobody inside who wants to go home. Somebody on the threshold who counts the people and says, "That's everyone," and is right. |
+| **Needs** | The frame standing. A door that fits, hung in it and forced to. An iron guide in the groove of the sill. Nobody inside who wants to go home. Somebody on the threshold who counts the people and says, "That's everyone," and is right. |
 | **Where and when** | At the frame, after dark. |
 | **Leaves behind** | A shut door with a brick wall behind it, a brass 9, and a letter slot that still works. |
 | **Who can notice** | The Tenant. The lobby. |
-| **What people get wrong** | Halloran thought moving it kept it safe. That only kept it from getting home. The door kept it shut. |
+| **What people get wrong** | Halloran thought moving it kept it safe. The door did that. |
 
-**Saying the words.** It's **18 if it's calm and 25 under pressure**, with Occult if they have it. It's calm when nobody is making threats, even if the clock is running. *Success:* it latches. *Extra:* the six doors are back on their hinges by morning. *Miss:* it swings open again, and you tick a box on the clock. Either way, draw a World card and read **Notice** to yourself. Once it's latched it stays shut, whatever the card says. **If the Tenant has agreed to help, or got its door by letter, it does this itself with no roll,** once the guide is in and everyone is out. A card drops: *That is everyone.*
+**Forcing it to.** Once it's hung and the guide is in: Athletics or Machinery 18, with +3 if the Tenant is at peace. **It takes two successes, and there's time for one in each exchange.** *First:* it's half shut, and people can still squeeze out. *Second:* it's an inch from shut. Everyone has to be out first. *Extra:* the draft makes one threat fewer this exchange. *Miss:* it stays where it was.
+
+**Saying the words.** Once it's an inch from shut, someone counts and says them: **18**, with Occult if they have it. It can be in the same exchange as the second push. *Success:* it latches, and stays shut. *Extra:* the six doors are back on their hinges by morning. *Miss:* it swings to half shut. Then draw a World card and read **Notice** to yourself.
 
 **If the count is wrong, there's no roll.** Say: "The door swings to, and stops an inch from shut." Then let them hear who's missing: Mr. Abernathy's cough, or a honk.
 
@@ -310,67 +310,75 @@ By daylight there's a brick wall behind the frame and a cold draft at the bottom
 >
 > *You are letting the cold in.*
 
-If they've made peace, the card says *Feet, please*, and the Tenant makes no threats. **If the Tenant already has its door, there's no clock at all.** They only have to get everyone out. Stroud's men may still object.
+If they've made peace, the card says *Feet, please.* **Tell them what their day bought:** no neighbors inside, no men in the lobby, a polite Tenant, a door already up. The clock runs all the same.
+
+Everyone who's coming in starts in the hall. **With three players,** someone who trusts them comes too, and does one job each exchange without a roll. They won't force the door or say the words. Don't tick box 1 until the end of exchange 2.
 
 | Exchange | Say at the start | At the end |
 |---|---|---|
 | **1** | "It's getting colder. Any doorway on the Court will bring people here now." | If the Court wasn't cleared, **Eddie and Mrs. Dudek walk into the hall**. (Sadie too, if Hannah put her off. Never Eddie, if Samuel taught him.) If they've met the Alderman, so does he. |
 | **2** | "The stairs are getting longer. You can see it happening." | **Upstairs is two moves from the hall.** |
 | **3** | "There's frost on your sleeves. Next time you breathe in, it'll hurt." | Anyone in the hall, kitchen or upstairs without a coat or blanket takes **minor harm**, no roll. |
-| **4** | "The frame is cracking. When it goes, whoever's in there stays in there." | **The frame falls.** The doorway leaves the Court for good. |
+| **4** | "The frame is cracking. You have this exchange and the next. When it goes, whoever's in there stays in there." | The frame shifts in the wall. |
+| **5** | "This is the last of it." | **If a door is hung, the cold blows it shut.** Anyone inside is stuck until tomorrow night, and Stroud's guests saw it happen. **If not, the frame falls,** and the doorway leaves the Court for good. |
 
-Tick a box at the end of each exchange, as with the fire. Latching the door stops it. **Once a door is hung and the guide is in, the frame holds:** stop ticking boxes, but the cold still does its harm each exchange. Buy Us Time holds the clock for one exchange.
+Tick a box at the end of each exchange, unless someone plays Buy Us Time. Latching the door stops the clock.
 
-**The Tenant makes its threats from exchange 1,** unless they've made peace. **Stroud's men step in from exchange 2,** unless Stroud agreed to wait. They want the doorway open, so they threaten whoever has the door: a club, or taking it away, rolled like an attack. Until then they only shout. Taking it back is 18. **Use one or two of their threats an exchange,** however many of them there are.
+**The threats.** Never announce more in an exchange than there are players.
+
+- **The draft** slams the six stolen doors about. Nobody is doing it, and it can't be beaten. Say so. **+3, no Resolve, serious harm. One threat from exchange 2, or two in any exchange once a door is hung.** The first goes for whoever is carrying, hanging or forcing the door, and a hit also undoes any push they made this exchange. The other goes for anyone in the hall or lobby.
+- **The Tenant** makes one threat from exchange 1, unless they've made peace.
+- **Stroud's men** make one between them from exchange 2, unless he agreed to wait. They want the doorway open, so they go for whoever has the door: a club, or pulling it back a step, rolled like an attack. Until then they only shout.
 
 **What to do in there**
 
 | Action | Target | Success, extra, miss |
 |---|---|---|
-| **Talk to the Tenant** | Persuasion 18, or 12 if you apologize or say where its door is | No roll if you show it the door. *Success:* its threats stop at once, and stay stopped unless you attack it. *Extra:* it agrees to help. *Miss:* it gets hold of the person talking. Use The Pull. |
-| **Cross the hall unseen** | Stealth 18, or **12 if the candle is out** | *Success:* you're past. *Extra:* somebody else too. *Miss:* its next threat is for you. |
-| **Lead people out** | One action, no roll. Everyone willing in your area goes with you, up to two areas. | Halloran goes back for his hat if nobody mentions Nora. That costs one exchange. |
-| **Shift Mr. Abernathy** | Persuasion 12. No roll if you mention rent. | *Success:* he comes, grumbling. *Extra:* he carries something. *Miss:* he turns a page. |
-| **Catch the Alderman** | Athletics or Wilds 18. No roll with corn. | *Success:* you have a goose. *Extra:* he's calm about it. *Miss:* minor harm, hands. |
-| **Open crate 14** | No roll with a tool, one action | It's a green front door with the number 9 missing. |
+| **Hold off the draft** | Athletics, Fighting or Machinery 18 | *Success:* you stop one of its threats this exchange. *Extra:* the next exchange too. *Miss:* it blows on. |
+| **Talk to the Tenant** | Persuasion 18, or 12 if you apologize or say where its door is. No roll if you show it the door | *Success:* it stops until the end of the next exchange. Once its door is in the hall, it's at peace for good. *Extra:* it holds off one of the draft's threats as well. *Miss:* The Pull. |
+| **Lead people out** | One action, no roll | Everyone willing in your area goes with you, up to two areas. Otherwise they walk one area an exchange, once told. |
+| **Tell Edmund about Nora** | One action, no roll | He comes. Until then he keeps going back for his hat. |
+| **Shift Mr. Abernathy** | Persuasion 12, in the parlor. +3 if you mention rent | *Success:* he comes, grumbling. *Miss:* he turns a page. |
+| **Catch the Alderman** | Athletics or Wilds 18. No roll with corn. | *Success:* you have a goose. *Miss:* minor harm, hands. |
+| **Open crate 14** | One action, no roll with a tool | It's a green front door. You drag it into the hall. If the Tenant is at peace, it carries it on to the lobby by the end of the exchange. |
 | **Carry the door** | One player and anyone else, even Tomas or Halloran: one action, no roll. Alone, Athletics 18 | *Success:* one area, with the door. *Extra:* two areas. *Miss:* it sticks, exchange lost. |
-| **Hang the door** | Machinery or Athletics 18, or 12 if it's calm. No roll if the Tenant has agreed to help | *Success:* it's hung. *Extra:* you drop the guide in as well. *Miss:* the hinge slips, exchange lost. |
+| **Hang the door** | Machinery or Athletics 18, with +3 if the Tenant is at peace. 12 if Stroud's men are gone as well | *Success:* it's hung. *Extra:* you drop the guide in as well. *Miss:* the hinge slips, exchange lost. |
 | **Put in the guide** | One action, no roll | |
-| **Hold the frame up** | Athletics or Machinery 18 | *Success:* don't tick a box this exchange. *Extra:* or the next. *Miss:* exchange lost. |
-| **Make Stroud call off his men** | Command or Persuasion 18, or 12 once the frame is cracking | *Success:* he does. *Extra:* they help carry. *Miss:* he can't hear you over his guests. |
-| **Break the frame** | Athletics or Machinery 18, three times | The third success brings it down, with everyone inside still inside. Say so first. |
+| **Hold the frame up** | Athletics or Machinery 18 | *Success:* don't tick a box this exchange. It works once. *Miss:* exchange lost. |
+| **Make Stroud call off his men** | Command or Persuasion 18, or 12 once the frame is cracking | *Success:* he does, until the end of the next exchange. *Extra:* for good. *Miss:* he can't hear you. |
 
 ### The opponents
 
 | | Line |
 |---|---|
-| **The Tenant** | Great. **+6, one Resolve for each player, two threats each exchange, protected by one level.** Threats: **The Slam** (a swung door: serious harm), **The Cold** (hands: minor harm), **The Pull** (puts somebody upstairs, no harm; happens unless someone stops it at 18). Each serious harm takes one threat away. |
-| **Haskell** | Important. **+5, 1 Resolve, one threat, club: minor harm.** Stops after one serious harm, or when he sees a child in there. |
-| **Laborers, night men** | At night, one for every two players, rounded up. **+2, minor harm. One threat for every two of them, rounded up.** Out after one serious or two minor. They run if the Tenant turns on them. |
-| **Tiny Malone** | Only if Jonas passed him, or nobody did. **+3, fists: minor harm.** Any hit puts him out, and he needs a doctor. |
-| **Lane** | Only if they wronged him. **+5, 2 Resolve, one threat, minor harm.** Stops after one serious harm, or for a better offer. The first time he's held, he fights to get loose, as in the Warehouse. |
+| **The Tenant** | Great. **+6, one Resolve for each player, one threat each exchange, or two if they attack it, protected by one level.** Threats: **The Slam** (a swung door: serious harm, only if attacked), **The Cold** (hands: minor harm), **The Pull** (puts somebody upstairs, no harm; happens unless someone stops it at 18). Each serious harm takes one away. |
+| **Haskell** | Important. **+5, 1 Resolve, club: minor harm.** Stops after one serious harm, or when he sees a child in there. |
+| **Laborers** | One for every two players, rounded up. **+2, minor harm.** Out after one serious or two minor. |
+| **Tiny Malone** | Only if Jonas passed him, or nobody did. **+3, fists: minor harm.** Any hit puts him out. |
+| **Lane** | Only if they wronged him. **+5, 2 Resolve, minor harm.** One of Stroud's men tonight. Stops after one serious harm, or for a better offer. Fights loose the first time he's held. |
 
-**Before anyone attacks the Tenant, say:** "You can hurt it. It's very strong, and it lives here. It only wants its door." If it loses all three threats, it shuts itself in upstairs, and you tick one extra box each exchange.
+**Before anyone attacks the Tenant, say:** "You can hurt it. It's very strong, and it only wants its door." If it loses all three threats, it shuts itself in upstairs, and you tick two boxes each exchange.
 
 ## How it can end
 
 - **Shut, with everyone home.** Nora looks at Edmund for a long time, takes out her list and starts at the top.
 - **Shut, and someone is inside.** This can only be someone who wants to stay. The letter slot still works.
-- **Left open, with a lease.** Someone gets Stroud and the Tenant to agree on one quiet lodger. The door is hung, and somebody counts heads every night.
+- **Left open, with a lease.** Stroud and the Tenant agree on one quiet lodger. Somebody counts heads every night.
+- **The door blows shut.** It opens again tomorrow at dusk. They can try again.
 - **The frame falls.** Anyone inside is alive, warm enough and out of reach from here. The Tenant's notes still come. *Your friend has settled in. Kindly send tobacco.*
 - **Stroud gets his way.** On New Year's Eve the count comes out one short.
 
 ## What carries on after this
 
-Do [the end of the section](between-sections.md). Then keep whichever of these your group cares about:
+Do [the end of the section](between-sections.md).
 
 - **Halloran's notebooks list three more doorways.** One is crossed out in somebody else's ink.
 - **Miss Oakes needs work.** She has an office and a firm with no owner.
 
 ## What if they…
 
-**Lose somebody inside.** They're alive. That player can take over Miss Oakes, Caz or Lane tonight. If everyone is inside, the next adventure starts in the kitchen.
+**Lose somebody inside.** They're alive. That player can take over Miss Oakes, Caz or Lane tonight.
 
 **Call the police.** An officer keeps people out of the Court tonight, which clears it.
 
-**Do something you didn't expect.** If it's sensible, let it work. If you aren't sure, use 18. If it touches the doorway, check the six lines.
+**Do something you didn't expect.** Let it work, or use 18.
