@@ -22,7 +22,7 @@ const checks = {
       : hash && target.endsWith('.md') && !anchors(readFileSync(target, 'utf8')).includes(hash) ? [`${f.name} -> ${link} (no such heading)`] : [] })),
   'no em dashes in play materials': () => bad(play, /—/),
   'no superseded rules': () => bad(play, /five Resolve|stop once you|\bhit points?\b|lowers? the target by 3|initiative roll|saving throw/i),
-  'players are not told why magic wears out': () => bad(player, /wears? out|resistance|collective use|too many people (use|lean)/i),
+  'players are not told why magic wears out': () => bad([...player, ...files.filter(f => f.name === 'gm/gm-rules.md')], /wears? out|resistance|collective use|too many people (use|lean)/i),
   'player pages keep the Warehouse secret': () => bad(player.filter(f => f.name !== 'rules/magic-for-players.md'), /overlap|second (version|outline)|alive (there|inside)/i),
   'every glossary draw verb exists': () => { const g = files.find(f => f.name === 'glossary.md'); return !g ? ['glossary.md missing'] : Object.keys(cards.verbs).filter(v => !g.text.includes(v)) },
   'decks are 24 and 36 with unique names': () => { const names = [...cards.world, ...cards.agency].map(c => c.name)

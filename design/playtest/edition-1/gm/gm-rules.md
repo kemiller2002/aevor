@@ -75,9 +75,10 @@ Split threats evenly among the players unless an opponent has a reason not to. I
 **Chases** use the same exchanges. Say how many areas ahead the players are. Zero means level, and most chases should start there. From one ahead, a driver with Resolve is usually away in a single exchange.
 
 - **Each exchange, whoever is driving or leading the run rolls at 18.** Success gains one area. A miss, or nobody at the wheel, loses one. Two ahead or out of sight, and they've escaped.
-- **Nobody gains more than one area in an exchange,** except by a shortcut. That's one step harder and gains two. Say first what a miss breaks.
-- **Pursuers have to be level** to ram, board or grab. Shooting between moving vehicles is one step harder. If the players are level and lose ground, they get rammed. The chase ends in a fight when a vehicle stops, or when someone on foot is grabbed.
-- **Give passengers something to do:** block the road, drop a crate, spot the bridge going up. Slowing the pursuers is 18 and costs them an area.
+- **A success gains one area, and an extra can gain one more.** A shortcut is one step harder and gains two. Say first what a miss breaks.
+- **Pursuers have to be level** to ram, board or grab. Shooting between moving vehicles is one step harder. If the players are level and miss, they stay level and the ram hits without a roll. The chase ends in a fight when a vehicle stops, or when someone on foot is grabbed.
+- **Give passengers something to do:** block the road, drop a crate, spot the bridge going up. Slowing the pursuers is 18 and costs them an area, on top of what the driver gains.
+- **If the players are the ones chasing,** count how far ahead the other side is. Whoever leads the players rolls at 18. Success closes one area, and a miss loses one. Level, they can grab or ram. Two behind, they've lost them.
 - **Change the road every exchange.** Otherwise it's the same roll again and again.
 
 **Vehicles take harm like people,** without Resolve. A ram or a crash is serious harm: one part works badly, and whatever depends on it is one step harder. After grievous harm, or a second serious harm to the same part, the vehicle stops.
@@ -113,7 +114,7 @@ Before a working appears in play, write six lines and don't change them:
 
 **Attention.** Each time the characters try a *new* working, or try one in a new place, whether or not it succeeds, turn over a World card privately, read its **Notice** line and apply it if it makes sense. Put it on the discard pile. It doesn't replace the World card everyone is using. "Nothing notices" is a perfectly good answer. Don't draw for repeats or for looking. A new place is a building, or a stretch of open ground, where these characters haven't tried this working before. This includes workings they've practiced. Another room in the same building is a repeat.
 
-**When a working stops working.** Magic wears out when a great many people lean on the same thing. Nobody knows this for sure, so don't explain it. If a working stops, decide the true cause first, then make sure the characters could find it: it works elsewhere, a different material works or someone else has the same trouble. You are never punishing a player for using something twice.
+**When a working stops working.** Decide the true cause first. [Magic for GMs](../rules/magic-for-gms.md#when-a-working-stops-working) has one possible cause that's for you alone. Then make sure the characters could find it: it works elsewhere, a different material works or someone else has the same trouble. You are never punishing a player for using something twice.
 
 ## Ending a section
 

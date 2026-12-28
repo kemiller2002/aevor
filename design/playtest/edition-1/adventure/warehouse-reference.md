@@ -1,6 +1,6 @@
 # The Warehouse That Remembered: GM reference
 
-Details: [the full adventure](warehouse-gm.md). **Danger starts** when anyone steps onto the loading floor, whistles the call (low, high, low, high), or touches the chain or guide. Before that, Burglary opens any lock without a roll. Afterward it's 18, and a miss costs the exchange.
+Details: [the full adventure](warehouse-gm.md). **Danger starts** when anyone steps onto the loading floor, whistles the call (low, high, low, high), or touches the chain or guide. Before that, Burglary opens any lock without a roll (the side door takes ten minutes, and Lane gets the ledger meanwhile). Afterward it's 18, and a miss costs the exchange.
 
 ## Clock
 

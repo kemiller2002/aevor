@@ -6,14 +6,14 @@ const share = (runs, test) => Math.round(100 * runs.filter(test).length / runs.l
 const mean = xs => xs.reduce((a, b) => a + b, 0) / xs.length
 
 // Each exchange the driver rolls at 18: gain one area or lose one. `friends` try to slow the pursuers at 18, at +2.
-// Net gain is capped at one area. Two ahead escapes.
+// An extra gains one more area, and so does a friend who slows the pursuers. Two ahead escapes.
 // Losing ground when level: under 'caught' the chase ends. Under 'rammed' it's serious harm to the vehicle, and the second one stops it.
 // (The rule says a second harm to the same part, so real chases last a little longer than this.)
 const RULES = { caught: 1, rammed: 2 }
 const step = (state, sc, rng) => {
   const drive = act(rng, { rating: sc.driver, target: 18, budget: Math.min(state.resolve, sc.cap), cap: 1 })
   const helped = Array.from({ length: sc.friends }).filter(() => act(rng, { rating: 2, target: 18, budget: 0, cap: 0 }).total >= 18).length > 0
-  const lead = state.lead + Math.min(1, (drive.total >= 18 ? 1 : -1) + (helped ? 1 : 0))
+  const lead = state.lead + (drive.total >= 28 ? 2 : drive.total >= 18 ? 1 : -1) + (helped ? 1 : 0)
   return { lead: Math.max(0, lead), hits: state.hits + (lead < 0 ? 1 : 0), resolve: state.resolve - drive.spent, turns: state.turns + 1 }
 }
 const chase = (sc, rng) => {

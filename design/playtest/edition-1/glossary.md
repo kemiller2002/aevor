@@ -31,7 +31,7 @@
 | **Grievous** | A level of harm. Something doesn't work at all, and you can't do things that depend on it. |
 | **Harm** | How badly someone is hurt. The levels are minor, serious, grievous and dying. Also a word on some Agency cards, which you play when you know who has been hurt and how badly. |
 | **Help** | Use your action to give someone else +3. |
-| **Hold** | Succeed at 18 to stop someone's threat and keep them where they are. Use your action each exchange to keep holding. They can try to break free at 18. |
+| **Hold** | Succeed at 18 to stop someone's threat and keep them where they are. Use your action each exchange to keep holding. From the next exchange they can try to break free at 18. |
 | **Important opponent** | A rival, killer or leader with some Resolve. Harder to beat than an ordinary opponent. |
 | **Improvement** | Something you buy with Resolve at the end of a section, such as a new skill at +2. |
 | **Later** | A line on a World card for the GM. It can suggest what the world does after a section ends. |

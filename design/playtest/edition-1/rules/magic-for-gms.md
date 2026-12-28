@@ -67,7 +67,7 @@ Players have the [notes](magic-for-players.md#seven-workings-as-you-might-find-t
 |---|---|
 | **Does** | Moves heat from one surface to another through the strap, in a minute or so. |
 | **Needs** | A prepared strap, firm contact at both ends, the tapping, and one surface hotter than the other. |
-| **Where and when** | Anywhere the strap can reach. It stops when contact is broken. Nothing gets hotter than the hot end. In a fight, fitting and tapping it is your whole action, at 18, so you can't hold someone as well. A minute is longer than most fights. If you name "faster" as your extra and earn it, something as small as a door handle is too hot to hold at once. |
+| **Where and when** | Anywhere the strap can reach. It stops when contact is broken. Nothing gets hotter than the hot end. In a fight, fitting and tapping it is your whole action, at 18, so you can't hold someone as well. If you've only read about it, it's 25. Without the extra, nothing is hot yet when the exchange ends. A minute is longer than most fights. If you name "faster" as your extra and earn it, something as small as a door handle is too hot to hold at once. |
 | **Leaves behind** | One cold surface and one hot one. They change back only as fast as ordinary things do. |
 | **Who can notice** | Anyone who touches the wrong end, or hears the tapping. |
 | **What people get wrong** | The notes say it makes cold. The heat has gone into the other surface, which can burn someone or start a fire. |

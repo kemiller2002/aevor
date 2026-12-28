@@ -15,7 +15,7 @@ Do these in order. The times are worked out from the number of words, at 200 a m
 | 5 | Read the [handouts](../adventure/warehouse-handouts.md) and decide who gets the field note. | 4 minutes |
 | 6 | Print the reference page, the [GM summary](../print/out/gm-summary.pdf), a [player reference](../print/out/player-reference.pdf) for each player, the handouts, the [player introduction](../adventure/warehouse-player.md), the [characters](../characters/README.md), and the cards. You need [blank sheets](../sheets/README.md) only if someone is making a character. The PDFs are in [print/out](../print/out/). [What to print](../print/out/print-this.pdf) is a checklist, with large print too. Cut up the cards and the handouts. | Allow an hour |
 
-That is about an hour and a quarter of reading. **Short of time?** You can skip sections 6 and 7 of the rules, and the parts of the GM rules on great opponents, big battles and chases. None of them comes up tonight unless a player has a working. Don't skip "The two floors" in the adventure. If you have more time, read the first two [walkthroughs](../adventure/walkthroughs.md) to see how an evening might go, or [the short examples](../examples/README.md). Read [Magic for GMs](../rules/magic-for-gms.md) if a player has chosen a working. You don't have to memorize any of it. You can look things up, and so can the players.
+That is about an hour and a quarter of reading. **Short of time?** You can leave section 6 of the rules until you wrap up. Skip section 7, and the parts of the GM rules on great opponents, big battles and chases. None of them comes up tonight unless a player has a working. Don't skip "The two floors" in the adventure. If you have more time, read the first two [walkthroughs](../adventure/walkthroughs.md) to see how an evening might go, or [the short examples](../examples/README.md). Read [Magic for GMs](../rules/magic-for-gms.md) if a player has chosen a working. You don't have to memorize any of it. You can look things up, and so can the players.
 
 Send your players the [player quick start](../player-quick-start.md) and the player introduction. Don't send them anything else from the adventure folder.
 
@@ -31,7 +31,7 @@ These characters have work, friends and plans. Start there.
 
 ## The first 15 minutes
 
-1. **Say hello, and tell them what this is.** "I'm new at this, and so are these rules. If something confuses us, we'll pick an answer and write it down." Say that anyone can stop or skip a scene without explaining. (2 minutes)
+1. **Say hello, and tell them what this is.** "I'm new at this, and so are these rules. If something confuses us, we'll pick an answer and write it down." Say that anyone can stop or skip a scene without explaining. Ask how much [prejudice](#prejudice-in-1927) people want in the story. (2 minutes)
 2. **Hand out the characters.** Each player picks one and reads the sentence at the top aloud. (4 minutes)
 3. **Teach one roll.** Set a target of 18. Someone rolls and adds a rating of 5. If they're short, let them pretend to spend a Resolve. Show them that 15 or higher rolls again. That's most of the game. (3 minutes)
 4. **Give everyone 3 Resolve and two Agency cards.** Let them read their cards. Tell them they can play one on each action, that each card says when, and that you'll help them find the right moment. (2 minutes)

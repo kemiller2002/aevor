@@ -113,7 +113,7 @@ Say who you attack. The target is normally **18**.
 
 If you want something *instead of* hurting them, such as tripping, shoving or disarming, the target is a plain 18 and success simply does it. If that makes their threat impossible, the threat doesn't happen.
 
-**Holding someone** is also 18. It stops their threat this exchange. To keep holding, use your action every exchange. You don't roll again. While you hold them they can't move or make threats, and other people attack them at the usual target. From the next exchange on, they may use their action to roll at 18 to break free. **To tie them up,** a second person rolls at 18 while you hold them. Once tied, they can't roll to get loose until something changes, such as a friend with a knife. The GM will tell you first if something is too big or too strong to hold.
+**Holding someone** is also 18. It stops their threat this exchange. To keep holding, use your action every exchange. You don't roll again. While you hold them they can't move or make threats, and other people attack them at the usual target. From the next exchange on, they may use their action to roll at 18 to break free. **To tie them up,** a second person rolls at 18 while you hold them, starting the exchange after you grabbed them. Once tied, they can't roll to get loose until something changes, such as a friend with a knife. The GM will tell you first if something is too big or too strong to hold.
 
 If you miss, you've used your action and nothing worse happens, unless the GM said otherwise first.
 
@@ -199,7 +199,7 @@ When several things affect one roll, use this order:
 3. Roll. Play a **First die** card if you want to. Take any free rolls you've earned.
 4. If you are short, spend Resolve if you like. Take any free rolls that earns. If an **After** card would be enough, you can skip this and play the card.
 5. Play **After** cards.
-6. Work out extras and harm. Play **Harm** cards, then soften what is left.
+6. Work out extras, then harm, then protection. Play **Harm** cards, then soften what is left.
 
 Then it is final.
 
@@ -252,6 +252,6 @@ To make a working dependable, buy it as something new at +2. You can't buy one y
 
 **I missed and it feels unfair.** Tell the GM after the game. That is what this playtest is for.
 
-**My character dies.** Make another or take over someone the group has met. Bring them in at the next reasonable moment. A new character starts with 3 Resolve, two Agency cards and one free improvement if everyone else has made at least two.
+**My character dies.** Make another or take over someone the group has met. Bring them in at the next reasonable moment. A new character starts with 3 Resolve, two Agency cards and one free improvement, up to +5, if everyone else has made at least two.
 
 **Someone isn't comfortable.** Anyone can stop or skip a scene at any time without explaining.

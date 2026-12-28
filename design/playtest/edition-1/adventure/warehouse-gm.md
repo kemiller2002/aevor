@@ -125,7 +125,7 @@ Two warm rooms over the office. Ruth is putting the children to bed. Her mother 
 
 A long room with crates on both sides and loose packing straw along the wall. The drive is at the river end: a humming motor, a wide rubber belt and a stop lever. The river door is just beyond it. The chain swings across the space between the crates and the river end, so anyone who comes in from the office has to get past it to reach the lever. So does anyone who comes in from the quay. **The side door opens right beside the lever, clear of the chain.**
 
-**The lever is stiff and hot, and the belt is throwing sparks.** Pulling it down is Machinery or Athletics at 12, even for someone who came in by the side door. **Success:** the drive stops. **Extra:** they also do one simple thing at the river end. **Miss:** it moves halfway and sticks. That was their action, and the next try is at 12 again with a new grip or some help.
+**The lever is stiff and hot, and the belt is throwing sparks.** If you're already beside it, pulling it down is Machinery or Athletics at 12. That goes for anyone who came in by the side door. Getting past the chain and pulling it in one action is a single roll at 18. **Success:** the drive stops. **Extra:** they also do one simple thing at the river end. **Miss:** it moves halfway and sticks. That was their action, and the next try is at 12 again with a new grip or some help.
 
 **The danger starts the first time anyone does one of these things: steps onto the loading floor by any door, whistles the family call or touches the chain or the guide.** Read the passage below aloud and start the exchanges. If they are on the quay, they see all of it through the river door. If the call is what started it, Tomas's hand is there for the whole of exchange 1.
 
@@ -246,7 +246,9 @@ Use the exchanges as a clock. Tick one box at the end of each. **Read the warnin
 
 This is a good result. The players found out what was wrong and prevented it. **Don't start another fire.** It makes a shorter evening, and there is still plenty that needs doing.
 
-**When the talk slows down, the office telephone rings.** It's the manager. The lamps are out, or the machine has stopped, and a watchman across the river has told him so. "Who is this? Where's Walter?" Let whoever picks it up decide what to say. He is sending two men with a padlock and a truck, and they'll be here in half an hour. He wants the ledger ready for them. If anybody mentions a hand or a doorway, he thinks they're drunk, and it's plain that he means it. Now the players have to decide what happens to the doorway, the papers and Walter before the truck comes. The men are ordinary (+2), there are two of them, and they would much rather not fight. If the players are still there, the men want everybody out and the door locked. When they first step onto the floor or whistle the call, read this instead of the other passage.
+**When the talk slows down, the office telephone rings.** It's the manager. The lamps are out, or the machine has stopped, and a watchman across the river has told him so. "Who is this? Where's Walter?" Let whoever picks it up decide what to say. He is sending two men with a padlock and a truck, and they'll be here in half an hour. He wants the ledger ready for them. If anybody mentions a hand or a doorway, he thinks they're drunk, and it's plain that he means it. Now the players have to decide what happens to the doorway, the papers and Walter before the truck comes. The men are ordinary (+2), there are two of them, and they would much rather not fight. If the players are still there, the men want everybody out and the door locked.
+
+**When they first step onto the floor or whistle the call,** read this instead of the other passage.
 
 > It's dark, and very quiet now that the machine has stopped. You can smell hot rubber. Somewhere ahead of you a chain rattles, stops as if someone had caught it, and rattles back. It crosses the river doorway, and there's nobody on the end of it. From just beyond it, close enough to touch, a man says, "Marta?"
 
@@ -257,7 +259,7 @@ Keep using exchanges while the chain or Lane threatens somebody. When neither do
 - **Tomas is still on the other side.** Stopping the drive didn't bring him back. The players choose how to do it, with time to think: pull him by hand at 12, tie him on, or open the doorway. The chain is as strong as it was, and it guards the doorway from the floor side.
 - **The dark.** If the main switch was pulled, anyone near the chain without a lamp or flashlight is one step harder at holding it, passing it or making the trace.
 - **Lane has a clear field.** There's no smoke or shouting to distract anybody, and he does what he would have done: takes the ledger in the first exchange and leaves in the second, or tries to snatch it. If the players have it, he follows them and makes his offer again. If he sees Tomas's hand or the open doorway, he forgets to be polite and asks them what they've done.
-- **Walter has disobeyed.** He was told to touch nothing, or lose his job and his home. The office manager will find out in the morning. Ask the players what they'll do for him, and what they can prove. The ledger, the carbon copy, the pay envelope and what Bernice heard all help.
+- **Walter has disobeyed.** He was told to touch nothing, or lose his job and his home. The manager knows something is wrong tonight, or will by morning. Ask the players what they'll do for him, and what they can prove. The ledger, the carbon copy, the pay envelope and what Bernice heard all help.
 - **There's time to look.** If the doorway is open, the players can see the other floor and step onto it. Tomas can tell them what he saw. The last crate on the ledger was never landed on this side.
 - **The doorway is still there.** Somebody has to decide whether to slide the guide out, and when. A padlock won't stop the whistle at six tomorrow. If they close it, they can't study it again. If they leave it, the chain goes on swinging and the next person to work that door may vanish too.
 
@@ -331,7 +333,7 @@ Anyone who looks at the sill can see where the guide is. Moving it takes an acti
 
 - **As soon as someone starts to move it, stop them and say:** "It slides easily. As it shifts, you hear Tomas's voice get smaller, as if he's being carried away. Do you go on?" (If he's already out, it's the whistle on the far side that fades.) Then do what they decide.
 - **Moved while the drive is running:** there are two separate doorways, and the trace can't open. Whistling still works. Anyone looking at the sill sees the gap. Putting it back is Machinery at 12 if someone has held the chain this exchange, and 18 if nobody has. A miss costs the exchange, and they can try again. **If the guide is out of its groove when the drive stops, the floors come apart at that moment.** Warn whoever is about to stop it: "As your hand goes to the lever, Tomas's voice almost disappears." Then let them choose.
-- **Nudged while the drive is stopped:** the chain goes slack and the second marks fade in the water. Let go, and both come back. Tell them this freely. It's how they can learn what the guide does.
+- **Nudged while the drive is stopped:** the chain goes slack and the second marks fade in the water. Let go, and both come back. Tell them this freely. It's how they can learn what the guide does. Holding it there takes an action each exchange. Until you let go, an open doorway can't be crossed and the call does nothing. Nobody is stranded unless the guide comes right out.
 - **Taken out while the drive is stopped:** the two floors come apart for good. The chain drops and hangs still. **Anyone on the other side is stranded**, and a rope tied to them is cut clean through. Once Tomas is out, this is the clean way to end it.
 
 ### Who notices?
@@ -386,7 +388,7 @@ Get Walter to cut the power before the danger starts, or stop the drive in the f
 
 **Lane.** Attacks on him are at 18, or at 12 if he doesn't know you're there. He hits for minor harm. His first aim is to get away. Snatching the ledger from someone is his threat for the exchange. Announce it, let the players act, then roll his +5 at 18. If nobody has the ledger and nobody is trying to stop him, he simply takes it. When he runs, stopping him is one roll at 18, whether the player calls it a block, a grab or a trip. On a success he stays where he is for this exchange. Offer the player this extra: the ledger comes out of his hands. Hitting him to hurt him is a different action, and it doesn't stop him unless he gives up or is out. Make sure the player knows that before they choose. A player who is close enough to slam a door or pull a rope tight across the quay can counter his Resolve.
 
-**The first time he's held,** he says nothing and waits. At the end of the exchange he rolls to break free at 18, and he'll spend Resolve on it. If he's held a second time, or that roll fails and he doesn't have the ledger, he puts his hands up and offers the key. He keeps one thing back until somebody asks the right question: he was told to bring the ledger to a back table at a lunch counter by eleven, and whoever is waiting has never seen his face. If someone hits him before he has spoken, he says, "I came here to buy a book."
+**The first time he's held,** he says nothing and waits. If he's still held at the end of the next exchange, he uses his action to break free at 18, and he'll spend Resolve on it. If that fails, or he's held a second time, he puts his hands up, drops the ledger if he has it, and offers the key. He keeps one thing back until somebody asks the right question: he was told to bring the ledger to a back table at a lunch counter by eleven, and whoever is waiting has never seen his face. If someone hits him before he has spoken, he says, "I came here to buy a book."
 
 **After a fight,** Bernice, Walter and Marta will have seen who started it. If it was the characters, Walter becomes suspicious, and winning him over needs the roll.
 
@@ -412,7 +414,7 @@ Get Walter to cut the power before the danger starts, or stop the drive in the f
 
 **All get hurt.** Nobody has to be left behind. The wharf men will pull people off the quay. If everyone is out, move to the sidewalk across the street half an hour later, and tell them how the clock ran out.
 
-**Go through the open doorway and stay to look.** They find a silent copy of the floor, with no river outside and no dust. They can carry back one small thing each. Two people and the chain can bring crate 14 over. The label says MACHINE PARTS. If they open it, there's a green front door inside, with no number on it. Landing it doesn't stop the chain. Remind them what the guide is holding up.
+**Go through the open doorway and stay to look.** They find a silent copy of the floor, with no river outside and no dust. They can carry back one small thing each. With the chain held, two people can bring crate 14 over for an action each, without a roll. The label says MACHINE PARTS. If they open it, there's a green front door inside, with no number on it. Landing it doesn't stop the chain. Remind them what the guide is holding up.
 
 **Call the police.** Two officers come in half an hour, when it's all over. They'd like to know why the characters are on company property. The ledger helps, and so does Walter. Police in 1927 didn't treat everyone alike. Follow what your table chose about [prejudice](../gm/gm-quick-start.md#prejudice-in-1927), and don't let an arrest end anyone's evening.
 
@@ -424,7 +426,7 @@ Get Walter to cut the power before the danger starts, or stop the drive in the f
 
 **Search Lane's car.** It's a rented car with a road map and today's newspaper. He sees them do it.
 
-**Tie Lane up.** Once he's beaten or has given up, they can. He offers them the key and the truth about who hired him.
+**Tie Lane up.** They can, by the usual rule. If he's beaten or has given up, it needs no roll. He offers them the key and the truth about who hired him.
 
 **Stay in the doorway when it closes.** You have warned them twice by then. Anyone still inside is with Tomas, alive, and out of reach. Use the ending for that.
 

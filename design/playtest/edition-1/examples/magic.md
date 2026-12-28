@@ -44,7 +44,7 @@ Ruth hasn't done this in Clara's kitchen before, so Lena turns over an extra Wor
 
 **Lena:** It goes out like a candle.
 
-> **Why there was no roll.** Lena's six lines say the sound needs a clear path. The shut glass was in the way, so no roll could have helped. She described exactly what Ruth saw. Priya worked out the rest, and now she knows something true about her working.
+> **Why there was no roll.** Lena's six lines say the sound needs a clear path. The shut glass was in the way, so no roll could have helped. She described exactly what Ruth saw. Priya worked out the rest, and now she knows something true about her working. The alley was also a new place to try it, so Lena should have turned over another World card for herself. She forgot. That's easy to do, and nothing breaks.
 
 ---
 
