@@ -2,7 +2,7 @@
 
 **Playtest Edition 1.** This is for whoever organizes a test session.
 
-> **Nothing here gives anyone permission to start.** Nobody may be invited, contacted or recruited, and no feedback may be collected, until the owner has approved it. That decision is [PE1-02](../reports/owner-decisions.md). If you don't have the owner's answer in writing, stop here.
+> **What the owner has approved,** on December 28, 2026: two groups of people the owner already knows, invited by the owner, with paper forms that carry no names. Start with [Setting up the first session](first-session.md). Anything wider, such as an open call or a recording, needs the owner's approval first. See [PE1-02](../reports/owner-decisions.md#pe1-02-may-outside-people-be-invited-and-how).
 
 ## What we want to know
 

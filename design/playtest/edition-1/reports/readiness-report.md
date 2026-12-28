@@ -6,9 +6,10 @@
 
 ## What prevents independent play today
 
-1. **You haven't chosen the edition.** Two candidates exist, and they disagree about rolling and injury. [PE1-01](owner-decisions.md#pe1-01-is-pe1-the-edition-people-should-play)
-2. **You haven't authorized anyone to be invited.** [PE1-02](owner-decisions.md#pe1-02-may-outside-people-be-invited-and-how)
-3. **Nobody has printed it.** Page sizes, overflow and grayscale were checked on screen. Cutting the cards and reading them across a table were not.
+1. **Nobody has printed it.** Page sizes, overflow and grayscale were checked on screen. Cutting the cards and reading them across a table were not.
+2. **Nobody has been invited yet.** You approved it on December 28. [Setting up the first session](../feedback/first-session.md) has a message to send and what to do first.
+
+You also settled which edition people play: this one. [PE1-01](owner-decisions.md#pe1-01-is-pe1-the-edition-people-should-play)
 
 Nothing else we know of would stop a group. These things are likely to make it bumpy:
 
@@ -39,8 +40,8 @@ Nothing else we know of would stop a group. These things are likely to make it b
 | 11. GM usability | Ready with documented limitations | Cold GM read: nothing stopped them; all ten fixes applied | Long preparation |
 | 12. Introductory adventure | Ready with documented limitations | Three [simulated runs](../adventure/walkthroughs.md) of the redesigned danger, two red teams, cold read, blind tables with separate players ([A](blind-table-a.md), [B](blind-table-b.md), [C](blind-table-c.md), [E](blind-table-e.md), [G](blind-table-g.md), [H](blind-table-h.md), [I](blind-table-i.md)) | The new danger is lightly tested. The ladder hasn't come up. |
 | 13. Character sheets | Ready with documented limitations | Starter, campaign, notebook, reference and GM sheets; automated layout checks on Letter and A4; large print; no color needed | Not tried on paper or with a screen reader |
-| 14. Website accuracy | Ready with documented limitations | 47 pages verified; tables compared with the rules at build time; planted errors are caught; browser tests. [Notes](website-notes.md) | It presents PE1 as current, which depends on PE1-01. Prose has to be reread by a person when a rule changes. It isn't deployed. |
-| 15. Human playtest preparation | Requires owner decision | Questionnaire, observation guide and instructions; no names collected | PE1-02 |
+| 14. Website accuracy | Ready with documented limitations | 47 pages verified; tables compared with the rules at build time; planted errors are caught; browser tests. [Notes](website-notes.md) | It presents PE1 as current, as you decided in PE1-01. Prose has to be reread by a person when a rule changes. It isn't deployed. |
+| 15. Human playtest preparation | Ready with documented limitations | Questionnaire, observation guide, instructions and an invitation; no names collected; approved by the owner on December 28 | No session has been held |
 
 No gate is "Not ready", and none is unconditionally "Ready", because people have not tested any of them.
 
@@ -61,6 +62,6 @@ The red teams, the cold readers and the players at the blind tables are the same
 
 ## The next three steps
 
-1. Decide PE1-01 and PE1-02.
-2. Print one packet and cut the cards. Fix whatever that shows.
-3. Play the Warehouse with two groups. At least one GM should never have talked to you about the rules. Follow [how to run the test](../feedback/how-to-run-the-test.md).
+1. Print one packet and cut the cards. Fix whatever that shows.
+2. Play the Warehouse with one group of people you know. [Setting up the first session](../feedback/first-session.md) has the steps and a message to send.
+3. Fix what that group found, and then play it with a second group. At least one of the two GMs should never have talked to you about the rules.

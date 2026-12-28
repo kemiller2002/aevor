@@ -36,7 +36,7 @@ For each player: a character, the player reference and the player page for the a
 
 ## I'm watching or collecting feedback
 
-[How to run the test](feedback/how-to-run-the-test.md), [observation guide](feedback/observation-guide.md), [questionnaire](feedback/questionnaire.md). Nobody may be invited or have their answers collected until the owner approves it.
+[Setting up the first session](feedback/first-session.md), [how to run the test](feedback/how-to-run-the-test.md), [observation guide](feedback/observation-guide.md), [questionnaire](feedback/questionnaire.md). The owner has approved two groups of people they already know.
 
 ## I work on Aevor
 

@@ -2,7 +2,7 @@
 
 28 December 2026. These are the choices in Playtest Edition 1 (PE1) that are yours to make. PE1 uses the recommended option in each case so that people can play, and none of them is final. Percentages come from the [test models](../../../../research/mechanics/playtest-edition-1/README.md).
 
-**Two need an answer before outside people play: PE1-01 and PE1-02.** The rest can wait for what those people tell us.
+**You settled PE1-01 and PE1-02 on December 28, 2026.** The rest can wait for what the first groups tell us, and PE1 keeps its temporary rulings until then.
 
 ## Settled already, for reference
 
@@ -10,22 +10,22 @@ You have decided these and PE1 follows them: one d20, keep rolling on 15 or high
 
 ---
 
-## Needed before human playtesting
+## Decided on December 28, 2026
 
 ### PE1-01. Is PE1 the edition people should play?
 - **Affects:** everything.
 - **Now:** the Warehouse lead's W1.2d is the named candidate. It predates your 22 December decisions and contradicts two of them.
 - **Options:** (a) PE1 replaces W1.2d as the candidate. (b) The Warehouse lead updates W1.2d and PE1 becomes a source for it. (c) Test both.
 - **For and against:** (a) is ready soonest, but it changes more than W1.2d strictly needed. (b) keeps one owner but starts the packet again. (c) splits a small number of testers.
-- **Recommendation:** (a). **Confidence:** high that one edition is needed, moderate that it should be this one.
-- **Cost of waiting:** no one can be handed a packet. **Temporary ruling possible:** no.
+- **Decided:** (a), as recommended. PE1 is the edition people should play. The Warehouse lead's W1.2d is kept as it is, for reference.
+- **Not decided:** merging PE1 to main, which publishes the website.
 
 ### PE1-02. May outside people be invited, and how?
 - **Affects:** recruiting, consent, storage of feedback.
 - **Now:** nothing authorizes contacting anyone. The [forms](../feedback/how-to-run-the-test.md) are ready and collect no names.
 - **Options:** (a) People you already know, with paper forms. (b) An open call through the website. (c) Wait.
-- **Recommendation:** (a), with two groups and at least one GM who has never talked to you about the rules. **Confidence:** high.
-- **Cost of waiting:** every remaining question needs real players. **Temporary ruling possible:** no.
+- **Decided:** (a), as recommended, with two groups and at least one GM who has never talked to you about the rules. One group goes first. The owner does the inviting. [Setting up the first session](../feedback/first-session.md) has a message to send.
+- **Not covered:** an open call, recordings, players under 18, or anyone else contacting people.
 
 ---
 
