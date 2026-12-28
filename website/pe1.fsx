@@ -68,7 +68,7 @@ let skills =
       "Driving", "cars, trucks and boats, including chases"
       "Fighting", "fists, knives, clubs, holding on to someone"
       "Investigation", "search a place, find records, notice what doesn’t fit"
-      "Machinery", "engines, electrics, clocks, anything with moving parts"
+      "Machinery", "engines, electrical work, clocks, anything with moving parts"
       "Medicine", "treat injuries, recognize poison, examine a body"
       "Occult", "old books, symbols, workings, what people claim to have seen"
       "Performance", "play, sing, act, hold a room’s attention"

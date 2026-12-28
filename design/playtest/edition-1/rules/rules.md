@@ -167,7 +167,7 @@ There are two decks. Shuffle them separately.
 The GM turns over one World card each exchange, or one for each scene when nobody is in danger. It affects everyone, including your opponents.
 
 - **Everyone:** a kind of action that gets **+3** while the card is showing. You can have this as well as +3 for help, but only one World bonus per action.
-- **Draw:** two kinds of result. The first time you succeed on a roll that does either one while this card is showing, take an Agency card. Each player can do this once for each World card. It is about what you set out to do, so an ordinary attack counts as Assault and nothing else. Grabbing a thief is Assault, and pulling a friend out of the way is Protect.
+- **Draw:** two kinds of result. The first time you succeed on a roll that does either one while this card is showing, take an Agency card. Each player can do this once for each World card. It is about what you set out to do, so an ordinary attack counts as Assault and nothing else. Grabbing a thief counts as Assault. Pulling a friend out of the way counts as Protect.
 
 The kinds of result are: **Assault**, hurt or overpower someone; **Deceive**, fool someone; **Discover**, find out something new; **Exploit**, use a weakness or an opening you have already found; **Maneuver**, get into or out of a place or position; **Manipulate**, change how an object, a machine or a working behaves; **Pressure**, make someone act or back down; **Protect**, stop harm from happening; **Recover**, get something or someone back, or treat harm; **Support**, make someone else’s action succeed or win their trust.
 
