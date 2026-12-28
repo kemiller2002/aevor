@@ -1,8 +1,8 @@
 # Readiness report: Playtest Edition 1
 
-27 December 2026.
+28 December 2026.
 
-**A group could play the introductory adventure from these materials without contacting the designer. That is a judgment from calculation, simulation and AI readers. No person has read or played this edition.** A first-time GM should expect about an hour and a quarter of reading, up to an hour of printing and cutting, and a handful of small rulings to invent.
+**A group could play the introductory adventure from these materials without contacting the designer. That is a judgment from calculation, simulation and AI readers. No person has read or played this edition.** A first-time GM should expect about an hour and a half of reading, up to an hour of printing and cutting, and a handful of small rulings to invent.
 
 ## What prevents independent play today
 
@@ -12,7 +12,9 @@
 
 Nothing else we know of would stop a group. These things are likely to make it bumpy:
 
-- The GM's adventure is about 7,700 words, which is long for a beginner.
+- The GM's adventure is about 9,500 words, which is long for a beginner.
+- The adventure's danger was redesigned on December 28, after three simulated groups ended it in one exchange with nobody hurt. How hard it feels to real people is the biggest open question about the evening.
+- At the simulated tables, players drew few Agency cards and played fewer.
 - At target 18 with no Resolve, a +2 is worth almost nothing. Players may feel that before they can explain it. [PE1-09](owner-decisions.md#pe1-09-starting-ratings) has a proposed fix.
 - Everything about time is a guess.
 - People who can't think of a character idea will need a ready-made one.
@@ -23,19 +25,19 @@ Nothing else we know of would stop a group. These things are likely to make it b
 
 | Gate | Status | Evidence | Limits |
 |---|---|---|---|
-| 1. Understanding the world | Ready with documented limitations | Player quick start, adventure page, website | Only an AI has said it makes them want to play |
+| 1. Understanding the world | Ready with documented limitations | Player quick start, adventure page, website; [history review](history-review.md) with sources, its main fixes applied | Only an AI has said it makes them want to play. No historian or community reader has checked it. |
 | 2. First-time onboarding | Ready with documented limitations | Quick start under 900 words, FAQ, glossary, first ten minutes; cold player read, its top fixes applied | No beginner has tried it |
 | 3. Character creation | Ready with documented limitations | 12 legal ready-made characters; simulated creation; cold read made five more | Slow for people with no idea in mind |
 | 4. Basic resolution | Ready with documented limitations | Exact model, 18 of 18 checks; owner's 22 December direction applied | +2 is weak at 18 |
-| 5. Combat | Ready with documented limitations | 28 simulated situations, 16 stress cases, red team, two worked fights | Restraint, long fights, vehicles and big battles are thin |
-| 6. Injury and recovery | Ready with documented limitations | Fight model; examples of dying, saving and healing | Recovery across several sections is untested |
-| 7. Cards and Resolve | Ready with documented limitations | All 60 cards rewritten; timing reviewed by the red team | Players draw about one card an evening in simulation, which may be too few. [PE1-13](owner-decisions.md#pe1-13-how-fast-agency-cards-arrive) |
-| 8. Magic | Ready with documented limitations | Player and GM pages, seven workings with fixed facts, ten rulings | Inventing a working from nothing is up to the GM. The hidden facts are trial answers. |
+| 5. Combat | Ready with documented limitations | 28 simulated situations, 16 stress cases, two red teams; worked examples of fights, holding, armor, a chase, a battle and a death | Guns may be too good ([PE1-14](owner-decisions.md#pe1-14-are-guns-too-good)). Chases are easy for a group with Resolve. |
+| 6. Injury and recovery | Ready with documented limitations | Fight model; two campaign models that carry injuries over; examples of dying, saving and healing | Simulated only |
+| 7. Cards and Resolve | Ready with documented limitations | All 60 cards rewritten; timing reviewed by the red team | Players draw about one card an evening, and blind tables played few of the ones they had. [PE1-13](owner-decisions.md#pe1-13-how-fast-agency-cards-arrive) |
+| 8. Magic | Ready with documented limitations | Player and GM pages, seven workings with fixed facts, ten rulings; [16 questions put to separate AI GMs](magic-rulings-test.md), 15 answered alike | The hidden facts are trial answers |
 | 9. Investigation and noncombat | Ready with documented limitations | Three examples; essential facts in at least two places | Reputation is left to the story |
-| 10. Advancement | Requires owner decision | Prices and awards are written; average-value model only | [PE1-08](owner-decisions.md#pe1-08-awards-and-prices). It doesn't affect a first evening. |
+| 10. Advancement | Requires owner decision | Prices and awards are written; two independent campaign models agree about them | [PE1-08](owner-decisions.md#pe1-08-awards-and-prices). It doesn't affect a first evening, and it matters a great deal in a long campaign. |
 | 11. GM usability | Ready with documented limitations | Cold GM read: nothing stopped them; all ten fixes applied | Long preparation |
-| 12. Introductory adventure | Ready with documented limitations | Four simulated runs, red team, cold read | The last exchange, the ladder and the winch haven't been walked through |
-| 13. Character sheets | Ready with documented limitations | Starter, campaign, notebook, reference and GM sheets; automated layout checks on Letter and A4 | Not tried on paper or with a screen reader |
+| 12. Introductory adventure | Ready with documented limitations | Four simulated runs, two red teams, cold read, blind tables with separate players ([A](blind-table-a.md), [B](blind-table-b.md), [C](blind-table-c.md)) | The new danger is lightly tested. The ladder hasn't come up. |
+| 13. Character sheets | Ready with documented limitations | Starter, campaign, notebook, reference and GM sheets; automated layout checks on Letter and A4; large print; no color needed | Not tried on paper or with a screen reader |
 | 14. Website accuracy | Ready with documented limitations | 47 pages verified; tables compared with the rules at build time; planted errors are caught; browser tests. [Notes](website-notes.md) | It presents PE1 as current, which depends on PE1-01. Prose has to be reread by a person when a rule changes. It isn't deployed. |
 | 15. Human playtest preparation | Requires owner decision | Questionnaire, observation guide and instructions; no names collected | PE1-02 |
 
@@ -47,14 +49,14 @@ No gate is "Not ready", and none is unconditionally "Ready", because people have
 |---|---|---|
 | P0 | No complete, current packet on main; four live versions of the rules; no creation, weapons, protection, dying or recovery; approved decisions contradicted | One complete edition. The choice of edition is yours. |
 | P1 | Defense trap, terse cards, unclear timing, no prices, a player chapter that gave away a secret | Fixed, or on trial and in the decision register |
-| P2 | Help and +2 are weak in some cases; guns are simply better; fighters draw fewer cards | Open. Needs real players. |
-| P3 | Card backs are blank; the adventure map is typed; filled sheets don't save on screen | Open. Doesn't affect play. |
+| P2 | Help and +2 are weak in some cases; guns are simply better; fighters draw fewer cards | Open, with options worked out in the decision register. Needs real players. |
+| P3 | Card backs were blank; the adventure map was typed; filled sheets don't save on screen | Backs and maps are drawn. Saving is open and doesn't affect play. |
 
 This work gives evidence toward PT-001 to 007, 010, 011, 013, 015 to 020, 022 to 026, 028, 031, 032, 036 to 038, 041, 050 to 053, 058 to 063 in the [authoritative register](../../playtest-readiness-register.md). It closes none of them, because each needs its owner's review.
 
 ## What the evidence can't show
 
-The red team and both cold readers are the same kind of AI that wrote the text. They find contradictions and gaps well. They are poor evidence about boredom, confusion, embarrassment, pace or fun. The first evening with real people will teach us more than another month of this.
+The red teams, the cold readers and the players at the blind tables are the same kind of AI that wrote the text. They find contradictions and gaps well. They are poor evidence about boredom, confusion, embarrassment, pace or fun. The first evening with real people will teach us more than another month of this.
 
 ## The next three steps
 

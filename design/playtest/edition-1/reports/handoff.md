@@ -10,6 +10,7 @@ For whoever carries this on. Branch: `claude/laughing-franklin-jrfn93`. Start wi
 | Card source | `cards/build-cards.mjs`, which writes `cards.json` |
 | Character source | `characters/pregens.json` |
 | Print list | `print/manifest.json` |
+| Campaign | `campaign/`, trial material that follows the Warehouse |
 | Models | [playtest-edition-1](../../../../research/mechanics/playtest-edition-1/README.md) |
 | Website | `website/`, with notes in [website-notes.md](website-notes.md) |
 
@@ -24,10 +25,11 @@ For whoever carries this on. Branch: `claude/laughing-franklin-jrfn93`. Start wi
 
 ## Not done
 
-- Three or more linked sections with awards, prices and injuries (PE1-08).
-- Examples of a character dying for good, holding someone, a long chase and armor on a player.
-- Walking through the adventure's fourth exchange, the ladder and the winch.
-- A drawn map, card backs and answer lines on the printed questionnaire.
+- Anything with real people, including a printed packet.
+- Rewriting the four [walkthroughs](../adventure/walkthroughs.md) for the redesigned danger. They carry a warning.
+- The adventure's ladder, and the fourth exchange of the fire.
+- Readers for the communities and history listed in the [history review](history-review.md).
+- A fight with the usual target at 15 and hard things at 20.
 - Merging this with the Warehouse lead's branch. That waits for PE1-01.
 
 ## Before merging
