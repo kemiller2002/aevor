@@ -84,7 +84,7 @@ const KEY = [
   ['Packing straw', 'Along the wall, under the slipping belt. It catches first.'],
   ['Belt drive and stop lever', 'Beside the side door, clear of the chain. The lever is stiff: 12 to pull it.'],
   ['Side door', 'Locked. Lane has the key.'],
-  ['The chain', 'Anyone who comes in from the office or the quay has to pass it to reach the lever.'],
+  ['The chain', 'Reaches the edge of the quay while Tomas’s hand is showing. Anyone who comes in from the office or the quay has to pass it to reach the lever.'],
   ['The iron guide', 'In its groove in the sill. It holds the two floors together.'],
   ['River door', 'Open a few feet. Chalk marks on the beam. Tomas is in the second floor that lies here.'],
   ['Dispatch box', 'Not locked. The carbon copy of the ledger page, Handout C.'],

@@ -234,6 +234,9 @@ const main = async () => {
       ...(formPages[1].html.split('class="blank-row"').length - 1 >= 8 ? [] : ['the note sheet should have at least 8 empty rows'])])
 
     const counted = Object.fromEntries(letter.pages.map(p => [p.file, pdfInfo(at(letter, `${p.file}.pdf`)).pages]))
+    const single = ['warehouse-reference', 'campaign-section-3-reference', 'warehouse-player', 'player-reference', 'gm-summary']
+    check('pages meant to stay on one sheet do, on Letter and A4', [[letter, 'Letter'], [a4, 'A4']].flatMap(([set, paper]) =>
+      single.map(f => [f, pdfInfo(at(set, `${f}.pdf`)).pages]).filter(([, n]) => n !== 1).map(([f, n]) => `${f} takes ${n} pages on ${paper}`)))
     const guidePage = letter.pages.find(p => p.file === 'print-this')
     const evening = n => n * (1 + counted['player-reference'] + counted['warehouse-player']) + ['world-cards', 'agency-cards', 'warehouse-handouts', 'warehouse-gm', 'warehouse-reference', 'gm-summary', 'rules', 'gm-rules'].reduce((s, f) => s + counted[f], 0)
     const plans = plan(letter.inputs.kits, letter.facts)

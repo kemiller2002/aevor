@@ -46,7 +46,7 @@ Some things can't be attempted without training, such as surgery or flying an ai
 
 ### Help, preparation and difficulty
 
-- **+3 for help or preparation.** Someone spends their action helping you, or you prepared something that really matters here. You get this once, however much help you have.
+- **+3 for help or preparation.** Someone spends their action helping you, or you prepared something that really matters here. You get this once, however much help you have. A friend's help and a rope you tied beforehand are the same +3. The World card's +3 is separate, so the two together give +6.
 - **One step harder.** If something real makes the action harder, the target moves up one step: 12 becomes 18, 18 becomes 25, 25 becomes 32. Good cover, an injury that affects this action and aiming at something specific are each a reason. Two different reasons can move it two steps. It never moves more than two.
 
 ### Spending Resolve
@@ -84,7 +84,7 @@ When people are in real danger, play moves in **exchanges**. An exchange is a fe
 
 **2. The GM announces the threats.** You learn who is about to do what, to whom, and what it would hurt: "The man with the crowbar is swinging at Tom's arm." You always hear it before it happens.
 
-**3. Each player takes one action**, in whatever order you agree. You decide for your own character, and friends can suggest. If somebody has been quiet, ask what they'd like to do before you settle the order. If a friend has already dealt with the thing you meant to do, choose something else. If you can't agree, start with the player who has gone first least recently and go clockwise.
+**3. Each player takes one action**, in whatever order you agree. You decide for your own character, and friends can suggest. If somebody has been quiet, ask what they'd like to do before you settle the order. Before anyone rolls, go round once and each name your job, so two people don't pick the same one. If a friend has already dealt with the thing you meant to do, choose something else. If you can't agree, start with the player who has gone first least recently and go clockwise.
 
 **4. The GM rolls for each threat that is left.** Some will miss.
 

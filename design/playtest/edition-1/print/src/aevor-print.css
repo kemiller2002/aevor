@@ -239,12 +239,12 @@ ef-print-bounded-sheet.deckpage { --ef-print-sheet-padding: .1in; }
 
 /* a compact page for the table */
 .dense.document { max-width: none; }
-.dense ef-print-document { font-size: 9.5pt; line-height: 1.26; }
+.dense ef-print-document { font-size: 9.2pt; line-height: 1.22; }
 .dense h1 { font-size: 19pt; margin-bottom: 3pt; }
-.dense h2 { font-size: 13.5pt; margin: 6pt 0 1pt; padding-bottom: 1pt; }
+.dense h2 { font-size: 12.5pt; margin: 4pt 0 1pt; padding-bottom: 1pt; }
 .dense p { margin-bottom: 3.5pt; }
 .dense ef-print-table { margin: 1pt 0 4pt; }
-.dense ef-print-table :is(td, th) { font-size: 9.2pt; line-height: 1.2; --ef-print-table-cell-padding: 1.1pt 5pt; }
+.dense ef-print-table :is(td, th) { font-size: 9pt; line-height: 1.16; --ef-print-table-cell-padding: 0.9pt 5pt; }
 .dense ef-print-table > table { width: 100%; }
 .dense td:nth-child(2) { min-width: 62pt; }
 /* forms to fill in with a pen */

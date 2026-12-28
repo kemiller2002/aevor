@@ -19,7 +19,7 @@ The characters are from the [ready-made set](../characters/README.md). A die in 
 
 ---
 
-**These were run on the version of December 27.** On December 28 two blind tables led to changes: the lever needs a roll, Lane fights to get loose the first time he's held, and the manager telephones when things go quiet. A few steps below would now go differently.
+**These were run on the version of December 27.** On December 28 three blind tables showed that the danger was too easy to end, and it changed a good deal. The lever needs a roll, Tomas needs two pulls, the chain does serious harm, clearing the straw only buys time, Lane fights to get loose, and a truck comes if there's no fire. Read these runs for the way an evening flows. Follow the adventure for the numbers.
 
 ## A. A careful group
 
