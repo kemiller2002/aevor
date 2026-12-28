@@ -93,8 +93,16 @@ You have decided these and PE1 follows them: one d20, keep rolling on 15 or high
 ### PE1-13. How fast Agency cards arrive
 - **Problem:** drawing depends on a success matching the World card. In a simulated evening of ten rolls, a player draws about one card on average. Between 23% and 39% draw none, and fighters draw least.
 - **Options:** (a) Keep it. (b) Everyone also draws one card when the danger starts. (c) Any successful roll with an extra draws a card.
+- **Results:** with two dangerous scenes in an evening, (b) gives about 3 cards. So does (c), and it favors people who are already doing well.
 - **For and against:** (a) makes cards precious, and may make the deck feel unimportant. (b) is easy to remember and gives everyone something. (c) rewards luck that is already rewarded.
 - **Recommendation:** (a) for the first group, (b) if the questionnaires say people ran out. **Confidence:** low, because the mix of actions is assumed. **Temporary ruling:** in use.
+
+### PE1-14. Are guns too good?
+- **Problem:** alone against one ordinary opponent, an untrained person with a pistol needs 3.4 exchanges on average to put them down. A +5 boxer needs 3.5. Four players with guns take no serious harm from four thugs.
+- **Options:** (a) Leave it, and let noise, police and a gun's reputation be the price. (b) Shooting at somebody within arm's reach is one step harder. (c) A +5 specialist does serious harm with any real weapon.
+- **Results:** under (b), up close, the untrained person needs 4.9 exchanges and a +5 shooter 3.6, about the same as the boxer. It also gives fighters a reason to close in. Under (c) the specialist needs 2.5. If a shot brings four more opponents, guns become as risky as clubs or riskier.
+- **For and against:** (a) costs nothing but depends on the GM remembering. (b) is one sentence and makes position matter. (c) makes every fight shorter and applies to enemies too.
+- **Recommendation:** (a) for the first group with a reminder to the GM, then (b). **Confidence:** moderate about the numbers, low about how it feels. **Temporary ruling:** (a) in use.
 
 ### PE1-10. Death
 - **Options:** (a) PE1: dying, one full exchange for friends to act, 1 Resolve to hold on, then death. (b) The player always chooses whether the character dies. (c) A dying character dies unless saved at once.

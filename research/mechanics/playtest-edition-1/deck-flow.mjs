@@ -18,3 +18,10 @@ const win = chance(distribution({ rating: 5, target: 18, resolve: 1 }), o => o.t
 console.log(`10 rolls an evening, each under a different World card; average success ${(100 * win).toFixed(0)}%`)
 Object.entries(MIXES).forEach(([name, mix]) => { const n = 20000, runs = Array.from({ length: n }, (_, i) => evening(mix, 10, win)(i * 7919 + 1927))
   console.log(name.padEnd(13), `a success draws ${(100 * share(mix)).toFixed(0)}% of the time; cards drawn in an evening: average ${(runs.reduce((a, b) => a + b, 0) / n).toFixed(2)}, none ${(100 * runs.filter(x => !x).length / n).toFixed(0)}%`) })
+
+// Two ways to speed it up: one free card when danger starts (twice an evening), or a draw on any extra.
+const freeCard = 2
+console.log('\nAverage cards drawn in an evening: now, with a free card each time danger starts (twice), with a draw on any extra as well')
+const extra = chance(distribution({ rating: 5, target: 18, resolve: 1 }), o => o.total >= 28) * .3 + chance(distribution({ rating: 2, target: 18 }), o => o.total >= 28) * .7
+Object.entries(MIXES).forEach(([name, mix]) => { const now = 10 * win * share(mix)
+  console.log(name.padEnd(13), now.toFixed(1), (now + freeCard).toFixed(1), (now + 10 * extra * (1 - share(mix))).toFixed(1)) })

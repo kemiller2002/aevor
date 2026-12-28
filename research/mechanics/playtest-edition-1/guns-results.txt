@@ -6,10 +6,14 @@ untrained +0, club                                   5.0 4.4
 capable +2, club                                     4.6 3.5
 boxer +5, fists or club                              3.5 2.7
 legend +8, club                                      2.7 2.2
-IDEA untrained gun is one step harder                4.9 3.4
+IDEA gun at arm's length is one step harder: +0      4.9 4.9
+IDEA gun at arm's length is one step harder: +2      4.3 4.3
+IDEA gun at arm's length is one step harder: +5      3.6 3.6
 IDEA specialist hits hard: +5 club does serious      2.5 1.8
 
 Four players, 4000 fights each, seed 1927: enemy rounds faced, share of players seriously hurt, someone grievous, Resolve spent
+four thugs: guns, all at arm's length (IDEA)         0.0    0    0   4.4
+eight thugs: guns, all at arm's length (IDEA)        1.0   10   11   6.8
 four thugs: players use clubs                        0.6    3    2   4.1
 four thugs: players use guns                         0.0    0    0   3.0
 four thugs: guns, and the thugs draw theirs          0.0    0    0   3.0
