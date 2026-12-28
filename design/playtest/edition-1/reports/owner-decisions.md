@@ -18,7 +18,7 @@ You have decided these and PE1 follows them: one d20, keep rolling on 15 or high
 - **Options:** (a) PE1 replaces W1.2d as the candidate. (b) The Warehouse lead updates W1.2d and PE1 becomes a source for it. (c) Test both.
 - **For and against:** (a) is ready soonest, but it changes more than W1.2d strictly needed. (b) keeps one owner but starts the packet again. (c) splits a small number of testers.
 - **Decided:** (a), as recommended. PE1 is the edition people should play. The Warehouse lead's W1.2d is kept as it is, for reference.
-- **Not decided:** merging PE1 to main, which publishes the website.
+- **Also approved on December 28:** merging PE1 to main, which publishes the website.
 
 ### PE1-02. May outside people be invited, and how?
 - **Affects:** recruiting, consent, storage of feedback.

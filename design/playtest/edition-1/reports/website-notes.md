@@ -1,6 +1,6 @@
 # Website notes for Playtest Edition 1
 
-December 27, 2026. What changed on the site so that a new player can learn the game there. Nothing has been deployed.
+December 27, 2026. What changed on the site so that a new player can learn the game there. The owner approved publishing it on December 28.
 
 ## Where the rules live
 

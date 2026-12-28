@@ -33,9 +33,9 @@ For whoever carries this on. Branch: `claude/laughing-franklin-jrfn93`. Start wi
 - A fight with the usual target at 15 and hard things at 20.
 - Telling the Warehouse lead that PE1 is now the edition (PE1-01). Their branch is unchanged.
 
-## Before merging
+## Merging and the website
 
-Merging to main deploys the website automatically, and the site presents PE1 as the current rules. The owner chose PE1 on December 28 and hasn't yet said to merge.
+Merging to main deploys the website automatically, and the site presents PE1 as the current rules. The owner chose PE1 and approved the merge on December 28. Later changes to main are published the same way, so check them first.
 
 The website workflow only runs when `website/` changes, yet the site now reads the cards and characters from this folder. After changing those, start the workflow by hand or add this folder to its paths.
 
