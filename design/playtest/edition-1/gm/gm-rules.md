@@ -50,6 +50,17 @@ Write each one on a single line. You need their rating, what they hit with, what
 
 **How many?** Two ordinary opponents for each player is a hard fight. One for each player is a quick one. One important opponent with two or three ordinary ones is a good scene. A great opponent alone is a major event. With two threats, the fight lasts about three exchanges. With three threats it lasts nearer five, and about half the time somebody ends up grievously hurt.
 
+### How much danger?
+
+Players are better at this than the targets suggest. With help, the World card and a point of Resolve, they make an 18 more than nine times in ten. Two Resolve makes it certain. That's meant to feel good, so don't fight it with higher targets. If you want a tense scene:
+
+- **Have more jobs than people.** Four players and five urgent things means a choice.
+- **Make the biggest job take two successes,** and allow only one try at it in each exchange.
+- **Have something push back** at whoever is doing it, every exchange.
+- **Don't let one success end everything.** Let it buy time, or make the next step easier.
+
+If the players come up with something that really does end it, let them have it.
+
 **Fights should be about something.** Decide what the other side wants. Most fights end when somebody gets it, loses it or decides it isn't worth it. Before the first exchange, make sure the players can see at least one way to get out and one way to succeed other than beating everyone.
 
 **Things that can't be beaten.** Some beings have no line. Say so before anyone commits: "You realize bullets will mean nothing to it." Then say what can be done, such as hide, bargain, close the door or give it back what was taken.

@@ -100,7 +100,7 @@ You have decided these and PE1 follows them: one d20, keep rolling on 15 or high
 
 - **For and against (d):** every step in rating is worth something, help is worth something to everyone, and fewer turns are wasted. It changes your tentative ladder. Opponents hit more often too, but the fights come out almost the same: with all 28 fights rerun at 15, only two moved by 5 points or more, both of them groups without any Resolve to spend, and both got a little easier. Groups with Resolve spent about a fifth less against people.
 - **If you take 15, think about 20 as well.** From 15 to 25 is a big jump. A ladder of 12, 15, 20 and 25, with 32 for wonders, gives a +5 character 70%, 55%, 30% and 27% without Resolve. With one Resolve it's 100%, 100%, 89% and 71%. This came from a simulated GM and hasn't been tested in fights.
-- **Recommendation:** keep (a) for the starting ratings. **I also recommend trying 15 as the usual target** in one of the first two groups, because both the red team and the simulated new players picked this out as the weakest part of the numbers. **Confidence:** moderate. **Temporary ruling:** 18 in use, with GMs told to use 12 when ordinary competence should count.
+- **Recommendation, changed on December 28:** keep (a) for the starting ratings, and **keep 18**. I had recommended trying 15. Then separate AI players sat down at four blind tables, and nearly every roll succeeded at 18 once people used help, the World card and Resolve. A lower target would make that worse. GMs should use 12 where ordinary competence ought to count, which is where a +2 is worth having. **Confidence:** moderate. **Temporary ruling:** 18 in use, with GMs told to use 12 when ordinary competence should count.
 
 ### PE1-13. How fast Agency cards arrive
 - **Problem:** drawing depends on a success matching the World card. In a simulated evening of ten rolls, a player draws about one card on average. Between 23% and 39% draw none, and fighters draw least.
@@ -116,6 +116,18 @@ You have decided these and PE1 follows them: one d20, keep rolling on 15 or high
 - **Results:** under (b), up close, the untrained person needs 4.9 exchanges and a +5 shooter 3.6, about the same as the boxer. It also gives fighters a reason to close in. Under (c) the specialist needs 2.5. If a shot brings four more opponents, guns become as risky as clubs or riskier.
 - **For and against:** (a) costs nothing but depends on the GM remembering. (b) is one sentence and makes position matter. (c) makes every fight shorter and applies to enemies too.
 - **Recommendation:** (a) for the first group with a reminder to the GM, then (b). **Confidence:** moderate about the numbers, low about how it feels. **Temporary ruling:** (a) in use.
+
+### PE1-18. Two Resolve always buys a success at 18
+- **Problem:** you've settled that a bought die counts as at least 10 and that two can go into one action. Together they add at least 20, so **anybody with 2 Resolve is certain to make an 18, even at +0,** unless someone counters. One Resolve gives 85% at +2 and 95% at +5. At the blind tables most Resolve went unspent, because most problems took one roll.
+- **Options:** (a) Keep it, and make danger out of more jobs than there are people, and jobs that take two successes. (b) Allow one bought die per action. (c) Let a bought die count as at least 5.
+- **For and against:** (a) keeps what you decided, and "I can do this if I pay for it" feels good. It puts the work on whoever writes the adventure. (b) brings misses back: 95% at +5 and 85% at +2 is the ceiling at 18. (c) is harder to remember.
+- **Done so far:** (a). The Warehouse's danger and the campaign were rebuilt that way, and the [GM rules](../gm/gm-rules.md#how-much-danger) explain it.
+- **Recommendation:** (a), then look hard at how much Resolve real groups have left at the end. **Confidence:** high about the arithmetic, low about how it feels. **Temporary ruling:** (a) in use.
+
+### PE1-19. Do injuries and lessons cost enough between sections?
+- **Problem:** in the blind campaign one character carried a serious injury out of the first section. It was treated during the wrap-up and gone before it mattered. Everyone also earned the extra Resolve for a costly lesson, though not all of the lessons cost much.
+- **Options:** (a) As now: serious harm that has been treated is gone when the section ends. (b) If it was only treated during the wrap-up, it stays until the character has spent one scene resting in the next section. (c) To earn the extra Resolve, a player names what the lesson cost: Resolve, an injury, a possession or somebody's trust.
+- **Recommendation:** (b) and (c) for campaigns. Both are one sentence. **Confidence:** low, from one simulated campaign. **Temporary ruling:** (a) in use, and the GM decides about lessons.
 
 ### PE1-15. Should the adjacent door open when players need it?
 - **Problem:** the notes say it works only while two places line up, and leave the timing to the GM. Asked whether it could get someone out of a locked cellar tonight, simulated GMs disagreed: 3 of 16 said yes.
