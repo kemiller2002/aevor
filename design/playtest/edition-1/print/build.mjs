@@ -1,6 +1,6 @@
 // Builds the printable set. Usage: ./build.sh [--paper letter|a4] [--out DIR]
 // Rendering is pure (src/render.mjs). Files are read in src/inputs.mjs and written here.
-import { mkdirSync, writeFileSync, copyFileSync, rmSync } from 'node:fs'
+import { mkdirSync, readFileSync, writeFileSync, copyFileSync, rmSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import { createRequire } from 'node:module'
 import { join, resolve } from 'node:path'
@@ -20,6 +20,9 @@ const readPdf = (path, { title, cuts, duplex, html }) => {
   return { title: title.replace(/^Aevor:? /, '').replace(/^./, c => c.toUpperCase()), pages, cuts, duplex, starts: Object.fromEntries(starts) }
 }
 
+// The same page always makes the same file, so git stores only the PDFs that changed. The length stays the same.
+const undated = pdf => pdf.replace(/(\/(?:Creation|Mod)Date \(D:)\d{14}/g, (_, start) => start + '20261228000000')
+
 const printer = (browser, out) => async p => {
   const tab = await browser.newPage()
   const path = join(out, `${p.file}.pdf`)
@@ -29,6 +32,7 @@ const printer = (browser, out) => async p => {
   await tab.evaluate(() => document.fonts.ready)
   await tab.pdf({ path, preferCSSPageSize: true, printBackground: true, tagged: true, outline: p.pages !== 1 })
   await tab.close()
+  writeFileSync(path, undated(readFileSync(path, 'latin1')), 'latin1')
   return [p.file, readPdf(path, p)]
 }
 
