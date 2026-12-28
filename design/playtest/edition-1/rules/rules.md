@@ -1,6 +1,6 @@
 # Aevor: the rules of play
 
-**Playtest Edition 1 (PE1), rules snapshot 27 December 2026.** Everything you need at the table is here. Some numbers are trial values and will change; see [what is settled and what is on trial](../reports/owner-decisions.md). Where another Aevor document disagrees with this one, use this one for a PE1 game.
+**Playtest Edition 1 (PE1), rules snapshot 28 December 2026.** Everything you need at the table is here. Some numbers are trial values and will change; see [what is settled and what is on trial](../reports/owner-decisions.md). Where another Aevor document disagrees with this one, use this one for a PE1 game.
 
 ## 1. How play works
 

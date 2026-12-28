@@ -36,7 +36,6 @@ The canonical card definitions and `cards.test.fsx` are unchanged. They still su
 
 ## Differences found in the edition
 
-- `cards/cards.json` says Exploit is using a weakness or opening "you have already found". `rules/rules.md` leaves those words out. The site shows the longer wording from the cards.
 
 ## For the owner
 

@@ -1,6 +1,6 @@
 # The Warehouse That Remembered: GM reference
 
-Details: [the full adventure](warehouse-gm.md). **Danger starts** when anyone steps onto the loading floor, whistles the call (low, high, low, high), or touches the chain or guide. Before that, Burglary opens any lock without a roll (the side door takes ten minutes, and Lane gets the ledger meanwhile). Afterward it's 18. **It also starts by itself after two slow jobs** (family out, side door, full search) **or as the main switch is pulled.** River door, either way: past the chain, 18.
+Details: [the full adventure](warehouse-gm.md). **Danger starts** when anyone steps onto the loading floor, whistles the call (low, high, low, high), or touches the chain or guide. Before that, Burglary opens any lock without a roll. Afterward it’s 18. **It also starts by itself after two slow jobs** (family out, side door, full search) **or as the main switch is pulled.** River door, either way: past the chain, 18.
 
 ## Clock
 
@@ -30,11 +30,11 @@ The same serious injury twice becomes grievous. ☐ Drive stopped ☐ Fire out �
 | Action | Target | If they miss |
 |---|---|---|
 | Get past the chain and pull the lever, or hold the chain (roll every time) | 18 | Driven back, unhurt |
-| Pull the lever, coming by the side door | 12 | Sticks halfway |
+| Pull the lever from the side door. Main switch, in danger (lights go out) | 12. 18 | Sticks halfway. Exchange lost |
 | Clear the straw (exchange 1) | 18 | Exchange lost |
-| Put out the fire (2 and 3). Drive running: it starts again | 18 | Fall back, or stand: hands burned, clock waits |
+| Put out the fire (2, 3). It restarts if the drive runs | 18 | Fall back, or stand: hands burned, clock waits |
 | Family out by the stairs (by ladder) | 12, no roll if planned (18) | Half still on the stairs (exchange lost) |
-| Pull Tomas by hand, **two successes**, one try an exchange | 18, or 12 if safe | Hand slips. Halfway stays halfway |
+| Pull Tomas by hand, **two successes**, one try an exchange | 18, or 12 if safe | Hand slips. Halfway stays halfway. *First pull's extra:* the second is 12 |
 | Winch him, rope tied, someone guiding it at the edge: **two successes** | 12 (18 with no guide). Four hauling: no roll, once | Rope jams, still tied |
 | Trace, practiced (only read about) | 18 (25). Calm: no roll (18) | Smeared |
 | Put the guide back | 18, or 12 if the chain is held | Exchange lost |
@@ -54,4 +54,4 @@ The same serious injury twice becomes grievous. ☐ Drive stopped ☐ Fire out �
 
 **The guide.** Nudged with the drive stopped, the chain slackens. Warn first: "Tomas's voice gets smaller. Do you go on?" ☐ In ☐ Moved, drive running: trace won't open, the call still works ☐ Out with the drive stopped: **floors part, anyone inside is stranded**. **Notice** line: ☐ first trace ☐ first time the guide moves
 
-**At the end,** note what became of Tomas, the family, the ledger, Lane and the doorway, and who owes whom. Everyone +2 Resolve, some +1 more.
+**At the end:** who's home, who has the ledger, who owes whom. Everyone +2 Resolve, some +1 more.

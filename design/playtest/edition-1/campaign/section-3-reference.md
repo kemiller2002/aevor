@@ -10,7 +10,7 @@ Details: [After the Warehouse](campaign-gm.md#the-night). Warn at the start of a
 |---|---|---|
 | ☐ 1 | It's getting colder | Court not cleared: Eddie and Mrs. Dudek walk into the hall. The Alderman, if they've met him |
 | ☐ 2 | The stairs are getting longer | Upstairs is two moves from the hall |
-| ☐ 3 | Frost on your sleeves | From now on, no coat or blanket inside: minor harm |
+| ☐ 3 | Frost on your sleeves | Anyone inside with no coat or blanket: minor harm |
 | ☐ 4 | The frame is cracking | It shifts in the wall |
 | ☐ 5 | This is the last of it | Door hung: it blows shut until tomorrow night. If not, the frame falls. Anyone inside stays there |
 
@@ -28,7 +28,7 @@ Never more in an exchange than there are players.
 |---|---|---|
 | **The draft** | One from exchange 2. **Two whenever a door is hung.** First at whoever has the door, then anyone in the hall or lobby | +3, serious. Can't be beaten. A hit on the pusher undoes this exchange's push |
 | **The Tenant** | One, unless at peace. Two if attacked | +6, one Resolve for each player, protected one level. **Cold:** hands, minor. **Pull:** upstairs, unless stopped at 18. **Slam:** serious, if attacked |
-| **Stroud's men** | One between them from exchange 2, unless he agreed to wait. At whoever has the door | Haskell +5, 1 Resolve. Lane, if wronged, +5, 2 Resolve. Laborers +2. Tiny +3. Minor harm, or the door goes back a step |
+| **Stroud's men** | One between them from exchange 2 (1 if a miss said so), unless he agreed to wait. At whoever has the door | Haskell +5, 1 Resolve. Lane, if wronged, +5, 2 Resolve. Laborers +2. Tiny +3. Minor harm, or the door goes back a step |
 
 ## Targets
 

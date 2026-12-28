@@ -59,7 +59,7 @@ export const starter = (format, c = null) => {
   return sheet({
     format, label: c ? `${c.name}, starter sheet` : 'Starter sheet', cls: `starter${c ? ' filled' : ''}`,
     header: masthead(c ? `${c.role}, ${c.age}, ${c.pronouns}` : 'Starter sheet', c?.warehouse ? 'Recommended for The Warehouse That Remembered' : 'Chicago, 1927', c ? 'span' : 'h1'),
-    footer: footer(`${EDITION} · ${c ? 'Ready-made character' : 'Starter sheet for a first session'}`, 'Rules of 27 December 2026'),
+    footer: footer(`${EDITION} · ${c ? 'Ready-made character' : 'Starter sheet for a first session'}`, 'Rules of 28 December 2026'),
   },
   `<div class="top"><div class="identity" data-box>${c
     ? `<h1>${e(c.name)}</h1><p class="sentence">${e(c.sentence)}</p><p class="about">${e(c.about)}</p>`
@@ -118,7 +118,7 @@ const ledger = table({
 export const campaign = format => join([
   sheet({ format, label: 'Campaign sheet, page 1 of 2: in play', cls: 'campaign',
     header: masthead('Campaign sheet · in play', 'Page 1 of 2'),
-    footer: footer(EDITION, 'Rules of 27 December 2026') },
+    footer: footer(EDITION, 'Rules of 28 December 2026') },
   `<div class="top"><div class="identity" data-box>${field({ id: 'c-name', label: 'Name', big: true })}${field({ id: 'c-who', label: "I'm a … who …" })}</div>
   ${region({ id: 'c-resolve', title: 'Resolve now', cls: 'resolve' }, '<input class="hugebox" type="text" inputmode="numeric" id="c-resolve-now" name="c-resolve-now" aria-label="Resolve now">', '<p class="small">Start at 3. Use a pencil. There is no upper limit.</p>')}</div>`,
   region({ id: 'c-capabilities', title: 'What I can do', hint: 'Everything else an ordinary adult might try is +0.' }, skillTable(10)),
@@ -130,7 +130,7 @@ export const campaign = format => join([
   <div>${region({ id: 'c-spend', title: 'What Resolve can do', cls: 'spend' }, '<ul><li>Roll another die when you are short. It counts as at least 10.</li><li>Lower harm to you by one level.</li><li>Cancel an opponent\'s Resolve die.</li><li>Hold on for one more exchange when you are dying.</li><li>Improve at the end of a section.</li></ul>')}</div></div>`),
   sheet({ format, label: 'Campaign sheet, page 2 of 2: my life', cls: 'campaign second',
     header: masthead('Campaign sheet · my life', 'Page 2 of 2'),
-    footer: footer(EDITION, 'Rules of 27 December 2026') },
+    footer: footer(EDITION, 'Rules of 28 December 2026') },
   
   `<div class="columns"><div>${region({ id: 'c-possessions', title: 'Things that matter to me' }, range(3).map(i => field({ id: `c-thing-${i}`, label: `Possession ${i}`, hideLabel: true })))}
   ${region({ id: 'c-access', title: "Places and people I can get to that others can't" }, range(2).map(i => field({ id: `c-access-${i}`, label: `Access ${i}`, hideLabel: true })))}
@@ -161,7 +161,7 @@ region({ id: 'n-think', title: 'What I think it means', hint: 'This can be wrong
 // ---------- (d) the player reference ----------
 export const reference = format => sheet({ format, label: 'Player reference', cls: 'reference',
   header: masthead('Player reference', 'One for each player'),
-  footer: footer(EDITION, 'Rules of 27 December 2026') },
+  footer: footer(EDITION, 'Rules of 28 December 2026') },
 `<div class="columns"><div>`,
 region({ id: 'r-roll', title: 'Rolling' },
   '<p>Say what you want to do. If it could go either way and it matters, the GM tells you the target, what success gets you and what a miss costs. Then you decide whether to try.</p><p class="formula">One twenty-sided die + your rating</p><p>Reach the target and you succeed. If the die shows <b>15 or higher</b>, you may roll again and add the new die, even after you have succeeded.</p>',
@@ -173,7 +173,7 @@ region({ id: 'r-order', title: 'Order of play for one roll' }, `<ol>
 <li>Roll. Play a <b>First die</b> card. Take free rolls for 15 or higher.</li>
 <li>If you are short, you may spend Resolve.</li>
 <li>Play <b>After</b> cards.</li>
-<li>Work out extras and harm. Play <b>Harm</b> cards. Soften harm.</li></ol>
+<li>Work out extras, then harm, then protection. Play <b>Harm</b> cards. Soften harm.</li></ol>
 <p class="small">You can play one Agency card on each action, yours or somebody else's. A threat counts as an action. Play <b>Threat</b> cards after a threat is announced and before the GM rolls for it.</p>
 <p class="small"><b>Drawing cards.</b> The World card names two kinds of result. The first time you succeed on a roll that does either one, take an Agency card. You can hold three.</p>`),
 region({ id: 'r-resolve', title: 'Spending 1 Resolve' }, `<ul>

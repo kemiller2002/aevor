@@ -142,7 +142,7 @@ Hannah looks up at the lit window. "The children," she says, and the plan falls 
 
    > **GM:** "I'm sorry, I gave you the wrong number. You've only read about this, so it should have been 25. You're 2 short. You can have that point back and call this a miss, or keep it in and go on."
 
-   Agnes goes on. The second paid die is 13. 8 + 10 + 13 + 2 + 3 = **36. Success, one extra.** She has 1 Resolve left. She sees that the outline hangs from the iron guide, and draws a card for Manipulate.
+   Agnes goes on. The second paid die is 13. 8 + 10 + 13 + 2 + 3 = **36. Success, one extra.** She has 1 Resolve left. She sees that the outline hangs from the iron guide, and draws a card for Manipulate. That makes four, so she discards one.
 
    The drive has stopped and the guide is in place, so the outline keeps still. A man beyond it gets to his feet. The GM privately turns a World card for the first trace: "Something intelligent notices the working."
 

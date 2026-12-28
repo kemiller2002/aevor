@@ -256,7 +256,7 @@ let readyMadeMarkup (all: ReadyMade list) =
           group "More people to choose from" "Take one of these if they appeal to you more." others ]
         |> String.concat "\n"
 
-let status = $"""<p class="aevor-dossier__caveat">These are the rules of {editionName}, dated December 27, 2026. The edition is being tested, and some of its numbers will change.</p>"""
+let status = $"""<p class="aevor-dossier__caveat">These are the rules of {editionName}, dated December 28, 2026. The edition is being tested, and some of its numbers will change.</p>"""
 
 // Cards ------------------------------------------------------------------------
 

@@ -21,7 +21,7 @@
 | **Draw** | The line on a World card with two kinds of result. The first time you succeed on a roll that does either one while the card is showing, take an Agency card. An ordinary attack counts only as Assault. |
 | **Dying** | The worst level of harm. You will die unless someone helps you before the end of the next exchange. You can spend Resolve to hold on longer. If you're saved, you are out for the rest of the scene with a grievous harm that has been treated. |
 | **Everyone** | The line on a World card with a bonus that anybody can use, opponents included. |
-| **Exchange** | One round of danger. A card is turned over, threats are announced, each player acts, and then the remaining threats happen. |
+| **Exchange** | One round of danger. A card is turned over, threats are announced, each player acts, and then the GM rolls for the threats that are left. |
 | **Exploit** | A kind of result on World cards: use a weakness or an opening you have already found. |
 | **Extra** | Something more that you get for every full 10 points above the target. The first is named before you roll. You choose any more. In an attack, extras raise the harm. |
 | **First die** | A phrase on an Agency card. Play the card as soon as you see your first die, before you roll any others. |

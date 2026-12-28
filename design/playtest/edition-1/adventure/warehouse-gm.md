@@ -254,7 +254,7 @@ Use the exchanges as a clock. **Read the warning at the start of the exchange, b
 
 **Putting the fire out** is 18, with the same skills, up to the end of exchange 3. Sand buckets and an extinguisher are by the office door, and there's a river outside. Before rolling, the player chooses to stand or fall back on a miss.
 
-- **Success:** the fire is out and the clock stops. If the drive is still running, the crates catch again at the end of the next exchange, and you go back to the warning for exchange 2. If the drive has stopped too and Tomas is still inside, the telephone rings and the [truck](#if-there-is-no-fire) is on its way.
+- **Success:** the fire is out and the clock stops. If the drive is still running, the crates catch again at the end of the next exchange, and you go back to the warning for exchange 2. If the drive has stopped too, the telephone rings and the [truck](#if-there-is-no-fire) is on its way.
 - **Extra:** the office route is clear as well, or the ledger and crates are saved.
 - **Miss, falling back:** nobody is hurt, and the clock moves on.
 - **Miss, standing:** don't tick the box, and read the same warning next exchange. You take serious harm: "Hands burned, can't grip well."

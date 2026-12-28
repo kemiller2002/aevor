@@ -330,7 +330,7 @@ Tick a box at the end of each exchange. Latching the door stops the clock. **Buy
 
 - **The draft** slams the six stolen doors about. Nobody is doing it, and it can't be beaten. Say so. **+3, no Resolve, serious harm. One threat from exchange 2, or two in any exchange once a door is hung.** The first goes for whoever is carrying, hanging or forcing the door, and a hit also undoes any push they made this exchange. The other goes for anyone in the hall or lobby.
 - **The Tenant** makes one threat from exchange 1, unless they've made peace.
-- **Stroud's men** make one between them from exchange 2, unless he agreed to wait. They want the doorway open, so they go for whoever has the door: a club, or pulling it back a step, rolled like an attack. Until then they only shout.
+- **Stroud's men** make one between them from exchange 2 (exchange 1 if a miss said so), unless he agreed to wait. They want the doorway open, so they go for whoever has the door: a club, or pulling it back a step, rolled like an attack. Until then they only shout.
 
 **What to do in there**
 

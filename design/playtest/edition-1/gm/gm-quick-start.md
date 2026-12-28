@@ -38,7 +38,7 @@ These characters have work, friends and plans. Start there.
 5. **Ask each player why Marta trusts them** and what they promised her. (2 minutes)
 6. **Read the opening aloud**, give out Handout A and the map, turn over the first World card and ask, "What do you do?" (2 minutes)
 
-Leave the rules for danger until there is some. The top of the reference page tells you what starts it. When it does, say: "I'll tell you what's about to happen. Then you each do one thing. Then whatever you haven't stopped happens."
+Leave the rules for danger until there is some. The top of the reference page tells you what starts it. When it does, say: "I'll tell you what's about to happen. Then you each do one thing. Then I roll for whatever you haven't stopped."
 
 ## Five habits
 

@@ -12,7 +12,7 @@ Everything for playing Aevor in Chicago, 1927, without needing to ask the design
 
 Look things up during play in the one-page [player reference](print/out/player-reference.pdf). Everything else is optional: the full [rules](rules/rules.md), [magic](rules/magic-for-players.md), [examples](examples/README.md), [questions and answers](faq.md) and the [glossary](glossary.md).
 
-**Please don't open** anything in `gm/`, or any adventure file apart from the player page.
+**Please don't open** anything in `gm/`, `rules/magic-for-gms.md`, any adventure file apart from the player page, or anything in `campaign/` apart from the player page and Between sections.
 
 ## I'm going to run the game
 
