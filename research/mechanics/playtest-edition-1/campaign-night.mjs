@@ -3,14 +3,18 @@
 // Left out: cards, World bonuses, attacks, Lane, Tiny, wrong counts, players being pulled out of position by anything but The Pull.
 import { act, mulberry } from './skirmish.mjs'
 const D = { crate: 0, open: 1, hall: 2, lobby: 3, hung: 4 }
-export const RULES = { draftHung: 2, draftBefore: 1, draftFrom: 2, frameTarget: 18, tenantThreats: 1, tenantCarries: 1, boxes: 5, boxesForThree: 6, helperUpTo: 3, helperSure: 1, draft: 3, draftHarm: 1, push18: 18, pushes: 2, frameHolds: 1, strict: 0, talkLasts: 1, mergeOpen: true, guideFree: true, draftPer: 2, holdStops: 1, sameWound: .33, hallDoorCalmsTenant: true, wordsBad: 18, capPerPlayer: true }
+// slowTenant: a peaceful Tenant takes one exchange longer to carry the door. pushWaits: no push in the exchange the door is hung. Both only for four or more.
+export const RULES = { slowTenant: 1, pushWaits: 0, draftHung: 2, draftBefore: 1, draftFrom: 2, frameTarget: 18, tenantThreats: 1, tenantCarries: 1, boxes: 5, boxesForThree: 6, helperUpTo: 3, helperSure: 1, draft: 3, draftHarm: 1, push18: 18, pushes: 2, frameHolds: 1, strict: 0, talkLasts: 1, mergeOpen: true, guideFree: true, draftPer: 2, holdStops: 1, sameWound: .33, hallDoorCalmsTenant: true, wordsBad: 18, capPerPlayer: true }
 const DAYS = {
   good: { door: D.hung, guide: true, court: true, peace: true, men: 0, corn: true },
+  peace:  { door: D.crate, guide: false, court: true, peace: true, men: 0, corn: true },
   letter: { door: D.hung, guide: false, court: true, peace: true, men: 1, corn: true },
   mixed: { door: D.lobby, guide: false, court: true, peace: false, men: 0, corn: true },
   bad: { door: D.crate, guide: false, court: false, peace: false, men: 1, corn: true },
 }
+// `helperUpTo=4` on the command line gives four players the helper as well.
 const boxes = (s, r) => s.people.some(p => p.npc) ? r.boxesForThree : r.boxes
+const big = s => !s.people.some(p => p.npc)
 const last = (s, r) => s.tick === boxes(s, r) - 1
 const out = s => s.up >= 3 && s.court && s.goose
 // up: 0 nobody has gone, 1 someone is upstairs, 2 they're in the hall, 3 out. `t` is the exchange number (from 1).
@@ -19,7 +23,7 @@ const jobs = (s, r) => {
   const list = [
     // the one that ends it
     s.push >= r.pushes && (!r.strict || s.pushAt < n) && out(s) && { id: 'words', target: r.wordsBad, bonus: 0 },
-    s.door >= D.hung && s.guide && s.pushAt < n && s.push < r.pushes && (s.push < r.pushes - 1 || out(s)) && { id: 'push', target: r.push18, bonus: calm ? 3 : 0 },
+    s.door >= D.hung && s.guide && !(r.pushWaits && s.hungAt === n && big(s)) && s.pushAt < n && s.push < r.pushes && (s.push < r.pushes - 1 || out(s)) && { id: 'push', target: r.push18, bonus: calm ? 3 : 0 },
     !s.held && (s.pushAt === n || s.push >= r.pushes) && { id: 'hold', target: 18, bonus: 0 },
     !calm && { id: 'talk', auto: s.door >= D.hall, target: 12, bonus: 0 },
     (s.up === 2 || s.up === 1.5) && s.upAt < n && { id: 'lead', auto: true },
@@ -44,7 +48,7 @@ const won = (s, id, extra, r) => { const n = s.turn, calmNow = s.calmUntil >= n
     words: { shut: true }, push: { push: s.push + 1, pushAt: n },
     talk: { calmUntil: s.door >= D.hall ? 99 : n + 1 }, lead: { up: s.up === 1.5 ? 2 : 3, upAt: n }, lead2: { court: true },
     shift: { shifted: 1, ...(s.edmund ? { up: n >= 3 ? 1.5 : 2, upAt: n } : {}) }, edmund: { edmund: true, ...(s.shifted ? { up: n >= 3 ? 1.5 : 2, upAt: n } : {}) }, open: { door: r.mergeOpen ? D.hall : D.open, doorAt: n, calmUntil: r.mergeOpen && calmNow ? 99 : s.calmUntil }, 
-    carry: { door: s.door + 1, doorAt: n, calmUntil: s.door + 1 >= D.hall && calmNow ? 99 : s.calmUntil }, hang: { door: D.hung, guide: s.guide || extra },
+    carry: { door: s.door + 1, doorAt: n, calmUntil: s.door + 1 >= D.hall && calmNow ? 99 : s.calmUntil }, hang: { door: D.hung, hungAt: n, guide: s.guide || extra },
     guide: { guide: true }, frame: { frames: s.frames + 1, frameHeld: true }, goose: { goose: true }, hold: { held: true }, stroud: { menOff: n + 1 } })[id] }
 const attempt = (rng, r) => (s, i) => {
   const p = s.people[i]
@@ -78,7 +82,7 @@ const threats = (s, r, rng, soften) => {
     return { ...hurt(x, who, raw, soften, rng() < r.sameWound), ...back }
   }, s)
 }
-const tickOn = (s, r) => ({ ...s, door: r.tenantCarries && s.door === D.hall && s.calmUntil === 99 ? D.lobby : s.door, tick: s.tick + (s.frameHeld ? 0 : 1), courtHere: true, up: s.up === 2 && s.upAt < s.turn ? 3 : s.up === 1.5 && s.upAt < s.turn ? 2 : s.up,
+const tickOn = (s, r) => ({ ...s, door: r.tenantCarries && s.door === D.hall && s.calmUntil === 99 && !(r.slowTenant && big(s) && s.doorAt === s.turn) ? D.lobby : s.door, tick: s.tick + (s.frameHeld ? 0 : 1), courtHere: true, up: s.up === 2 && s.upAt < s.turn ? 3 : s.up === 1.5 && s.upAt < s.turn ? 2 : s.up,
   people: s.people.map(p => ({ ...p, skip: p.skipNext, skipNext: false })) })
 const exchange = (s, r, rng, soften) => {
   const fresh = { ...s, turn: s.turn + 1, taken: [], held: false, frameHeld: false, pusher: null }
@@ -93,7 +97,7 @@ export const run = (r, day, players, resolve, rng, soften) => {
 }
 const pct = (xs, f) => `${Math.round(100 * xs.filter(f).length / xs.length)}%`.padStart(6)
 const avg = (xs, f) => (xs.reduce((a, x) => a + f(x), 0) / xs.length).toFixed(1).padStart(6)
-const table = (r, trials = 10000) => ['good', 'letter', 'mixed', 'bad'].forEach(day => [3, 4, 5, 6].forEach(n => [3, 2].forEach(res => {
+const table = (r, trials = 10000) => ['good', 'peace', 'letter', 'mixed', 'bad'].forEach(day => [3, 4, 5, 6].forEach(n => [3, 2].forEach(res => {
   const rng = mulberry(20278), xs = Array.from({ length: trials }, () => run(r, day, n, res, rng, 'grievous'))
   const rng2 = mulberry(20278), ys = Array.from({ length: trials }, () => run(r, day, n, res, rng2, 'serious'))
   console.log(day.padEnd(7), n, res, '|', avg(xs, x => x.turn), pct(xs, x => x.people.some(p => p.harm >= 1)), pct(ys, x => x.people.some(p => p.harm >= 1)), '   ', pct(xs, x => x.people.some(p => p.harm >= 2)), pct(xs, x => !x.shut), pct(ys, x => !x.shut), avg(xs, x => n * res - x.people.reduce((a, p) => a + p.resolve, 0)), avg(xs, x => x.rolls))

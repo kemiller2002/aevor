@@ -312,7 +312,7 @@ By daylight there's a brick wall behind the frame. **A note pushed under it gets
 
 If they've made peace, the card says *Feet, please.* **Tell them what their day bought:** no neighbors inside, no men in the lobby, a polite Tenant, a door already up. The clock runs all the same.
 
-Everyone who's coming in starts in the hall. **With three players,** someone who trusts them comes too, and does one job each exchange without a roll. They won't force the door or say the words. Don't tick box 1 until the end of exchange 2.
+Everyone who's coming in starts in the hall. **With three players, or four whose day went badly,** someone who trusts them comes too, and does one job each exchange without a roll. They won't force the door or say the words, and serious harm is the worst that can happen to them. After that they can walk and do no more jobs. Don't tick box 1 until the end of exchange 2.
 
 | Exchange | Say at the start | At the end |
 |---|---|---|
@@ -322,7 +322,9 @@ Everyone who's coming in starts in the hall. **With three players,** someone who
 | **4** | "The frame is cracking. You have this exchange and the next. When it goes, whoever's in there stays in there." | The frame shifts in the wall. |
 | **5** | "This is the last of it." | **If a door is hung, the cold blows it shut.** Anyone inside is stuck until tomorrow night, and Stroud's guests saw it happen. **If not, the frame falls,** and the doorway leaves the Court for good. |
 
-Tick a box at the end of each exchange, unless someone plays Buy Us Time. Latching the door stops the clock.
+Tick a box at the end of each exchange. Latching the door stops the clock. **Buy Us Time** holds back one tick or one gust of the draft, whichever the player chooses.
+
+**Anyone who's here tonight because of a favor the players put off** walks into the hall at the end of exchange 1, even if they cleared the Court.
 
 **The threats.** Never announce more in an exchange than there are players.
 
@@ -340,11 +342,12 @@ Tick a box at the end of each exchange, unless someone plays Buy Us Time. Latchi
 | **Tell Edmund about Nora** | One action, no roll | He comes. Until then he keeps going back for his hat. |
 | **Shift Mr. Abernathy** | Persuasion 12, in the parlor. +3 if you mention rent | *Success:* he comes, grumbling. *Miss:* he turns a page. |
 | **Catch the Alderman** | Athletics or Wilds 18. No roll with corn. | *Success:* you have a goose. *Miss:* minor harm, hands. |
-| **Open crate 14** | One action, no roll with a tool | It's a green front door. You drag it into the hall. If the Tenant is at peace, it carries it on to the lobby by the end of the exchange. |
+| **Open crate 14** | One action, no roll with a tool | It's a green front door. You drag it into the hall. If the Tenant is at peace, it carries it on to the lobby during the next exchange. If they have a friend along, it takes it straight there. |
 | **Carry the door** | One player and anyone else, even Tomas or Halloran: one action, no roll. Alone, Athletics 18 | *Success:* one area, with the door. *Extra:* two areas. *Miss:* it sticks, exchange lost. |
 | **Hang the door** | Machinery or Athletics 18, with +3 if the Tenant is at peace. 12 if Stroud's men are gone as well | *Success:* it's hung. *Extra:* you drop the guide in as well. *Miss:* the hinge slips, exchange lost. |
 | **Put in the guide** | One action, no roll | |
 | **Hold the frame up** | Athletics or Machinery 18 | *Success:* don't tick a box this exchange. It works once. *Miss:* exchange lost. |
+| **Talk down Lane or Haskell** | Persuasion, Deception or Command 18. They can spend Resolve to counter | *Success:* he stops until the end of the next exchange. *Extra:* he goes home. *Miss:* he comes on. |
 | **Make Stroud call off his men** | Command or Persuasion 18, or 12 once the frame is cracking | *Success:* he does, until the end of the next exchange. *Extra:* for good. *Miss:* he can't hear you. |
 
 ### The opponents
