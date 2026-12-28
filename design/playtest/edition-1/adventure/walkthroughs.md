@@ -96,7 +96,7 @@ This card gives +3 to attacking or using an exposed weakness.
    - **8 + 17 + 7 = 32. Success, one extra.** Lane is on the floor and the ledger is at Henry's feet. Overpowering someone is Assault, which is on the World card, so Henry draws a card: Read the Room.
 2. Lane is cornered without the ledger. **He gives up.**
 3. **Hannah goes into the office and shouts up the stairs.** Command against 12. 2 + 2 = 4. She spends 1 Resolve and rolls 15, which earns another: 10. **4 + 15 + 10 = 29. Success, one extra.** The family is in the street with coats and blankets, and Hannah goes with them. Because of the extra, Walter can act in this exchange. He opens the cabinet and pulls the main switch. The lights go out and the drive stops. The straw is already burning, so the fire goes on.
-4. **Samuel** shouts to the next wharf. The straw is already burning, so the men will arrive at the end of exchange 3.
+4. **Samuel** shouts to the next wharf. The men will arrive at the end of exchange 3.
 
 **Smoke fills the office.** Tick box 2. The GM tells Henry he has to leave next exchange or he'll be hurt.
 

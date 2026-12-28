@@ -13,7 +13,7 @@ Warn at the start of the exchange and tick at the end. Buy Us Time: don't tick.
 | ☐ 3 | The heat is hard to stand in | Floor lost. Anyone on it: serious harm (breathing), out to the quay |
 | ☐ 4 | The door frame is burning | Frame falls. Tomas is stranded if he's still inside |
 
-The same serious injury twice becomes grievous. ☐ Drive stopped ☐ Fire out ☐ Help called: comes next exchange, one later if the straw has caught
+The same serious injury twice becomes grievous. ☐ Drive stopped ☐ Fire out ☐ Help called: there at the end of the next exchange
 
 ## People
 

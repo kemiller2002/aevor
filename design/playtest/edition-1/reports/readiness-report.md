@@ -2,7 +2,7 @@
 
 28 December 2026.
 
-**A group could play the introductory adventure from these materials without contacting the designer. That is a judgment from calculation, simulation and AI readers. No person has read or played this edition.** A first-time GM should expect about an hour and a half of reading, up to an hour of printing and cutting, and a handful of small rulings to invent.
+**A group could play the introductory adventure from these materials without contacting the designer. That is a judgment from calculation, simulation and AI readers. No person has read or played this edition.** A first-time GM should expect about an hour and a quarter of reading, up to an hour of printing and cutting, and a handful of small rulings to invent.
 
 ## What prevents independent play today
 
@@ -12,7 +12,7 @@
 
 Nothing else we know of would stop a group. These things are likely to make it bumpy:
 
-- The GM's adventure is about 9,500 words, which is long for a beginner.
+- The GM's adventure is about 8,500 words, which is long for a beginner.
 - The adventure's danger was redesigned on December 28, after three simulated groups ended it in one exchange with nobody hurt. How hard it feels to real people is the biggest open question about the evening.
 - At the simulated tables, players drew few Agency cards and played fewer.
 - At target 18 with no Resolve, a +2 is worth almost nothing. Players may feel that before they can explain it. [PE1-09](owner-decisions.md#pe1-09-starting-ratings) has a proposed fix.
