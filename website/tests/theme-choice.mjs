@@ -30,11 +30,13 @@ const checkFixed = (browser, origin, route, system, script) =>
 const checkSavedPreference = (browser, origin, routes, saved) =>
   withPage(browser, { colorScheme: "light", viewport: { width: 1280, height: 900 } }, async (page, errors) => {
     await page.addInitScript(value => localStorage.setItem("aevor-theme", value), saved);
-    await page.goto(pageUrl(origin, routes[0]), { waitUntil: "load" });
+    // Lazy images can still be downloading after "load". Leaving the page then cancels
+    // them, which reads as a failed request, so let each page finish first.
+    await page.goto(pageUrl(origin, routes[0]), { waitUntil: "networkidle" });
     const first = await state(page);
-    await page.goto(pageUrl(origin, routes[1]), { waitUntil: "load" });
+    await page.goto(pageUrl(origin, routes[1]), { waitUntil: "networkidle" });
     const next = await state(page);
-    await page.reload({ waitUntil: "load" });
+    await page.reload({ waitUntil: "networkidle" });
     const reload = await state(page);
     await page.emulateMedia({ colorScheme: "dark" });
     const changed = await state(page);

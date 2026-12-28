@@ -9,6 +9,7 @@
 #load "characters.fsx"
 #load "artslots.fsx"
 #load "cards.fsx"
+#load "pe1.fsx"
 #load "sheet.fsx"
 #load "encounter.fsx"
 #load "start.fsx"
@@ -18,6 +19,7 @@ open System.Text.Json
 open Characters
 open Artslots
 open Cards
+open Pe1
 open Sheet
 open Encounter
 open Start
@@ -154,14 +156,26 @@ let routes =
       page "play/" "The game | Aevor"
           "How Aevor plays: character competence, meaningful uncertainty, Resolve, two decks of cards, conditions and campaigns that remember." (Some "play/") (Some "How to Play") (Some "How to Play") None
       { page "play/combat/" "Combat in Aevor | Aevor"
-            "A worked prototype encounter showing opposed intentions, a World card, Agency, Resolve, injury and withdrawal." (Some "play/") None None None
+            "A fight in Playtest Edition 1, followed roll by roll, and how characters get hurt and get better." (Some "play/") None None None
           with Indexable = false }
       page "play/resolve-and-cards/" "Resolve and the two decks | Aevor"
-          "How Resolve weighs the present against a character's future, and what the World and Agency decks add, with two cards." (Some "play/") None None None
+          "What Resolve does and what it buys, and how to read and play the World and Agency cards." (Some "play/") None None None
       page "play/running-aevor/" "Running Aevor | Aevor"
-          "The game master's side of Aevor: situation-first preparation, adjudicating competence, a deck that surprises everyone and compact records." (Some "play/") None (Some "Running Aevor") None
-      page "play/character-sheet/" "The character record | Aevor"
-          "The one-page Aevor character sheet: what the game asks you to track, and what it leaves out." (Some "play/") None None None
+          "How to run Aevor as the game master: what to prepare, what to say before each roll and how to run a dangerous moment." (Some "play/") None (Some "Running Aevor") None
+      page "play/character-sheet/" "The character sheet | Aevor"
+          "The one-page Aevor character sheet to print from your browser: what goes where, and what it leaves out." (Some "play/") None None None
+      { page "play/learn/" "Learn to play | Aevor"
+            "Learn Aevor from the beginning: what happens at the table, when to roll and one roll followed from start to finish." (Some "play/") None (Some "Learn to Play") None
+          with Indexable = false }
+      { page "play/create-a-character/" "Create a character | Aevor"
+            "Make an Aevor character in seven steps, with a list of skills, five finished examples and ready-made people to choose from." (Some "play/") None None None
+          with Indexable = false }
+      { page "play/investigation-and-magic/" "Clues and workings | Aevor"
+            "How to find things out in Aevor, and how to do magic with what you found." (Some "play/") None None None
+          with Indexable = false }
+      { page "play/questions/" "Questions and glossary | Aevor"
+            "Short answers to first questions about playing Aevor, and every game word explained in plain English." (Some "play/") None (Some "Questions and Glossary") None
+          with Indexable = false }
       { page "characters/" "Meet the characters | Aevor"
             "Meet the six central recurring adventurers of Aevor and discover how different kinds of knowledge can change a story." (Some "characters/") (Some "Your Character") (Some "Your Character") None
           with Source = Markup rosterPage } ]
@@ -359,12 +373,18 @@ let unfilled =
 // Card specimens come from the canonical prototype definitions (cards.fsx).
 let cardDefinitions = readCards "../assets/cards/definitions/prototypes.json"
 
+// The rules pages teach Playtest Edition 1 (pe1.fsx): its card wording, its
+// result kinds and, when they exist, its ready-made characters.
+let editionCards = readEditionCards $"{editionDir}/cards/cards.json"
+let editionVerbs = readVerbs $"{editionDir}/cards/cards.json"
+let readyMade = readReadyMade $"{editionDir}/characters/pregens.json"
+
 let slotResolutions =
     readSlots "art-slots.json" |> List.map (resolve ".." (readManifest "../docs/art/asset-manifest.json"))
 
 let render route (content: string) =
     let root = rootFor route
-    let body = (content |> fillStart |> fillCards cardDefinitions |> fillSheet |> fill unfilled root slotResolutions).Replace("{{root}}", root).Replace("{{local-nav}}", localNavigation root route).Trim()
+    let body = (content |> fillStart |> fillCards cardDefinitions |> fillEdition cardDefinitions editionCards editionVerbs readyMade |> fillSheet |> fill unfilled root slotResolutions).Replace("{{root}}", root).Replace("{{local-nav}}", localNavigation root route).Trim()
     let expression =
         expressionName route.Expression
         |> Option.map (sprintf " data-aevor-expression=\"%s\"")

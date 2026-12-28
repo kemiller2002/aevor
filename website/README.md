@@ -13,11 +13,12 @@ bash website/build.sh          # downloads Forma 1.6.0, verifies hashes, compile
 - `pages/**/content.html`: page bodies (Forma markup; `{{root}}` is replaced by the relative site root).
 - `generate.fsx`: wraps the bodies in Forma's canonical shell from one route table and writes `dist/build-info.json`. `AEVOR_SITE_BASE` (default `/`) only affects the 404 page; `AEVOR_RELEASE=true` removes `noindex` and is reserved for an approved release.
 - `cards.fsx`: card specimens rendered from `assets/cards/definitions/prototypes.json` (`{{card:<id>}}` in a fragment).
-- `sheet.fsx`: the character record design specimen, a typed field model rendered as HTML (`{{sheet}}`).
+- `pe1.fsx`: everything the rules pages repeat from Playtest Edition 1 (`design/playtest/edition-1`): the number tables, five example characters, ready-made characters from `characters/pregens.json`, and cards in the edition's wording from `cards/cards.json`. Fragments use `{{pe1:targets}}` and similar, or `{{pe1-card:W06}}`. Line art still comes from the canonical prototypes. `pe1.test.fsx` fails the build if a table disagrees with the edition or a worked sum is wrong.
+- `sheet.fsx`: the character sheet for Playtest Edition 1, a typed field model rendered as HTML (`{{sheet}}`).
 - `brand/editorial.css`: interior editorial compositions (chapters, diagrams, specimens, chronicles).
 - `brand/aevor.brand.json`: Aevor's Forma brand manifest (Midnight = dark; Archive is retained as historical palette data only). Forma's BrandCompiler enforces contrast.
 - `fonts/`: self-hosted candidate brand fonts with OFL licences and provenance.
-- `verify.fsx`: links, landmarks, metadata, no-script structure, and the artwork gate (only `publication_approved` assets may appear in output).
+- `verify.fsx`: links, landmarks, metadata, no-script structure, and the artwork gate (only `publication_approved` assets may appear in output). It also fails on superseded rules, on a rules page that does not name Playtest Edition 1, and on anything the edition keeps from players (adventure secrets, the GM's two lines of each World card, why magic can stop working).
 
 To view: serve `website/dist` with any static server, for example `python3 -m http.server -d website/dist`.
 

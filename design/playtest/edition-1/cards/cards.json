@@ -1,0 +1,573 @@
+{
+ "edition": "PE1",
+ "date": "2026-12-27",
+ "source": "Names and intent carried forward from Warehouse W1.2d; wording rewritten for Playtest Edition 1.",
+ "verbs": {
+  "Assault": "hurt or overpower someone",
+  "Deceive": "fool someone",
+  "Discover": "find out something new",
+  "Exploit": "use a weakness or an opening you have already found",
+  "Maneuver": "get into or out of a place or position",
+  "Manipulate": "change how an object, a machine or a working behaves",
+  "Pressure": "make someone act or back down",
+  "Protect": "stop harm from happening",
+  "Recover": "get something or someone back, or treat harm",
+  "Support": "make someone else’s action succeed or win their trust"
+ },
+ "world": [
+  {
+   "id": "W01",
+   "name": "They Have Noticed",
+   "everyone": "+3 to spotting or avoiding whoever is watching",
+   "draw": [
+    "Discover",
+    "Deceive"
+   ],
+   "notice": "Something intelligent notices the working.",
+   "later": "Someone who lost interest in the characters takes it up again."
+  },
+  {
+   "id": "W02",
+   "name": "Fortune Smiles",
+   "everyone": "+3 to taking advantage of a lucky opening",
+   "draw": [
+    "Exploit",
+    "Support"
+   ],
+   "notice": "The working also does something small and helpful.",
+   "later": "Something the characters did well brings an unexpected benefit."
+  },
+  {
+   "id": "W03",
+   "name": "Unfinished Business",
+   "everyone": "+3 to stopping a threat that has just been announced",
+   "draw": [
+    "Recover",
+    "Discover"
+   ],
+   "notice": "A connection made by the working stays open for now.",
+   "later": "An old matter comes back."
+  },
+  {
+   "id": "W04",
+   "name": "Common Ground",
+   "everyone": "+3 to finding something you both want",
+   "draw": [
+    "Support",
+    "Pressure"
+   ],
+   "notice": "Whatever notices finds something in common with you.",
+   "later": "Two groups start to cooperate."
+  },
+  {
+   "id": "W05",
+   "name": "A Fragile Balance",
+   "everyone": "+3 to protecting or holding something steady",
+   "draw": [
+    "Protect",
+    "Manipulate"
+   ],
+   "notice": "The working holds, but anyone can see it won’t for long.",
+   "later": "An arrangement comes under strain."
+  },
+  {
+   "id": "W06",
+   "name": "The Missing Piece",
+   "everyone": "+3 to finding out something you don’t know",
+   "draw": [
+    "Discover",
+    "Exploit"
+   ],
+   "notice": "You learn one true thing about how the working works.",
+   "later": "Someone else makes a discovery of their own."
+  },
+  {
+   "id": "W07",
+   "name": "A Debt Remembered",
+   "everyone": "+3 to calling on a promise or a debt",
+   "draw": [
+    "Pressure",
+    "Support"
+   ],
+   "notice": "If anything out there owes or is owed, it remembers.",
+   "later": "A promise is kept."
+  },
+  {
+   "id": "W08",
+   "name": "The Quiet Before",
+   "everyone": "+3 to preparing for what comes next",
+   "draw": [
+    "Recover",
+    "Discover"
+   ],
+   "notice": "Nothing notices.",
+   "later": "Something settles down."
+  },
+  {
+   "id": "W09",
+   "name": "Paths Cross",
+   "everyone": "+3 to doing something together",
+   "draw": [
+    "Maneuver",
+    "Support"
+   ],
+   "notice": "Two strange things nearby affect each other.",
+   "later": "Two separate stories meet."
+  },
+  {
+   "id": "W10",
+   "name": "Against the Current",
+   "everyone": "+3 to standing up to pressure",
+   "draw": [
+    "Protect",
+    "Pressure"
+   ],
+   "notice": "The working meets resistance. It succeeds, but slowly.",
+   "later": "An institution refuses to change."
+  },
+  {
+   "id": "W11",
+   "name": "A Better World",
+   "everyone": "+3 to protecting other people",
+   "draw": [
+    "Protect",
+    "Support"
+   ],
+   "notice": "The working does some good beyond what you intended.",
+   "later": "A community is better off."
+  },
+  {
+   "id": "W12",
+   "name": "Misunderstood",
+   "everyone": "+3 to using what someone wrongly believes",
+   "draw": [
+    "Deceive",
+    "Exploit"
+   ],
+   "notice": "Someone notices and gets the wrong idea.",
+   "later": "The characters gain a reputation that isn’t accurate."
+  },
+  {
+   "id": "W13",
+   "name": "The Unseen Hand",
+   "everyone": "+3 to noticing that somebody has interfered",
+   "draw": [
+    "Discover",
+    "Manipulate"
+   ],
+   "notice": "Something that was already involved takes a hand.",
+   "later": "Someone the characters haven’t met changes events."
+  },
+  {
+   "id": "W14",
+   "name": "Familiar Ground",
+   "everyone": "+3 to using what you know about this place",
+   "draw": [
+    "Maneuver",
+    "Discover"
+   ],
+   "notice": "Something recognizes how you work.",
+   "later": "Someone from before comes back."
+  },
+  {
+   "id": "W15",
+   "name": "New Horizons",
+   "everyone": "+3 to trying a way nobody has tried yet, after another way has failed",
+   "draw": [
+    "Discover",
+    "Maneuver"
+   ],
+   "notice": "You glimpse something else this working could do.",
+   "later": "Research opens a new possibility."
+  },
+  {
+   "id": "W16",
+   "name": "Let Sleeping Things Lie",
+   "everyone": "+3 to avoiding a confrontation",
+   "draw": [
+    "Deceive",
+    "Recover"
+   ],
+   "notice": "Something is asleep nearby. It stays asleep this time.",
+   "later": "A conflict fades."
+  },
+  {
+   "id": "W17",
+   "name": "Broken Rhythm",
+   "everyone": "+3 to interrupting someone",
+   "draw": [
+    "Assault",
+    "Maneuver"
+   ],
+   "notice": "The working stops as soon as it has done its job.",
+   "later": "A familiar pattern changes."
+  },
+  {
+   "id": "W18",
+   "name": "A Dangerous Gamble",
+   "everyone": "+5 if you accept a worse result if you miss, named before you roll",
+   "draw": [
+    "Assault",
+    "Manipulate"
+   ],
+   "notice": "You find out what the working depends on.",
+   "later": "A risk someone took earlier turns out to matter."
+  },
+  {
+   "id": "W19",
+   "name": "Stand Together",
+   "everyone": "+3 to an action somebody is helping you with",
+   "draw": [
+    "Support",
+    "Protect"
+   ],
+   "notice": "If two workings are active, they strengthen each other.",
+   "later": "An alliance grows stronger."
+  },
+  {
+   "id": "W20",
+   "name": "The Opening",
+   "everyone": "+3 to attacking or using an exposed weakness",
+   "draw": [
+    "Assault",
+    "Exploit"
+   ],
+   "notice": "Something that was closed can now be opened.",
+   "later": "A new way in or out appears."
+  },
+  {
+   "id": "W21",
+   "name": "Word Travels",
+   "everyone": "+3 to asking around or gathering information",
+   "draw": [
+    "Discover",
+    "Pressure"
+   ],
+   "notice": "Someone hears about it later.",
+   "later": "The characters’ reputation spreads."
+  },
+  {
+   "id": "W22",
+   "name": "A Moment Beyond",
+   "everyone": "+3 to making sense of something strange",
+   "draw": [
+    "Discover",
+    "Manipulate"
+   ],
+   "notice": "For a moment you perceive something people normally can’t.",
+   "later": "Somebody understands a little more than they did."
+  },
+  {
+   "id": "W23",
+   "name": "Tables Turn",
+   "everyone": "+3 to changing your position",
+   "draw": [
+    "Maneuver",
+    "Assault"
+   ],
+   "notice": "Whatever you were reaching towards can reach back.",
+   "later": "The balance of power shifts."
+  },
+  {
+   "id": "W24",
+   "name": "Life Goes On",
+   "everyone": "+3 to getting away or recovering",
+   "draw": [
+    "Recover",
+    "Maneuver"
+   ],
+   "notice": "Nothing notices.",
+   "later": "The world moves on without the characters."
+  }
+ ],
+ "agency": [
+  {
+   "id": "A01",
+   "name": "Against the Odds",
+   "family": "Performance",
+   "when": "After",
+   "for": "you",
+   "text": "You are still short of the target. Add 5."
+  },
+  {
+   "id": "A02",
+   "name": "Second Chance",
+   "family": "Performance",
+   "when": "First die",
+   "for": "you",
+   "text": "Roll your first die again and keep the new roll."
+  },
+  {
+   "id": "A03",
+   "name": "Make It Count",
+   "family": "Performance",
+   "when": "Before",
+   "for": "you",
+   "text": "You are using a weakness you have actually discovered. Say what it is. Add 7."
+  },
+  {
+   "id": "A04",
+   "name": "In the Zone",
+   "family": "Performance",
+   "when": "Before",
+   "for": "you",
+   "text": "Ignore everything that makes this action a step harder because of noise, pain, fear or confusion."
+  },
+  {
+   "id": "A05",
+   "name": "One Last Effort",
+   "family": "Performance",
+   "when": "After",
+   "for": "you",
+   "text": "You spent Resolve on this roll and are still short. Add 5."
+  },
+  {
+   "id": "A06",
+   "name": "Trust Your Instincts",
+   "family": "Knowledge",
+   "when": "Any time",
+   "for": "you",
+   "text": "Name two things you could do next. The GM tells you which one your character thinks is safer, and why."
+  },
+  {
+   "id": "A07",
+   "name": "Not Today",
+   "family": "Protection",
+   "when": "Harm",
+   "for": "you",
+   "text": "Say what saves you. Lower one harm to you by one level. You can soften it with Resolve as well."
+  },
+  {
+   "id": "A08",
+   "name": "Close Call",
+   "family": "Protection",
+   "when": "After",
+   "for": "you",
+   "text": "You missed. You still fail, but you aren’t hurt by it."
+  },
+  {
+   "id": "A09",
+   "name": "Take Cover",
+   "family": "Protection",
+   "when": "Threat",
+   "for": "you",
+   "text": "There is cover within reach and you get to it. The threat becomes one step harder."
+  },
+  {
+   "id": "A10",
+   "name": "Stand Your Ground",
+   "family": "Protection",
+   "when": "Threat",
+   "for": "you",
+   "text": "Something is about to push, drag or drive you back. It doesn’t."
+  },
+  {
+   "id": "A11",
+   "name": "I’ve Got You",
+   "family": "Protection",
+   "when": "Threat",
+   "for": "someone near you",
+   "text": "Pull them clear. The threat doesn’t reach them. This is your action for this exchange, or for the next one if you have already acted."
+  },
+  {
+   "id": "A12",
+   "name": "Take the Hit",
+   "family": "Protection",
+   "when": "Harm",
+   "for": "someone near you",
+   "text": "You get in the way. The harm happens to you instead. You can soften it if nobody has yet."
+  },
+  {
+   "id": "A13",
+   "name": "Perfect Timing",
+   "family": "Opportunity",
+   "when": "Any time",
+   "for": "you",
+   "text": "Act right now, before whatever is about to happen, even something already under way. If you have already acted, this uses your action in the next exchange."
+  },
+  {
+   "id": "A14",
+   "name": "A Way Out",
+   "family": "Opportunity",
+   "when": "Any time",
+   "for": "you",
+   "text": "The GM shows you a way out you hadn’t noticed. If there really is none, take this card back."
+  },
+  {
+   "id": "A15",
+   "name": "Keep Moving",
+   "family": "Opportunity",
+   "when": "Before",
+   "for": "you",
+   "text": "Move up to two areas as part of this action, even past someone who wants to stop you."
+  },
+  {
+   "id": "A16",
+   "name": "Turn the Tables",
+   "family": "Opportunity",
+   "when": "Before",
+   "for": "you",
+   "text": "Say how something in the scene helps you. One reason this action is a step harder no longer counts."
+  },
+  {
+   "id": "A17",
+   "name": "Distraction",
+   "family": "Opportunity",
+   "when": "Before",
+   "for": "an ally",
+   "text": "Say how you draw attention. Your ally adds 5. The target number stays the same."
+  },
+  {
+   "id": "A18",
+   "name": "Out of Reach",
+   "family": "Opportunity",
+   "when": "Threat",
+   "for": "you",
+   "text": "You slip into the next area if you could get there. A threat that can’t follow you misses."
+  },
+  {
+   "id": "A19",
+   "name": "An Old Favor",
+   "family": "Story",
+   "when": "Any time",
+   "for": "you",
+   "text": "You know someone here slightly. Say how. They are willing to listen, but they don’t have to help."
+  },
+  {
+   "id": "A20",
+   "name": "Just What I Needed",
+   "family": "Story",
+   "when": "Any time",
+   "for": "you",
+   "text": "You have an ordinary object with you that you could reasonably be carrying. Not a weapon or something rare."
+  },
+  {
+   "id": "A21",
+   "name": "I Know This Place",
+   "family": "Story",
+   "when": "Any time",
+   "for": "you",
+   "text": "You have been here before. Say why, and name one ordinary thing you remember that is true."
+  },
+  {
+   "id": "A22",
+   "name": "A Face in the Crowd",
+   "family": "Story",
+   "when": "Any time",
+   "for": "you",
+   "text": "There are people around, and you vanish among them. Nobody finds you until you do something noticeable."
+  },
+  {
+   "id": "A23",
+   "name": "Word Gets Around",
+   "family": "Story",
+   "when": "Any time",
+   "for": "you",
+   "text": "Name someone who would have heard something. The GM tells you one rumor they know. It may be wrong."
+  },
+  {
+   "id": "A24",
+   "name": "Remember What You Owe",
+   "family": "Story",
+   "when": "Any time",
+   "for": "you",
+   "text": "Remind someone of a debt or promise already part of the story. They take it seriously. What they do is up to them."
+  },
+  {
+   "id": "A25",
+   "name": "A Moment of Clarity",
+   "family": "Knowledge",
+   "when": "Any time",
+   "for": "you",
+   "text": "The GM points out a connection between two things you already know."
+  },
+  {
+   "id": "A26",
+   "name": "Something Isn’t Right",
+   "family": "Knowledge",
+   "when": "Any time",
+   "for": "you",
+   "text": "Ask what is wrong with this scene. The GM names one thing you can see that doesn’t fit, or tells you there’s nothing."
+  },
+  {
+   "id": "A27",
+   "name": "I’ve Seen This Before",
+   "family": "Knowledge",
+   "when": "Before",
+   "for": "you",
+   "text": "Say when you dealt with something like this. Add 5."
+  },
+  {
+   "id": "A28",
+   "name": "Read the Room",
+   "family": "Knowledge",
+   "when": "Any time",
+   "for": "you",
+   "text": "The GM tells you who here is most afraid, angry or eager, and how it shows."
+  },
+  {
+   "id": "A29",
+   "name": "What Are We Missing?",
+   "family": "Knowledge",
+   "when": "Any time",
+   "for": "you",
+   "text": "The GM tells you what kind of thing you still need to find, and one place you could look."
+  },
+  {
+   "id": "A30",
+   "name": "Know Your Enemy",
+   "family": "Knowledge",
+   "when": "Any time",
+   "for": "you",
+   "text": "You have seen this opponent in action. The GM tells you one thing it can’t do or doesn’t like."
+  },
+  {
+   "id": "A31",
+   "name": "Better Together",
+   "family": "Cooperation",
+   "when": "Before",
+   "for": "an ally you are helping",
+   "text": "Your help gives them 5 instead of 3."
+  },
+  {
+   "id": "A32",
+   "name": "On My Signal",
+   "family": "Cooperation",
+   "when": "Before",
+   "for": "you and an ally",
+   "text": "You both act now, at the same moment. If either of you succeeds, the other’s miss has no cost."
+  },
+  {
+   "id": "A33",
+   "name": "Cover Me",
+   "family": "Cooperation",
+   "when": "Before",
+   "for": "an ally",
+   "text": "Nobody can counter or interrupt this action."
+  },
+  {
+   "id": "A34",
+   "name": "Keep It Together",
+   "family": "Cooperation",
+   "when": "Threat",
+   "for": "anyone who can hear you",
+   "text": "Fear or panic is about to make someone do something. It doesn’t."
+  },
+  {
+   "id": "A35",
+   "name": "Make Do",
+   "family": "Cooperation",
+   "when": "Before",
+   "for": "you",
+   "text": "You don’t have the right tool. Say what you use instead. It works just as well this once."
+  },
+  {
+   "id": "A36",
+   "name": "Buy Us Time",
+   "family": "Cooperation",
+   "when": "Threat",
+   "for": "everyone",
+   "text": "Say what holds it back. One threat doesn’t happen until the end of the next exchange. It is still coming, and whoever is behind it makes no new threat before then."
+  }
+ ]
+}

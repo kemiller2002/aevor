@@ -4,7 +4,8 @@
 // script, a theme selector or a non-Midnight root, unresolved template tokens, duplicate titles/descriptions,
 // missing noindex in a non-release build, and any image or media file that is
 // not a publication-approved Aevor asset (ART-ORIG-009), and any download or
-// internal trial material (WEB-ENG-09).
+// internal trial material (WEB-ENG-09), any superseded rule, and anything the
+// playtest edition keeps from players.
 open System
 open System.IO
 open System.Security.Cryptography
@@ -194,9 +195,67 @@ let internalFailures =
               yield $"{p}: download offered ({m.Groups[1].Value})"
           if Regex.IsMatch(html, "<a\\b[^>]*\\sdownload\\b") then yield $"{p}: download offered" ])
 
+// Playtest Edition 1 (design/playtest/edition-1) is the only version of the
+// rules the site may teach. Text is compared without markup, so a phrase split
+// by a tag is still found.
+let mainText (html: string) =
+    Regex.Replace(firstGroup "(?s)<main[^>]*>(.*?)</main>" html, "<[^>]+>", " ")
+    |> Net.WebUtility.HtmlDecode
+    |> fun text -> Regex.Replace(text, @"\s+", " ")
+
+// Pages that state rules, which must say which edition they teach.
+let rulePages =
+    [ "play/index.html"; "play/learn/index.html"; "play/create-a-character/index.html"; "play/combat/index.html"
+      "play/resolve-and-cards/index.html"; "play/investigation-and-magic/index.html"; "play/character-sheet/index.html"
+      "play/running-aevor/index.html"; "play/questions/index.html" ]
+
+let supersededRules =
+    [ "an older trial name", @"\bW1\.2|2d6|five[- ]Resolve prototype"
+      "five starting Resolve", @"\b(?:five|5) (?:starting )?Resolve\b|starts? with (?:five|5) Resolve|from 5 to 4"
+      "a minus-two injury penalty", @"[−–-]\s?2\b(?! ?\w*%)|impair\w* this action by"
+      "stopping at the first success", @"stop (?:rolling )?(?:once|when|as soon as) (?:you|they) (?:have )?succeed|while the result (?:is|remains) short"
+      "an extra for five over", @"Beat it by five|every (?:full )?(?:5|five) (?:points )?(?:above|over)"
+      "a prototype card or rule", @"\bprototype\b"
+      "old card labels", @"\bResonance\b|\bLegacy\b" ]
+
+// What the adventure and the edition keep from players. Whole-site.
+let playerSecrets =
+    [ "the missing man’s name", @"\bTomas\b"
+      "where the missing man is", @"\boverlap(?:s|ping|ped)?\b|second loading floor|second version of itself|\bis alive\b|\balive (?:in|inside|there)\b"
+      "how he is brought back", @"signal twice|hand comes through|iron guide|worn groove"
+      "who else is there", @"\bMr\. Lane\b|belt that drives"
+      "why magic stops working", @"wears? (?:out|thin)|wearing (?:out|thin)|collective use|less effective|too many people|great many people"  ]
+
+let gmCardLines =
+    let cards = JsonDocument.Parse(File.ReadAllText "../design/playtest/edition-1/cards/cards.json").RootElement
+    cards.GetProperty("world").EnumerateArray()
+    |> Seq.collect (fun c -> [ "notice"; "later" ] |> List.map (fun line -> c.GetProperty("id").GetString(), c.GetProperty(line).GetString()))
+    |> List.ofSeq
+
+let editionFailures =
+    let texts = pages |> List.map (fun p -> p, File.ReadAllText(Path.Combine(root, p)) |> mainText)
+    let matches rules (page, text) =
+        rules
+        |> List.choose (fun (label, pattern) ->
+            let m = Regex.Match(text, pattern, RegexOptions.IgnoreCase)
+            if m.Success then Some(page, label, m.Value.Trim()) else None)
+    [ for page in rulePages do
+          match texts |> List.tryFind (fst >> (=) page) with
+          | None -> yield $"{page}: missing rules page"
+          | Some(_, text) when not (text.Contains "Playtest Edition 1") -> yield $"{page}: does not say which edition it teaches"
+          | _ -> ()
+      for page, label, found in texts |> List.filter (fun (p, _) -> p.StartsWith "play/" || p.StartsWith "start/" || p.StartsWith "adventures/") |> List.collect (matches supersededRules) do
+          yield $"{page}: superseded rule, {label} (\"{found}\")"
+      for page, label, found in texts |> List.collect (matches playerSecrets) do
+          yield $"{page}: tells players {label} (\"{found}\")"
+      for page, text in texts do
+          for card, line in gmCardLines do
+              if text.Contains(line, StringComparison.OrdinalIgnoreCase) then yield $"{page}: shows the GM’s line of card {card}" ]
+
 let failures =
     [ yield! pages |> List.collect pageFailures
       yield! internalFailures
+      yield! editionFailures
       if not isPreview && not (List.contains "404.html" pages) then yield "missing branded 404.html"
       yield! duplicateFailures "title" "<title>([^<]*)</title>"
       yield! duplicateFailures "description" "name=\"description\" content=\"([^\"]*)\""

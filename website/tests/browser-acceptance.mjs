@@ -74,7 +74,7 @@ const checkOverviewCards = (browser, origin, width, theme) =>
     return [
       result("overview-cards-both-decks", route, context,
         state.length === 2 && world?.title === "The Missing Piece" && agency?.title === "A Moment of Clarity" &&
-        world.text.includes("+3 investigating existing uncertainty") && agency.text.includes("Recognize a relevant overlooked connection"), JSON.stringify(state)),
+        world.text.includes("+3 to finding out something you don’t know") && agency.text.includes("The GM points out a connection between two things you already know"), JSON.stringify(state)),
       result("overview-cards-readable", route, context, state.length === 2 && state.every((c) => c.visible && c.fit), JSON.stringify(state)),
     ];
   });
@@ -349,8 +349,8 @@ const checkNewExamples = (browser, origin, route, width) =>
     let ok = check.overflow <= 0;
     if (route === "play/") ok &&= check.combat && check.story && check.procedures && check.text.includes("A fight is more than a contest of damage.");
     if (route === "play/combat/") ok &&= check.exchanges && check.cards.join("|") === "Fortune Smiles|Against the Odds" &&
-      check.rolls.join("|") === "9 + 5 = 14; 14 + 5 = 19.|10 + 5 + 3 = 18.|6 + 5 = 11; 11 + 10 = 21.|7 + 5 = 12.|16 + 5 − 2 = 19; 19 + 7 = 26." &&
-      check.text.includes("from 5 to 4") && check.text.includes("prototype");
+      check.rolls.join("|") === "16 + 5 + 9 = 30.|13 + 2 + 3 = 18.|6 + 2 + 10 = 18.|11 + 2 + 5 = 18.|7 + 5 = 12.|15 + 5 + 3 = 23.|14 + 5 = 19.|11 + 5 + 3 + 3 = 22." &&
+      check.text.includes("from 3 to 2") && check.text.includes("Playtest Edition 1");
     if (route === "world/hidden-knowledge/") ok &&= check.magic && check.story;
     if (route === "characters/isaiah-brooks/") ok &&= check.story;
     if (route === "stories/the-door-to-villefranche/") ok &&= check.text.includes("Impossible geometry.") && check.text.includes("Francs.") &&

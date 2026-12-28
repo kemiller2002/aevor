@@ -535,3 +535,23 @@
   .aevor-encounter > .aevor-choices { margin-block-start: .5rem; }
 }
 .aevor-scene-hero__copy .forma-actions + .aevor-scene-hero__body { margin-block-start: 1.25rem; }
+
+/* Playtest Edition 1 teaching pages. */
+.aevor-pitch h4 { margin: 0.25rem 0 0.75rem; font-family: var(--forma-type-family-display); font-size: clamp(1.7rem, 1.3rem + 1.2vw, 2.1rem); font-weight: 500; font-style: italic; line-height: 1.1; }
+.aevor-chapter__section > h3 { margin-block: 2rem 0.5rem; font-family: var(--forma-type-family-display); font-size: 1.7rem; font-weight: 500; }
+.aevor-talk { max-inline-size: 40rem; }
+@media (min-width: 40rem) { .aevor-talk > div { grid-template-columns: 8rem minmax(0, 1fr); } }
+.aevor-sheet__box--written { display: grid; place-items: center; font-family: var(--forma-type-family-display); font-size: 3rem; line-height: 1; }
+.aevor-combat-cards { margin-block-start: 2rem; }
+.aevor-card:not(:has(.aevor-card__art)) { aspect-ratio: auto; grid-template-rows: auto 1fr auto; }
+.aevor-sheet__mast .aevor-sheet__name { overflow-wrap: normal; }
+.aevor-casefile + p { margin-block-start: 2rem; }
+.aevor-chapter .aevor-ladder { max-inline-size: 70ch; }
+/* The printed sheet: white paper, one page, whole words. */
+@media print {
+  html:has(.aevor-sheet) { color-scheme: light !important; }
+  html:has(.aevor-sheet), html:has(.aevor-sheet) body, body:has(.aevor-sheet) :is(main, .aevor-chapter, .aevor-sheet-frame) { background: #fff !important; min-block-size: 0 !important; padding: 0 !important; margin: 0 !important; }
+  .aevor-sheet__resolve .aevor-sheet__title { font-size: 1.15rem; letter-spacing: 0.08em; overflow-wrap: normal; }
+  .aevor-sheet .aevor-sheet__title { font-size: 1.1rem; letter-spacing: 0.1em; }
+  .aevor-sheet .aevor-sheet__name { font-size: 1.1rem; white-space: nowrap; max-inline-size: none; }
+}
