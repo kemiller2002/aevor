@@ -26,8 +26,7 @@ For whoever carries this on. Branch: `claude/laughing-franklin-jrfn93`. Start wi
 ## Not done
 
 - Anything with real people, including a printed packet.
-- Rewriting the four [walkthroughs](../adventure/walkthroughs.md) for the redesigned danger. They carry a warning.
-- The adventure's ladder, and the fourth exchange of the fire.
+- The adventure's ladder, and the fourth exchange of the fire. The three [simulated runs](../adventure/walkthroughs.md) don't reach them, and they don't use the winch or a rope hauled by four people.
 - Readers for the communities and history listed in the [history review](history-review.md).
 - A fight with the usual target at 15 and hard things at 20.
 - Merging this with the Warehouse lead's branch. That waits for PE1-01.

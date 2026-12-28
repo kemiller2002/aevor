@@ -1,229 +1,224 @@
-# Four simulated walkthroughs
+# Three simulated runs
 
-**For the GM. This page gives away everything in the adventure.**
+**For the GM only. This page gives away everything in the adventure. If you are going to play in it, stop reading here.**
 
-**These are simulations written by an AI. No people played them.** They check that the rules and the adventure fit together and that the arithmetic is right. They say nothing about whether anyone enjoys it, how long it takes or whether a real GM can follow the text.
+**These runs are simulated. Nobody played them.** An AI decided what each character would do, then rolled. They show how the rules fit together. They can't tell you whether it's fun.
 
-The dice and the shuffles come from [a small script](walkthrough-dice.mjs) with a fixed starting point for each group. You can run it with `node walkthrough-dice.mjs` and get the same results. The author chose what the characters did, whether to spend Resolve and which cards to play, sometimes after seeing the dice. Real players won't behave this neatly.
+The dice and shuffled decks come from [a small script](walkthrough-dice.mjs). Run `node walkthrough-dice.mjs` to see every roll and card. The seeds are `walk-A1`, `walk-B3` and `walk-C1`.
 
-The rules, cards and adventure were revised after the first version of this page. The dice are the same ones. The steps have been checked again and changed where the new wording makes a difference.
+**B took three tries.** We wanted an evening that went wrong. In the first two (`walk-B1` and `walk-B2`), Hannah held the chain at once, and nobody was hurt by the time we stopped. We kept the third, so B shows this group at its worst. A and C are first tries. The hook's rule changed after our first draft, so we replayed what it touched with the same seeds. In exchange 2 of A we already knew the next dice, so we kept the players in the same order.
 
-The characters are from the [ready-made set](../characters/README.md). A die in brackets was paid for with Resolve and counts as at least 10.
+The characters are [ready-made](../characters/README.md). In the sums, the dice come first, then the rating, then anything else. A die bought with 1 Resolve counts as at least 10.
 
-| | Approach | Tomas | Family | Fire | Ledger |
+| | Players | Tomas | Family | Hurt | Ledger |
 |---|---|---|---|---|---|
-| **A** | Careful, uses the trace | Safe | Safe | Never starts | Lane has it, they have the copy |
-| **B** | Looks for a fight | Safe | Safe | Put out | They have it |
-| **C** | No interest in magic | Safe | Safe | Put out | Lane has it, the copy is on the quay |
-| **D** | Poor choices | **Stranded** | Safe | Floor destroyed | Lane has it, copy not found |
+| **A** | 4 | Home | Safe | Nobody | Cora has it |
+| **B** | 3 | Home | Safe, homeless | Henry's arm, Agnes's and Tomas's lungs | Lane has it |
+| **C** | 5 | Home | Safe | Nobody | Lane has it |
 
 ---
 
-**These were run on the version of December 27.** On December 28 three blind tables showed that the danger was too easy to end, and it changed a good deal. The lever needs a roll, Tomas needs two pulls, the chain does serious harm, clearing the straw only buys time, Lane fights to get loose, and a truck comes if there's no fire. Read these runs for the way an evening flows. Follow the adventure for the numbers.
+## A. A good evening
 
-## A. A careful group
+**Players:** Rosa Marchetti, Samuel Coles, Wojtek Nowicki, Cora Whitfield.
 
-**Players:** Cora Whitfield, Wojtek Nowicki, Hannah Lindqvist, Theodora Kallas. Theodora has practiced the trace, so she starts with the field note.
+### Outside and in the office
 
-**Starting cards.** Cora: Against the Odds, Keep Moving. Wojtek: Make Do, What Are We Missing? Hannah: Make It Count, Something Isn't Right. Theodora: Close Call, Know Your Enemy.
+Rosa meets Bernice at the gate and offers to keep her name out of it. That's real protection, so the target is 12.
 
-### Outside. World card: A Debt Remembered
+> **GM:** "That's 12. If it works, she tells you what she heard and takes you to Walter. An extra gets you her key. If you miss, she goes to her other job."
 
-They listen to Marta and read what she wrote down. Cora stops Bernice at the gate and offers to keep her name out of it and let her go in by the side. That is real protection, so the GM moves the target from 18 to 12.
+Rosa rolls 5 + 5 Persuasion = **10**. She is 2 short and keeps her Resolve. Bernice hurries away.
 
-> **Cora, Persuasion against 12.** Success: Bernice tells what she knows and takes them to Walter. Extra: the office key. Miss: she leaves for work.
-> 7 + 2 = 9. She is 3 short. She could spend Resolve. She plays Against the Odds for 5 more instead. **9 + 5 = 14. Success.** She is 2 over, so there's no extra.
+> **What the GM is thinking:** Have I just lost them the way in? No. Walter needs no roll from anyone with a sensible plan for his family. I'll put him at the window.
 
-Winning someone's trust is Support, and Support is on the World card. Cora draws Keep It Together. Meanwhile Theodora looks at the door's reflection and sees the second set of marks. Wojtek listens to the drive and says the belt is slipping. Cora opens the dispatch box and pockets the carbon copy. None of that needs a roll.
+Rosa calls up to him: his family can wait in the galley of Samuel's tug, two berths along. **No roll.** He opens the door.
 
-### Getting in. World card: The Missing Piece
+The first [slow job](warehouse-gm.md#how-much-time-is-there) is free. The GM says, "Getting the family out will take ten minutes, and the smell of rubber is getting stronger. What's everyone doing?"
 
-Bernice brings them to Walter, so he helps without a roll. They agree that he'll take his family across the street now. When they're safe he comes back and cuts the power. The drive stops before anyone has set foot on the loading floor, so there is no fire and the clock goes away. The lights are out, and Cora has a flashlight. They take the ledger. Lane offers the key for it, and they say no.
+- Cora shows Walter her company's letter, reads the ledger and tucks it under her arm. Lane would have taken it during these ten minutes if nobody had it. He offers a key for it, and she says no.
+- Samuel goes to the quay with Marta and ties his own rope to the winch. The GM notes "+3, prepared."
+- Wojtek reads the card on the power cabinet and learns to leave the iron guide alone.
 
-### The loading floor, exchange 1. World card: Unfinished Business
+Then Wojtek wants the main switch.
 
-This card gives +3 to stopping a threat that has just been announced.
+> **GM:** "Walter has the key, but the switch has rusted in place. It'll take ten minutes and it will stop the machine. The lights go too, and that belt is already hot. Once it's off, things will start happening. Where is everybody?"
 
-They step onto the floor, which starts the danger. There's no fire, so the GM reads the passage for a quiet floor.
+Walter lights a lantern and pulls the switch, and the GM reads the passage for the dark.
 
-**Threats:** the chain will swing at Theodora's shoulder, and Lane, who came in behind them through the open front door, will snatch the ledger from Cora.
+### Exchange 1. World card: New Horizons
 
-1. **Hannah holds the chain.** Fighting against 18. The chain is an announced threat, so the World card helps. 14 + 5 + 3 = **22. Success.** The chain is still for this exchange, and its threat doesn't happen.
-2. **Theodora makes the trace.** Cora is holding the light for her, which is Cora's action. The drive has stopped, there's no fire and the chain is held, so this is calm. She has practiced it. **No roll.** The outline appears and holds still. The GM turns over a World card privately. It is They Have Noticed: "Something intelligent notices the working." The GM writes that down and tells the players that the air from the doorway has gone very quiet.
-3. **Wojtek walks in and brings Tomas out.** All three things are in place. **No roll.**
-4. **Lane's threat.** Cora has decided not to protect the ledger, because she has the copy. Taking something out of a person's hands is rolled like an attack, so Lane needs 18. 1 + 5 = 6. He spends 1 Resolve: a 5, which counts as 10, makes 16. He spends his second: a 7, which counts as 10. **6 + 10 + 10 = 26. He has the ledger.** Both his Resolve are gone. He leaves happy, and he knows nothing about the copy.
+From here on the GM keeps the [reference page](warehouse-reference.md) in front of them. Marta whistles, and a hand comes out of the reflection. The GM announces everything before asking for an action.
 
-Nobody is in danger now, so play slows down. Nothing is burning and nobody has to hurry. Tomas tells them the last crate is still over there, and they can see it through the doorway. Cora writes down what Walter was told on the telephone, because he disobeyed it to help them. They argue about the doorway. Theodora would like to study it for a week. Wojtek asks what happens to whoever works this door on Monday, and she gives in. Everyone else stands clear while Theodora slides out the guide. That needs no roll, and the chain drops before its next swing can reach her. With the drive stopped, the floors come apart and the chain drops. The GM draws once more for a new kind of change, and gets New Horizons: "You glimpse something else this working could do." Just before it closes, Theodora sees a third outline, a long way behind the second.
+> **GM:** "There are sparks in the straw. At the end of this exchange it catches, unless somebody clears it. The hook is swinging toward the edge of the quay. It'll go for whoever takes that hand, and if it lands, it breaks something and you lose your grip. Cora, somebody in the dark has hold of the ledger. The hand will be there until this exchange ends. What do you each do?"
 
-**The end.** Tomas is home, the family is safe and nobody is hurt. They can show he was working on October 7. Everyone gains 2 Resolve. The GM asks who risked or lost something to learn something. Nobody did, so nobody takes the extra 1.
+1. **Wojtek clears the straw**, and Walter helps with the extinguisher. Machinery at 18. 18 + 20 + 5 + 5 + 3 for help = **51. Success, three extras.** The first is the one the GM named: he ends up past the chain, at the river door. He picks "further," so the crates are pushed back too, and "one more useful fact." The GM tells him the rail that carries the chain seems to hang from the iron guide.
 
-### What was unclear, and what changed
+   The drive has stopped and the straw is out, so there will be no fire. The GM puts the fire clock away. In the office, **the telephone rings.**
 
-- The draft said the trace was calm if somebody was "holding or timing" the chain. It never said what timing took, and it didn't say whether Lane grabbing at Cora counted as pressure on Theodora. **Fixed:** the adventure now lists three conditions for calm (no fire, drive stopped, chain held this exchange) and says an argument elsewhere doesn't count.
-- The draft also asked for someone to mind the chain before pulling Tomas by hand became easier. He is pulled from the quay, where the chain can't reach. **Fixed:** that pull is 12 once the drive has stopped and there's no fire.
+2. **Rosa talks to Lane.** "Let go of the book and walk away, and I never saw your face." Persuasion at 18. 14 + 5 = **19. Success.** He lets go. His threat is gone.
+3. **Samuel takes the hand.** The place is safe now, so the target is 12. His rope is the +3. 13 + 5 + 3 = **21. Success**, one short of an extra.
 
----
+   > **GM:** "You've got his head and shoulders out, and he's hanging on to the stone. That's halfway. He can hold until the end of the next exchange, so nobody has to whistle again. You need one more pull, and you only get one in each exchange."
 
-## B. A group that starts a fight
+4. **Cora answers the telephone.** It's the manager, and she would like him to keep his men away. Persuasion at 18. She rolls 6, plays **Second Chance** and rolls a 10 instead. 10 + 2 = **12. Miss.** One Resolve would do it, but Samuel has just shouted that Tomas is halfway, so she saves it. The manager hangs up.
 
-**Players:** Hannah Lindqvist, Samuel Coles, Henry Lum.
+**The threat that's left.** Only now does the GM roll for the hook. 12 + 5 = **17**, against 18. One higher and Samuel would have been seriously hurt, with Tomas dragged back to where he started.
 
-**Starting cards.** Hannah: Against the Odds, Keep It Together. Samuel: Make It Count, Out of Reach. Henry: An Old Favor, Distraction.
+> **What the GM is thinking:** What do I tick? The truck clock starts with the first exchange *after* the telephone rings, so I tick nothing now.
 
-### Outside. World cards: A Fragile Balance, then A Moment Beyond
+### Exchange 2. World card: Unfinished Business
 
-Lane crosses the road and offers the side key for the ledger. Hannah tells him to get lost. Nobody speaks to Bernice, and she goes to work. They have no key and don't look for another way in, so they take the side path to the quay with Marta. Looking at the river door is safe. Walter opens his window and asks who they are, and Hannah tells him to mind his own business. Then they ask Marta for the signal. She gives it twice, and that starts the danger. Tomas's hand is there for all of exchange 1.
+> **GM:** "Headlights are turning in at the gate. At the end of this exchange, two men get out. The chain is pulling harder, so there are two swings from now on. One's at Samuel's shoulder. The other's at Wojtek, by the river door. Samuel, you can finish the pull, and the hook will still be coming."
 
-### Exchange 1. World card: A Better World
+"I've got him," says Samuel. "Somebody watch my back." Wojtek will take the chain.
 
-**Warning:** the straw is turning brown. **Threat:** the chain will swing at Hannah's ribs. Glass breaks at the front of the building. It's Lane, going in through the front door for the ledger, but nobody can see that from the quay.
+1. **Samuel pulls.** 6 + 5 + 3 = **14** against 12. **Success.** Tomas is on the quay. Getting someone back is Recover, and that's on the World card, so Samuel draws an Agency card. The hook is still coming at him.
+2. **Wojtek holds the chain.** Machinery at 18. Success stops one swing, and he'd choose Samuel's. The extra stops both. The World card gives +3 to stopping an announced threat. 19 + 9 + 5 + 3 = **36. Success, one extra.** Both swings stop.
+3. **Rosa meets the truck** at the gate, with Walter beside her. Persuasion at 18, and +3 because he speaks up. If she misses, the men come in and want the ledger. 5 + 5 + 3 = **13**. She promised Walter he'd keep his home, so she spends 1 Resolve. The die shows 9, which counts as 10. 5 + 10 + 5 + 3 = **23. Success.** They'll wait at the gate.
+4. **Cora** walks out past them with the ledger under her coat.
 
-1. **Hannah says, "I hit it."** The GM stops her: "You can tell that nobody is on the end of that chain. There's nothing there to hurt. You could hold it still for a moment." She does that. Fighting against 18. The die shows 17, so she rolls again: 5. **17 + 5 + 5 = 27. Success.** She needed 28 for the extra, which was holding it next exchange as well.
-2. **Samuel pulls.** The hand is already there. Athletics against 18, and he names the extra: well clear of here. 20, and again, 11. **20 + 11 + 5 = 36. Success, one extra.** Tomas is out and halfway along the side path.
-3. **Henry** goes past the held chain onto the floor and looks for whoever is moving around in the office. He sees Lane at the shelf, with the ledger already in his hands. Nobody tried to stop him, so he didn't have to roll.
+Tomas is out and the last swing is settled, so the GM stops using exchanges. Nobody is left on the other side. Wojtek reaches for the guide, and the GM stops him.
 
-Nobody has touched the drive. **The straw catches fire.** Tick box 1.
+> **GM:** "It slides easily. As it shifts, you hear the works whistle on the far side getting fainter. Nobody is blowing it. Do you go on?"
 
-### Exchange 2. World card: The Opening
+He does. **No roll.** The chain drops and hangs still. The GM privately turns a World card for the first time the guide moves: "You find out what the working depends on." Wojtek is holding it.
 
-This card gives +3 to attacking or using an exposed weakness.
+**The end.** Tomas is home, nobody is hurt, and there is proof that he was at work on Friday. Everyone gains 2 Resolve, so Rosa has 4 and the others have 5.
 
-**Warning:** after this, nobody will get through the office. **Threat:** Lane is leaving by the street with the ledger.
-
-1. **Henry goes into the office and wants to hit Lane.** The GM explains that hitting him won't stop him running. Henry decides to knock him down instead of hurting him. That's a plain 18, and success stops him leaving. The extra is that the ledger comes out of his hands. Henry has no rating for fighting. Going for somebody like this is an attack, so the World card gives him 3. 5 + 3 = 8.
-   - He spends 1 Resolve. Lane is right in front of him and spends 1 to counter. Both points are gone, and Henry gets no die.
-   - Lane can't counter again on this action. Henry spends another Resolve and rolls 17, then rolls again for 7.
-   - **8 + 17 + 7 = 32. Success, one extra.** Lane is on the floor and the ledger is at Henry's feet. Overpowering someone is Assault, which is on the World card, so Henry draws a card: Read the Room.
-2. Lane is cornered without the ledger. **He gives up.**
-3. **Hannah goes into the office and shouts up the stairs.** Command against 12. 2 + 2 = 4. She spends 1 Resolve and rolls 15, which earns another: 10. **4 + 15 + 10 = 29. Success, one extra.** The family is in the street with coats and blankets, and Hannah goes with them. Because of the extra, Walter can act in this exchange. He opens the cabinet and pulls the main switch. The lights go out and the drive stops. The straw is already burning, so the fire goes on.
-4. **Samuel** shouts to the next wharf. The men will arrive at the end of exchange 3.
-
-**Smoke fills the office.** Tick box 2. The GM tells Henry he has to leave next exchange or he'll be hurt.
-
-### Exchange 3. World card: Familiar Ground
-
-**Warning:** the heat is hard to stand in.
-
-1. **Henry** walks out to the street with Lane and the ledger. No roll.
-2. **Hannah** runs down the side path to the quay and passes buckets to Samuel. That is help.
-3. **Samuel** is on the quay with the river behind him. Athletics against 18, and he says he'll fall back if he misses. 12 + 5 + 3 for help = **20. Success.** The fire is out and the clock stops. The wharf men arrive with nothing left to do except stare.
-
-**The end.** Everyone is alive. The guide is still in its groove, so the two floors are still joined and the chain is still swinging. The GM asks what they do about that. They leave the guide alone because they don't know what it does, and they nail the river door shut. The GM writes "Doorway: open." Henry spent 2 Resolve and Hannah spent 1. After everyone gains 2, Henry has 3, Hannah has 4 and Samuel has 5.
-
-### What was unclear, and what changed
-
-- Lane was running, and the draft called stopping him a block while Henry was describing an attack. Two GMs could have rolled differently. **Fixed:** stopping him is one roll at 18 whatever the player calls it, the extra is the ledger, and hurting him is a separate choice that doesn't stop him.
-- Henry was in the office when the smoke came, and the draft didn't say what happened to him. **Fixed:** he can walk out next exchange, and he takes serious harm if he stays past the end of it.
-- Hannah was in the office and the family was upstairs. **Fixed:** the adventure says you can call them down from the office.
-- When the revised text made the signal start the danger, it didn't say whether Tomas's hand was still there in exchange 1. **Fixed:** it is, for the whole exchange.
+**Worth noticing.** The first swing missed by 1. Rosa could have helped Samuel, but his rope already gave him +3, and you get that only once.
 
 ---
 
-## C. A group with no use for magic
+## B. An evening that goes wrong
 
-**Players:** Rosa Marchetti, Samuel Coles, Elena Cárdenas, Cora Whitfield. Nobody has an Occult rating, so the field note is in the dispatch box. They never open it during the danger.
+**Players:** Hannah Lindqvist, Henry Lum, Agnes Novak. Agnes has Occult at +2, so she gets the field note and is told she has only read about it.
 
-**Starting cards.** Rosa: Something Isn't Right, Cover Me. Samuel: Word Gets Around, I've Got You. Elena: On My Signal, Make It Count. Cora: Perfect Timing, One Last Effort.
+### On the quay
 
-### Outside. World card: Paths Cross
+They go straight to the river door with Marta. Agnes finds the second set of marks in the water. Walter leans out and asks who they are. Lane strolls down the side path and offers a key for the ledger, and Henry says they haven't got it.
 
-Rosa promises Bernice that the benefit society will stand by her if the company tries to dismiss her. That's worth a lot, so the target is 12. **9 + 5 = 14. Success.** Support is on the card, and Rosa draws Trust Your Instincts. Bernice takes them to Walter.
+Agnes tunes pianos. She asks Marta how the call went and whistles all of it. **That starts the danger.** The machine is still running, and nobody has spoken to Walter about his family.
 
-### Getting in. World card: The Unseen Hand
+### Exchange 1. World card: Life Goes On
 
-Walter tells them about the chain and the lever. Samuel goes to the quay to wait with Marta, and takes his own rope. Walter starts to talk about his family. Then Marta can't bear it any longer and asks Samuel to be ready. She gives the signal twice, and that starts the danger. **The others haven't agreed a plan for the family.**
+The hand is there. The straw is turning brown. The hook will swing at whoever helps Tomas. Glass breaks at the front of the building.
 
-### Exchange 1. World card: Misunderstood
+1. **Hannah holds the chain** so that Agnes can get by. Fighting at 18. 6 + 5 = **11. Miss.** One Resolve would certainly be enough. She decides it's too early to spend. The chain throws her back onto the quay, unhurt. (In our first try she paid at this point, and the evening went well.)
+2. **Agnes slips past it** to the lever. Stealth at 18. 16 + 12 + 5 = **33. Success, one extra.** The drive stops, and the extra is that she makes the dock line fast for Henry. Getting into position is Maneuver, which is on the World card, so she draws a card.
+3. **Henry grabs the hand.** He has no rating, and the line gives him +3.
 
-**Warning:** the straw is turning brown. **Threats:** the chain is swinging, with nobody near it. Lane has walked in through the open front door and is taking the ledger.
+   > **What the GM is thinking:** The drive has stopped. Is this 12? The adventure says to clear the straw *and* stop the drive, and nobody has cleared it. It isn't safe yet, so it's 18.
 
-1. **Elena** calls up the stairs and tells the family they can sleep at her boarding house tonight. Command against 12. **9 + 5 = 14. Success.** She didn't get the extra, so Walter sees them settled first and will be back next exchange.
-2. **Samuel puts the rope in Tomas's hand**, which has been there since the signal. No roll. "That's a bowline," Samuel says a moment later, feeling the tugs. "He's done this before."
-3. **Cora** runs out and shouts to the next wharf. The straw hasn't caught yet, so the men will arrive at the end of exchange 2.
-4. **Rosa** talks to Lane in the office. She doesn't try to stop him taking the ledger, so he has it without a roll. She'll forget his face if he'll pull on a rope for one minute. Persuasion against 18. The extra is who sent him. 17, and again, 8. **17 + 8 + 5 = 30. Success, one extra.** He gives her the name of a clerk, and they walk out to the street together.
+   19 + 17 + 2 + 3 = **41. Success, two extras.** Tomas is halfway out with a knee over the edge, so the next pull will be 12. For the second extra Henry asks for a useful fact. "Don't touch that iron guide," Tomas gasps. "When it rattles, the door behind me flickers." Henry draws a card for Recover. It is **I've Got You.**
 
-Nobody has touched the drive. **The straw catches fire.** Tick box 1.
+**The hook swings at Henry's arm.** He plays **Take Cover** and gets down behind a mooring post without letting go, which makes the hook's target 25. The GM rolls 19 + 9 + 5 = **33. A hit.**
 
-### Exchange 2. World card: The Opening
+> **GM:** "It does serious harm. Your right arm is broken. You could spend 1 Resolve and make it a bad bruise. Either way it hit you, so Tomas has gone back to where he started."
 
-1. **Elena** takes the sand buckets by the office door. Command against 18, using anyone within earshot. She'll fall back if she misses. 16, again 18, again 9. **16 + 18 + 9 + 5 = 48. Success, three extras.** The written one is that the office is clear. She also chooses faster, so she can cross to the quay in the same action, and quieter, so that no fire engine is called.
-2. **Marta whistles.** Samuel, Rosa, Lane, Cora and Walter are all on the quay with their hands on the rope. Four grown people would have been enough. **No roll.** Tomas comes up out of the water dry.
+Henry keeps his Resolve. He writes down: "Right arm broken, can't grip or lift."
 
-The fire is out, so the clock stops. The wharf men arrive.
+**End of the exchange.** Nobody cleared the straw, so it catches. Nobody stopped Lane, so he has the ledger without a roll. The GM ticks box 1.
 
-**The end.** Lane leaves with the ledger. Then Cora opens the dispatch box to see what else he might have wanted and finds the carbon copy, with the field note under it. They decide the note is somebody's measurements. Nobody spent any Resolve. They all have 5 now.
+### Exchange 2. World card: A Moment Beyond
 
-### What was unclear, and what changed
+They name their jobs. Agnes will try the trace. Henry will pass Tomas a rope, and Hannah will hold the chain for him. Then the GM reads the warning.
 
-- Walter was meant to "come straight back" as an extra, and also to come back anyway. The draft didn't say when. **Fixed:** he is back in the next exchange. With the extra he can act in this one.
-- Elena earned three extras, and the adventure listed only one for each roll. **Fixed, here and in the rules:** the player gets the one that was named, then picks the others from a short list.
+> **GM:** "The fire is climbing the crates and smoke is rolling toward the office. After this, nobody will get through the office or down the stairs. There are two swings now, and both are coming at Agnes, by the door frame."
+
+Hannah looks up at the lit window. "The children," she says, and the plan falls apart. She can't do both.
+
+1. **Agnes draws the second doorway.** There's dockers' chalk on the sill, and her tuning fork on a string makes a plumb line. The World card gives +3 to making sense of something strange.
+
+   **The GM makes a mistake here.** They say, "That's 18." Agnes rolls 8 + 2 + 3 = **13**. She spends 1 Resolve, and the die shows 1, which counts as 10. That makes **23**, and the GM says, "It works!" Then they look at the reference page. Eighteen is for somebody who has practiced it.
+
+   > **GM:** "I'm sorry, I gave you the wrong number. You've only read about this, so it should have been 25. You're 2 short. You can have that point back and call this a miss, or keep it in and go on."
+
+   Agnes goes on. The second paid die is 13. 8 + 10 + 13 + 2 + 3 = **36. Success, one extra.** She has 1 Resolve left. She sees that the outline hangs from the iron guide, and draws a card for Manipulate.
+
+   The drive has stopped and the guide is in place, so the outline keeps still. A man beyond it gets to his feet. The GM privately turns a World card for the first trace: "Something intelligent notices the working."
+
+2. **Hannah runs round to the street** and shouts to Walter at the window. Command at 12. 5 + 2 = **7**. She pays, and the die shows 14. 5 + 14 + 2 = **21. Success.** She has 2 Resolve left. All five come down. Lane walks past with the ledger, and she lets him go.
+3. **Henry sees the hook coming at Agnes** and plays **I've Got You**. It's his action, with no roll. He pulls her onto the quay with his good arm. With no hand showing, the hook can't reach there, so neither swing can land.
+
+   > **GM:** "She'll be safe. But you're on the quay, so that's where she lands, and the doorway opens from the inside. Somebody will have to get past that chain again. Still want to?"
+
+   "It just broke my arm," says Henry. "Yes."
+
+**End of the exchange.** Smoke fills the office. The GM ticks box 2.
+
+### Exchange 3. World card: The Missing Piece
+
+> **GM:** "The heat is hard to stand in. Anyone still on this floor when the roof beams go will be burned. That's serious harm, with no roll, at the end of this exchange. The hook has two swings again, for anyone in that doorway."
+
+Agnes uses her card, **What Are We Missing?** The GM answers, "A way past that chain. Look at who's standing next to you." If somebody holds it, nobody needs a roll to get by. Then Agnes can move in and still act.
+
+1. **Hannah comes back round to the quay and holds the chain.** Henry helps with his good arm. 2 + 5 + 3 = **10**. This time she pays at once. The die shows 4, which counts as 10. 2 + 10 + 5 + 3 = **20. Success.** She has 1 Resolve left. That stops one swing and clears the way in. The extra would have stopped both.
+2. **Agnes** can go in now.
+
+   > **GM:** "You can bring him out. No roll. But the other swing is coming at you, and you'll both be on the loading floor when the beams go. That will hurt you both. Do you go?"
+
+   She goes, and comes back holding Tomas by the sleeve. **The GM rolls the second swing.** 11 + 5 = **16** against 18. It misses her.
+
+**End of the exchange.** The floor is lost. Agnes and Tomas stumble out onto the quay, both with serious harm: "Smoke in the lungs, can't run or shout." She could soften hers with her last Resolve. She keeps it, because a last point can also stop a deadly hit. The GM ticks box 3.
+
+**The end.** The door frame falls with nobody near it. A hospital doctor treats all three without a roll, so the injuries are gone when the section ends. Walter's family is alive on the sidewalk, and everything they own has burned. If they ask what proof is left, Marta can remember the box by the winch, where the carbon copy is.
+
+Everyone gains 2 Resolve. Agnes and Henry gain 1 more, because each learned something that mattered by getting hurt. Hannah ends with 3, Henry with 6 and Agnes with 4.
+
+**Worth noticing.** We expected this group might lose Tomas. They saved him. It cost three serious injuries, counting Tomas's, and 4 Resolve, and Walter's family lost their home. The early whistle did most of the damage. A plan with Walter would have had his family out without anyone's action.
 
 ---
 
-## D. A group that makes bad choices
+## C. Five players
 
-**Players:** Agnes Novak, Henry Lum, Jonas Petrauskas. Agnes has Occult at +2. She hasn't practiced this working, so she gets the field note and has only read about it.
+**Players:** Theodora Kallas, Samuel Coles, Elena Cárdenas, Hannah Lindqvist, Beatrice Langford. Theodora has practiced the trace. This shorter run shows what a bigger group changes.
 
-**Starting cards.** Agnes: In the Zone, I've Got You. Henry: Keep Moving, Close Call. Jonas: Buy Us Time, On My Signal.
-
-### Getting in. World cards: Stand Together, then Life Goes On
-
-They ignore Bernice. Agnes picks the front door lock in a few quiet minutes, which needs no roll. They take the ledger off the shelf and swap it with Lane for the side key **without opening it**, so they never see what it says.
-
-Walter comes down and finds strangers in the office. He's suspicious. Jonas tries Persuasion against 18, and the GM says that on a miss Walter will go upstairs to warn his family. 12 + 2 = 14. Jonas lets it go and keeps his Resolve. **Miss.** Walter goes up.
+Elena agrees a plan with Walter, so his family will be out by the end of exchange 1 without a roll. Samuel waits on the quay with Marta. The others step onto the loading floor, which starts the danger.
 
 ### Exchange 1. World card: Common Ground
 
-They split up. Henry goes to the quay with Marta. Agnes and Jonas go in by the side door, which puts them on the loading floor and starts the danger.
+> **GM:** "The hook is swinging at Theodora's hands. The straw is turning brown, and the belt is making more sparks. There's a hand at the edge of the quay."
 
-**Warning:** the straw will catch in the next minute unless the drive stops. **Threat:** the chain is swinging at Agnes's shoulder.
+Four people have a job at once. **Beatrice's player says, "I teach Latin. I don't think I'm any use here."**
 
-1. **Agnes goes straight to the trace.** She has only read about it, and this is pressure: 25. 3 + 2 = 5. She's 20 short. Two dice at the minimum would bring her to exactly 25, and she decides that's too much to pay. **Miss.** The lines smear. The GM draws privately for the first trace and gets A Debt Remembered, which says anything that is owed will remember it. Nothing here owes anybody, so nothing happens.
-2. **Jonas** wipes the frame so she can try again. He is standing next to the lever.
-3. **Marta whistles, and Henry pulls.** He has no rope tied and no useful rating. **3 against 18. Miss.** The hand slips away. Tomas is alive.
-4. **The chain swings at Agnes.** 16, again 12. **16 + 12 + 3 = 31 against 18. A hit, one extra.** Minor harm goes up to serious. Agnes spends 1 Resolve to soften it back to minor. She's shoved out of the doorway.
+> **What the GM is thinking:** Theodora could use +3. But if her doorway opens, somebody has to walk through it, and everyone else will have acted.
 
-**The straw catches fire.** Tick box 1.
+> **GM:** "When a pupil doesn't answer the roll, what does Beatrice do?"
+>
+> **Beatrice:** "I go and find them."
+>
+> **GM:** "Then you could wait by the frame. Say what you're waiting for, and when it happens, you act at once. If it doesn't happen, you've lost your action."
 
-### Exchange 2. World card: Word Travels
+She waits.
 
-**Warning:** after this, nobody will get through the office or down the stairs.
+1. **Hannah holds the chain** for the others. 10 + 5 = **15**. She pays, and the die shows 14. 10 + 14 + 5 = **29. Success, one extra.** She has 2 Resolve left. The swing stops, and everybody can get past. There's no second swing yet, so the extra is +3 to hold it again next exchange. She draws a card for Support.
+2. **Elena clears the straw** with Command. 1 + 5 = **6. Miss.**
+3. **Samuel** comes in past the held chain and pulls the lever. Beside it, that's 12. 12 + 5 = **17. Success.**
+4. **Theodora makes the trace.** She has practiced it. If this were calm, it would simply work.
 
-1. **Agnes** goes back to the doorway. She has decided the iron guide is what's in the way, and lifts it out. The GM stops her: "It slides easily. As it shifts, you hear Tomas's voice get smaller, as if he's being carried away. Do you go on?" She does. The drive is running, so there are now two separate doorways and the trace can't open. The GM draws for the first time the guide has moved: The Opening, "Something that was closed can now be opened." It makes no sense here and is ignored.
-2. **Marta whistles.** That still works. **Henry** puts the dock line in Tomas's hand. No roll.
-3. **Jonas** remembers the children and runs to the office. Medicine fits, because he's a first-aid man telling people calmly what to do. The family has been warned, which is worth +3. 1 + 5 + 3 = 9 against 12. He spends 1 Resolve and rolls a 6, which counts as 10. **19. Success.** All five are in the street, and Jonas is with them.
-4. **The chain swings at Agnes.** 6 + 3 = 9. It misses.
+   > **What the GM is thinking:** Drive stopped, chain held. Is there "no fire"? Nothing is burning yet, but the straw is still full of sparks. I'll call that pressure, so she rolls at 18.
 
-**Smoke fills the office.** Tick box 2.
+   Her Occult is higher than her rating for the working, so she uses that. 18 + 6 + 5 = **29. Success, one extra.** She sees that the outline hangs from the guide. The GM's private card says the working "does some good beyond what you intended," so a cut on Tomas's palm has closed.
+5. **Beatrice's moment comes.** She walks in and brings Tomas out. **No roll.**
 
-### Exchange 3. World card: A Moment Beyond
+The straw is about to catch. Hannah plays **Buy Us Time** and drags a wet tarpaulin over it. The GM doesn't tick the box. Nobody was watching the office, so Lane has the ledger.
 
-**Warning:** anyone still on this floor when the beams go will be burned.
+### Exchange 2. World card: Let Sleeping Things Lie
 
-1. **Agnes reaches for the lever at last.** She thinks it will stop the fire. The GM says: "As your hand goes to the lever, Tomas's voice almost disappears." On the quay, Henry shouts that he has the rope and to wait for him. Agnes says there isn't time, and pulls it. Jonas is holding Buy Us Time, which would have held the fire for an exchange and given Henry the chance he wanted. He has forgotten about it, and nobody asks.
-2. The guide is out and the drive has stopped, so **the floors come apart.** The chain drops. The rope goes slack in Henry's hands, and the end of it has been cut clean through.
-3. **Henry** pulls Marta back from the edge.
-4. **Jonas** comes round to the quay by the side path.
-5. Agnes stays to search behind the crates, although she has been warned exactly what is coming. **The floor is lost.** She takes serious harm without a roll: "Breathing in smoke, can't run or shout." She stumbles out onto the quay.
+> **GM:** "Two swings now, for anybody at the river end. Tomas is out. Where are you all standing?"
 
-Jonas has his medical bag, training and time, so he treats her without a roll. Because it has been treated, the injury will be gone at the end of the section.
+Everyone walks up the floor, out of reach, and the hook has nobody to hit.
 
-**The end.** The family is alive, and has no home and no wages. Tomas is alive somewhere the characters can't reach from here. The company says he quit. Marta asks, "Is he dead?" The honest answer is that he wasn't, and that they had hold of him. The carbon copy is still in the dispatch box on the quay, and nobody has looked.
+The GM reads the first warning again and leaves out the belt, which has stopped. Elena may try again, because something has changed: Samuel is helping. She rolls another 1. 1 + 5 + 3 = **9**. Walter's home is upstairs, so she pays. The die shows 17, which earns a free 2. 1 + 17 + 2 + 5 + 3 = **28. Success, one extra.** She has 2 Resolve left. There is no fire, and in the office the telephone starts to ring.
 
-Everyone gains 2 Resolve. Agnes and Henry each gain 1 more, because they learned what the guide was for by losing him. Agnes spent 1 and now has 5. Henry has 6. Jonas spent 1 and has 4.
-
-### What was unclear, and what changed
-
-- The draft covered moving the guide while the drive was running, and taking it out after the drive had stopped. Agnes did the first and then stopped the drive. **Fixed:** if the guide is out when the drive stops, the floors come apart then, and the GM warns whoever is about to do it.
-- Nothing said what happened to a rope tied to Tomas. **Fixed:** it is cut clean through.
-- This group could have lost Tomas without understanding why. Agnes was warned twice, and Henry shouted. If you run this, give both warnings to the whole table, so that the other players have a chance to argue. If someone is holding a card that would help, you can remind them to look at their cards.
+**Worth noticing.** Tomas was out in a single exchange and the hook was never rolled, because five people can fill every job at once. The GM had to look after the fifth player. It all rested on one roll: if Hannah had missed, Samuel and Theodora would each have needed 18 to get past the chain.
 
 ---
 
-## What the four runs didn't test
+## What to take from these
 
-- None of them reached the end of exchange 4, the ladder or the winch, and nobody tried clearing the straw.
-- Nobody was burned twice, and nobody played a card on a threat or an injury.
-- Nobody was grievously hurt or dying, and Lane never hurt anyone.
-- Nobody tried the trace under pressure with a good rating, or put the guide back.
-- With only 18 rolls between them, they can't tell you whether the targets are right. The [chances of success](../gm/gm-rules.md#decide-before-the-dice) are a better guide.
+- **Announce everything first.** Say who the hook is swinging at, what it would do, and what the clock does at the end. Then ask.
+- **Roll the hook last, and tick the clock after that.** A success can remove a threat before you touch a die. Finishing the rescue doesn't remove one.
+- **Ask, "Do you go on?"** whenever somebody is about to pay a price you can see and they might not.
+- **These runs left things out.** Nobody used the winch, the ladder or four people on a rope. Lane never fought, and nobody was dying.

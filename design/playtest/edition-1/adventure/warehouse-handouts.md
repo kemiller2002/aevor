@@ -54,7 +54,7 @@ Tell whoever gets Handout B one more thing: "You have done this before," or "You
 
 ## Handout C: The ledger page
 
-*A page ruled in green. The copy on the quay is the same page in blurred blue carbon.*
+*A page ruled in green, or the same page in blurred blue carbon.*
 
 > **RIVER DOOR. WEEK ENDING OCTOBER 8**
 >

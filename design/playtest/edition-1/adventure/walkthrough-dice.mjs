@@ -1,6 +1,9 @@
-// Dice, cards and arithmetic for walkthroughs.md. Run: node walkthrough-dice.mjs
-// Pure functions only. Die number i of a group depends on the group's seed and i, so a run never changes.
-// The choices below (who acts, what they spend) were made by the author. The dice were not.
+// Dice, cards, Resolve and arithmetic for walkthroughs.md. Run: node walkthrough-dice.mjs
+// Each run has one seed. Its dice, World deck and Agency deck are fixed by that seed and used strictly in order.
+// Each choice of action was written down before its die was looked at. B was tried three times: the first two tries stop early.
+// The rule for the hook changed on December 28, after the first draft. Whatever it touched was replayed with the same seeds.
+// Decisions to spend Resolve or play a card came after seeing the roll, as at a table.
+// Pure functions throughout. The only effects are reading the cards and printing at the bottom.
 import { readFileSync } from 'node:fs'
 
 const cards = JSON.parse(readFileSync(new URL('../cards/cards.json', import.meta.url), 'utf8'))
@@ -8,65 +11,135 @@ const mix = h => { const a = Math.imul(h ^ (h >>> 16), 2246822507) >>> 0, b = Ma
 const hash = text => mix([...text].reduce((h, c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261))
 const die = (seed, i) => 1 + hash(`${seed}/die ${i}`) % 20
 const shuffle = (seed, deck, list) => list.map((card, i) => ({ card, key: hash(`${seed}/${deck} ${i}`) }))
-  .toSorted((a, b) => a.key - b.key).map(x => x.card.name)
+  .toSorted((a, b) => a.key - b.key).map(x => x.card)
 
-// One roll under rules.md section 2. Free dice are always taken. Resolve is spent only while short,
-// up to `spend`. The first `countered` paid dice are lost to the other side's counter.
-const resolve = ({ seed, start, bonus, target, spend = 0, countered = 0, card = 0 }) => {
+// ---- events ----
+const scene = where => ({ kind: 'scene', where })
+const world = where => ({ kind: 'world', where })
+const notice = why => ({ kind: 'notice', why })
+const draw = who => ({ kind: 'draw', who })
+const soften = who => ({ kind: 'soften', who })
+// bonus: pairs of [reason, number]. spend: how many Resolve the roller pays for dice.
+// counter: who cancels the first of them. after: [card, number] played on the total.
+// again: a First die card that throws away the first die and rolls a new one.
+const roll = (who, what, bonus, target, more = {}) => ({ kind: 'roll', who, what, bonus, target, spend: 0, ...more })
+
+const sum = list => list.reduce((a, b) => a + b, 0)
+
+// ---- one roll, rules.md section 2. Free dice are always taken; Resolve only while short. ----
+const resolve = (seed, start, { bonus, target, spend, counter, after, again }) => {
   const step = s => {
-    if (s.free) { const face = die(seed, start + s.used); return step({ ...s, used: s.used + 1, total: s.total + face, free: face >= 15, faces: [...s.faces, `${face}`] }) }
+    if (s.free) { const n = die(seed, start + s.used); return step({ ...s, used: s.used + 1, total: s.total + n, free: n >= 15, faces: [...s.faces, `${n}`] }) }
     if (s.total >= target || s.spent === spend) return s
-    if (s.spent < countered) return step({ ...s, spent: s.spent + 1, faces: [...s.faces, '[1 Resolve, countered, no die]'] })
-    const face = die(seed, start + s.used)
-    return step({ ...s, used: s.used + 1, spent: s.spent + 1, total: s.total + Math.max(10, face), free: face >= 15,
-      faces: [...s.faces, `[1 Resolve: ${face}${face < 10 ? ' counts as 10' : ''}]`] })
+    if (counter && s.spent === 0) return step({ ...s, spent: 1, faces: [...s.faces, `[Resolve countered by ${counter}, no die]`] })
+    const n = die(seed, start + s.used)
+    return step({ ...s, used: s.used + 1, spent: s.spent + 1, total: s.total + Math.max(10, n), free: n >= 15,
+      faces: [...s.faces, `[Resolve: ${n}${n < 10 ? ', counts as 10' : ''}]`] })
   }
-  const end = step({ total: bonus, used: 0, spent: 0, free: true, faces: [] })
-  const total = end.total < target ? end.total + card : end.total
+  const end = step({ total: sum(bonus.map(b => b[1])), used: again ? 1 : 0, spent: 0, free: true,
+    faces: again ? [`(${die(seed, start)}, rolled again with ${again})`] : [] })
+  const total = end.total + (after && end.total < target ? after[1] : 0)
   return { ...end, total, success: total >= target, extras: total >= target ? Math.floor((total - target) / 10) : 0 }
 }
 
-const groups = [
-  { name: 'A. The careful group', seed: '1927-A', players: ['Cora', 'Wojtek', 'Hannah', 'Theodora'], rolls: [
-    { who: 'Cora', what: 'reassures Bernice', bonus: 2, why: 'Persuasion 2', target: 12, card: 5, cardName: 'Against the Odds' },
-    { who: 'Hannah', what: 'holds the chain', bonus: 8, why: 'Fighting 5, World 3', target: 18 },
-    { who: 'Lane', what: 'snatches the ledger', bonus: 5, why: 'rating 5', target: 18, spend: 2 }] },
-  { name: 'B. The group that starts a fight', seed: '1927-B', players: ['Hannah', 'Samuel', 'Henry'], rolls: [
-    { who: 'Hannah', what: 'holds the chain', bonus: 5, why: 'Fighting 5', target: 18 },
-    { who: 'Samuel', what: 'pulls Tomas', bonus: 5, why: 'Athletics 5', target: 18 },
-    { who: 'Henry', what: 'knocks Lane down', bonus: 3, why: 'untrained 0, World 3', target: 18, spend: 2, countered: 1 },
-    { who: 'Hannah', what: 'gets the family out', bonus: 2, why: 'Command 2', target: 12, spend: 1 },
-    { who: 'Samuel', what: 'puts out the fire', bonus: 8, why: 'Athletics 5, help 3', target: 18 }] },
-  { name: 'C. The group with no use for magic', seed: '1927-C', players: ['Rosa', 'Samuel', 'Elena', 'Cora'], rolls: [
-    { who: 'Rosa', what: 'protects Bernice', bonus: 5, why: 'Persuasion 5', target: 12 },
-    { who: 'Elena', what: 'gets the family out', bonus: 5, why: 'Command 5', target: 12 },
-    { who: 'Rosa', what: 'bargains with Lane', bonus: 5, why: 'Persuasion 5', target: 18 },
-    { who: 'Elena', what: 'puts out the fire', bonus: 5, why: 'Command 5', target: 18 }] },
-  { name: 'D. The group that makes bad choices', seed: '1927-D', players: ['Agnes', 'Henry', 'Jonas'], rolls: [
-    { who: 'Jonas', what: 'talks to Walter', bonus: 2, why: 'Persuasion 2', target: 18 },
-    { who: 'Agnes', what: 'tries the trace', bonus: 2, why: 'Occult 2', target: 25 },
-    { who: 'Henry', what: 'pulls Tomas', bonus: 0, why: 'untrained 0', target: 18 },
-    { who: 'Echo', what: 'swings at Agnes', bonus: 3, why: 'rating 3', target: 18 },
-    { who: 'Jonas', what: 'gets the family out', bonus: 8, why: 'Medicine 5, preparation 3', target: 12, spend: 1 },
-    { who: 'Echo', what: 'swings at Agnes', bonus: 3, why: 'rating 3', target: 18 }] },
-]
-
-const play = ({ seed, rolls }) => rolls.reduce(({ start, lines }, roll) => {
-  const r = resolve({ ...roll, seed, start })
-  const line = `  ${roll.who} ${roll.what}: ${r.faces.join(' + ')} + ${roll.bonus} (${roll.why})`
-    + `${roll.card && r.success ? ` + ${roll.card} (${roll.cardName})` : ''} = ${r.total} against ${roll.target}. `
-    + `${r.success ? `Success, ${r.extras} extra` : 'Miss'}.${r.spent ? ` Resolve spent: ${r.spent}.` : ''}`
-  return { start: start + r.used, lines: [...lines, line] }
-}, { start: 0, lines: [] }).lines
-
-const report = group => {
-  const agency = shuffle(group.seed, 'agency', cards.agency)
-  const hands = group.players.map((p, i) => `  ${p}: ${agency.slice(i * 2, i * 2 + 2).join(', ')}`)
-  const dealt = group.players.length * 2
-  return [group.name, `  seed ${group.seed}`,
-    `  d20 in order: ${Array.from({ length: 12 }, (_, i) => die(group.seed, i)).join(' ')}`,
-    `  World in order: ${shuffle(group.seed, 'world', cards.world).slice(0, 7).join(', ')}`,
-    ...hands, `  next Agency cards: ${agency.slice(dealt, dealt + 3).join(', ')}`, ...play(group), ''].join('\n')
+// ---- playing a run: every event takes the state and returns the next one ----
+const pay = (left, who, n) => (n ? { ...left, [who]: (left[who] ?? 0) - n } : left)
+const short = left => Object.entries(left).filter(([, n]) => n < 0).map(([who]) => `   !! ${who} has no Resolve for that`)
+const say = (s, ...lines) => ({ ...s, lines: [...s.lines, ...lines] })
+const PLAY = {
+  scene: (s, e) => say(s, `  -- ${e.where}`),
+  world: (s, e, { worldDeck }) => { const c = worldDeck[s.w]
+    return say({ ...s, w: s.w + 1 }, `  -- ${e.where}. World card: ${c.name}. ${c.everyone}. Draw: ${c.draw.join(', ')}`) },
+  notice: (s, e, { worldDeck }) => { const c = worldDeck[s.w]
+    return say({ ...s, w: s.w + 1 }, `     ${e.why}, private World card: ${c.name}. Notice: ${c.notice}`) },
+  draw: (s, e, { agencyDeck }) => say({ ...s, a: s.a + 1 }, `     ${e.who} draws ${agencyDeck[s.a].name}`),
+  soften: (s, e) => { const left = pay(s.left, e.who, 1); return say({ ...s, left }, `     ${e.who} spends 1 Resolve to soften harm. ${left[e.who]} left`, ...short(left)) },
+  roll: (s, e, { seed }) => {
+    const r = resolve(seed, s.d, e)
+    const paid = pay(s.left, e.who, r.spent), left = e.counter && r.spent ? pay(paid, e.counter, 1) : paid
+    return say({ ...s, d: s.d + r.used, left },
+      `     ${e.who} ${e.what}: ${r.faces.join(' + ').replace(') +', ')')}${e.bonus.map(([why, n]) => ` + ${n} (${why})`).join('')}`
+      + `${e.after ? ` + ${e.after[1]} (${e.after[0]})` : ''} = ${r.total} against ${e.target}. `
+      + `${r.success ? `Success${r.extras ? `, ${r.extras} extra` : ''}` : `Miss by ${e.target - r.total}`}.`
+      + `${r.spent ? ` ${e.who} has ${left[e.who]} Resolve left.` : ''}`, ...short(left))
+  },
 }
 
-console.log(groups.map(report).join('\n'))
+const runA = { name: 'A. A good evening', seed: 'walk-A1', players: ['Rosa', 'Samuel', 'Wojtek', 'Cora'], others: { Lane: 2 }, events: [
+  world('Outside'),
+  roll('Rosa', 'offers Bernice real protection', [['Persuasion', 5]], 12),
+  world('In the office'),
+  world('Exchange 1'),
+  roll('Wojtek', 'clears the straw', [['Machinery', 5], ['Walter helps', 3]], 18),
+  roll('Rosa', 'talks Lane out of it', [['Persuasion', 5]], 18),
+  roll('Samuel', 'pulls Tomas, first time', [['Athletics', 5], ['rope made fast', 3]], 12),
+  roll('Cora', 'answers the manager', [['Persuasion', 2]], 18, { again: 'Second Chance' }),
+  roll('The hook', 'swings at Samuel', [['rating', 5]], 18),
+  world('Exchange 2, truck clock 1'),
+  roll('Samuel', 'pulls Tomas, second time', [['Athletics', 5], ['rope made fast', 3]], 12),
+  draw('Samuel'),
+  roll('Wojtek', 'holds the chain', [['Machinery', 5], ['World', 3]], 18),
+  roll('Rosa', 'gets Otto and Frank to wait', [['Persuasion', 5], ['Walter speaks up', 3]], 18, { spend: 1 }),
+  notice('First time the guide moves'),
+] }
+const runB1 = { name: 'B, first try, not used in the text', seed: 'walk-B1', players: ['Hannah', 'Henry', 'Agnes'], others: { Lane: 2 }, events: [
+  world('Outside'),
+  world('Exchange 1'),
+  roll('Hannah', 'holds the chain', [['Fighting', 5]], 18, { spend: 1 }),
+  draw('Hannah'),
+  roll('Agnes', 'pulls the lever', [['Machinery', 2]], 12),
+  roll('Henry', 'grabs the hand', [], 18),
+  world('Exchange 2'),
+  roll('Agnes', 'tries the trace', [['Occult', 2]], 25),
+  notice('First trace'),
+  roll('Hannah', 'calls the family down', [['Command', 2], ['World', 3]], 12),
+] }
+const runB2 = { name: 'B, second try, not used in the text', seed: 'walk-B2', players: ['Hannah', 'Henry', 'Agnes'], others: { Lane: 2 }, events: [
+  world('Outside'),
+  world('Exchange 1'),
+  roll('Hannah', 'holds the chain', [['Fighting', 5]], 18),
+  roll('Agnes', 'pulls the lever', [['Machinery', 2]], 12),
+  roll('Henry', 'grabs the hand', [], 18),
+] }
+const runB = { name: 'B. An evening that goes wrong', seed: 'walk-B3', players: ['Hannah', 'Henry', 'Agnes'], others: { Lane: 2 }, events: [
+  world('Outside'),
+  world('Exchange 1'),
+  roll('Hannah', 'holds the chain', [['Fighting', 5]], 18),
+  roll('Agnes', 'slips past the chain to the lever', [['Stealth', 5]], 18),
+  draw('Agnes'),
+  roll('Henry', 'grabs the hand', [['dock line made fast', 3]], 18),
+  draw('Henry'),
+  roll('The hook', 'swings at Henry, who has played Take Cover', [['rating', 5]], 25),
+  world('Exchange 2'),
+  roll('Agnes', 'tries the trace, only read about', [['Occult', 2], ['World', 3]], 25, { spend: 2 }),
+  notice('First trace'),
+  draw('Agnes'),
+  roll('Hannah', 'calls the family down from the street', [['Command', 2]], 12, { spend: 1 }),
+  world('Exchange 3'),
+  roll('Hannah', 'holds the chain', [['Fighting', 5], ['Henry helps', 3]], 18, { spend: 1 }),
+  roll('The hook', 'second swing, at Agnes', [['rating', 5]], 18),
+] }
+const runC = { name: 'C. Five players', seed: 'walk-C1', players: ['Theodora', 'Samuel', 'Elena', 'Hannah', 'Beatrice'], others: { Lane: 2 }, events: [
+  world('Outside and in the office'),
+  world('Exchange 1'),
+  roll('Hannah', 'holds the chain', [['Fighting', 5]], 18, { spend: 1 }),
+  draw('Hannah'),
+  roll('Elena', 'clears the straw', [['Command', 5]], 18),
+  roll('Samuel', 'pulls the lever', [['Athletics', 5]], 12),
+  roll('Theodora', 'makes the trace, practiced', [['Occult', 5]], 18),
+  notice('First trace'),
+  world('Exchange 2, the fire clock still at 1'),
+  roll('Elena', 'clears the straw again', [['Command', 5], ['Samuel helps', 3]], 18, { spend: 1 }),
+] }
+
+const play = run => {
+  const agencyDeck = shuffle(run.seed, 'agency', cards.agency), worldDeck = shuffle(run.seed, 'world', cards.world)
+  const left = { ...Object.fromEntries(run.players.map(p => [p, 3])), ...run.others }
+  const end = run.events.reduce((s, e) => PLAY[e.kind](s, e, { seed: run.seed, agencyDeck, worldDeck }),
+    { d: 0, w: 0, a: run.players.length * 2, left, lines: [] })
+  return [run.name, `  Seed: ${run.seed}`,
+    ...run.players.map((p, i) => `  ${p} starts with ${agencyDeck.slice(i * 2, i * 2 + 2).map(c => c.name).join(', ')}`),
+    ...end.lines, `  Resolve at the end: ${Object.entries(end.left).map(([w, n]) => `${w} ${n}`).join(', ')}`, `  Dice used: ${end.d}`, ''].join('\n')
+}
+
+console.log([runA, runB1, runB2, runB, runC].map(play).join('\n'))

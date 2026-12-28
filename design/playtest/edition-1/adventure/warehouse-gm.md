@@ -103,7 +103,7 @@ The front door is locked. Walter or Bernice's key can open it. Before the danger
 
 - **The ledger** is on the shelf behind the counter. Opening it earns Handout C.
 - **Tomas's coat** is on its hook, his streetcar fare in the pocket.
-- **The main power switch** is in an iron cabinet behind the counter. Walter has the key. Give Handout D to anyone who looks at the card on its door. Pulling the switch stops the drive and turns out every light in the building. If Walter didn't pull it, he comes down to find out who did. In the dark, anything that needs good light is one step harder without a lamp or flashlight. That includes holding or passing the chain and making the trace.
+- **The main power switch** is in an iron cabinet behind the counter. Walter has the key. Give Handout D to anyone who looks at the card on its door. Pulling the switch stops the drive and turns out every light in the building. If Walter didn't pull it, he comes down to find out who did. In the dark, anything that needs good light is one step harder without a lamp or flashlight. Walter has a lantern. That includes holding or passing the chain and making the trace.
 
 ### Upstairs
 
@@ -214,13 +214,13 @@ If the danger started with the main switch, read this instead:
 
 The echo treats Tomas as the load it was bringing in. It doesn't think or bargain. **It can't be beaten.** Before anyone attacks it, say: "You can tell that nobody is on the end of that chain. There's nothing there to hurt." Then tell them they can slip past, hold it still or stay out of reach.
 
-- **Line:** +5, no Resolve, one threat each exchange. With five or six players it makes two. A hit from the iron hook does **serious harm**.
-- **Where it reaches:** the river end of the loading floor. **While Tomas's hand is showing, it reaches the edge of the quay as well.** The winch, the lever and the rest of the quay are always safe. **Going through the river door, either way, means getting past the chain:** Athletics, Stealth or Machinery at 18, and it's your action. Going around by the street takes three moves and no roll.
-- **Who it goes for:** first, whoever is helping Tomas over the edge, by hand or by guiding a rope. Then anyone else in reach. If it hits the person helping him, Tomas is dragged back to where he started. If he's tied on and nobody is at the edge, it goes for the rope, with the same result. He stays tied on.
+- **Line:** +5, no Resolve. **One swing in exchange 1, and two in every exchange after that.** It's pulling harder. Each swing is a threat. Aim the second at somebody else in reach if there is anyone. A hit from the iron hook does **serious harm**.
+- **Where it reaches:** the river end of the loading floor. **While Tomas's hand is showing, it reaches the edge of the quay as well.** The winch, the lever and the rest of the quay are always safe. **Going through the river door, either way, means getting past the chain:** Athletics, Stealth or Machinery at 18, and it's your action. Going around by the street takes three moves, or one through the side path if the side door is open. No roll.
+- **Who it goes for:** first, whoever is helping Tomas over the edge, by hand or by guiding a rope. Then anyone else in reach. If it hits the person helping him, Tomas is dragged back to where he started, even if they soften the harm. If he's tied on and nobody is at the edge, it goes for the rope, with the same result. He stays tied on.
 - **Say so first:** "The hook is swinging at Samuel. If it lands, it'll break something, and you'll lose your grip on him."
-- **To stop a swing:** hold the chain or block for your friend, both at 18, or finish [getting Tomas out](#ways-to-save-tomas).
+- **To stop a swing:** hold the chain or block for your friend, both at 18, or get out of its reach. **Getting Tomas out doesn't stop a swing you've already announced at his rescuer.** Say so: "You can finish the pull, and the hook will still be coming." After that exchange, with Tomas out, it reaches only the river end of the floor again.
 
-**Holding the chain.** Fighting, Athletics or Machinery at 18. **Success:** the chain does nothing this exchange, and nobody needs a roll to get past it. **Extra:** the same next exchange. **Miss:** it throws you out of the doorway, unhurt. Unlike holding a person, holding it again takes another roll. Tying or cutting it counts as holding it: the next loose chain on the rail takes over. **Buy Us Time** holds back one swing. It comes at the end of the next exchange, along with that exchange's own.
+**Holding the chain.** Fighting, Athletics or Machinery at 18. **Success:** you stop one swing this exchange, and nobody needs a roll to get past the chain. **Extra:** you stop both, or you get +3 to hold it again next exchange. **Miss:** it throws you out of the doorway, unhurt. Unlike holding a person, holding it again takes another roll. You stay on whichever side of the river door you started from. Tying or cutting it counts as holding it: the next loose chain on the rail takes over. **Buy Us Time** holds back one swing. It comes at the end of the next exchange, along with that exchange's own.
 
 ### Stopping the drive
 
@@ -245,7 +245,7 @@ Use the exchanges as a clock. **Read the warning at the start of the exchange, b
 | **3** | "The heat is hard to stand in. Anyone still on this floor when the roof beams go will be burned." | **The floor is lost.** Anyone still on it takes serious harm, without a roll, to their breathing, and gets out onto the quay. |
 | **4** | "The frame of the river door is burning. When it falls, whatever is in that doorway is gone." | **The frame falls** and the two floors come apart. If Tomas is still inside, he is stranded. |
 
-**To prevent the fire, clear the straw in exchange 1 and stop the drive by the end of exchange 2.** Then put the clock away and go to [If there is no fire](#if-there-is-no-fire). If only one is done:
+**To prevent the fire, clear the straw in exchange 1 and stop the drive by the end of exchange 2.** Until the straw has been cleared, it counts as a fire, even before it catches. Then put the clock away and go to [If there is no fire](#if-there-is-no-fire). If only one is done:
 
 - **Straw cleared, drive still running at the end of exchange 2:** the crates catch then. In exchange 3, read the warning for exchange 2 and carry on from there, one exchange later than usual.
 - **Drive stopped, straw not cleared in exchange 1:** the straw catches anyway. Stopping the drive doesn't put the fire out.
@@ -268,7 +268,7 @@ Use the exchanges as a clock. **Read the warning at the start of the exchange, b
 
 ### Getting the family out
 
-You can call up the stairs from the office without climbing them.
+You can call up the stairs from the office without climbing them, or to the lit window from the street.
 
 - **Before the danger starts,** Ruth will bring them down for anyone Walter trusts. No roll. It's a [slow job](#how-much-time-is-there) of ten minutes.
 - **You agreed a plan with Walter before the danger started:** they are all out in the street by the end of exchange 1, and Walter is back in exchange 2. No roll.
@@ -278,7 +278,7 @@ You can call up the stairs from the office without climbing them.
 
 ## If there is no fire
 
-Use this if the players prevented the fire, or put it out and stopped the drive, with Tomas still inside. It's a good result, and nobody upstairs is in danger. **Don't start another fire.**
+Use this when the drive has stopped and there's no fire, whether or not Tomas is out. It's a good result, and nobody upstairs is in danger. **Don't start another fire.**
 
 **As soon as the drive has stopped and there's no fire, the office telephone rings.** It's the manager. A watchman across the river has told him the machine has stopped. "Who is this? Where's Walter?" If anybody mentions a doorway, he thinks they're drunk. Two men are on their way with a truck, to shut and padlock the river door. **To shut it, they have to take out the iron guide,** because the bar goes there. Walter knows that, and says so.
 
@@ -292,7 +292,7 @@ Start this clock with the first exchange after the telephone rings.
 | **2** | "They're in the office, asking for Walter and the ledger." | They come onto the loading floor. |
 | **3** | "One of them is kneeling at the sill with a crowbar." | **The guide comes out and the floors come apart.** If Tomas is still inside, he is stranded. |
 
-**The two men,** Otto and Frank, are ordinary (+2, no Resolve, minor harm, one threat between them). They think it's about a broken door, and they give up if a fight stops being worth it. Persuasion, Command or Deception at 18 gets them to wait, with +3 if Walter or Bernice speaks up. An extra gets them to help haul. Seeing the hand does it without a roll, and then they can't get out of the building fast enough. If Tomas is already out, they want everybody gone, the ledger, and the door locked.
+**The two men,** Otto and Frank, are ordinary (+2, no Resolve, minor harm, one threat between them). They think it's about a broken door, and they give up if a fight stops being worth it. Persuasion, Command or Deception at 18 gets them to wait, with +3 if Walter or Bernice speaks up. An extra gets them to help haul. Seeing the hand does it without a roll, and then they can't get out of the building fast enough. **If Tomas is already out,** the danger is over once the hook has landed or missed, and you can stop using exchanges. The men still come. They want everybody gone, the ledger, and the door locked, so the players have a few minutes to decide about the guide and the family.
 
 Keep using exchanges while the chain, Lane or the truck threatens somebody. Otherwise go back to one World card for each scene. **Bring up these unsettled things one at a time:**
 
@@ -320,7 +320,7 @@ Keep using exchanges while the chain, Lane or the truck threatens somebody. Othe
 | | |
 |---|---|
 | **Does** | The matching threshold trace draws the second doorway where people can see it. **If the drive has also stopped and the guide is in its groove**, the outline keeps still, and people can walk through until one of those things changes. |
-| **Needs** | Chalk, a plumb line, the door frame, the guide in its groove, and someone with the method. |
+| **Needs** | Chalk (there's a dockers' stub on the sill), a plumb line (any weight on a string), the door frame, the guide in its groove, and someone with the method. |
 | **Where and when** | At the river door, from the loading floor side, while the two floors are joined. |
 | **Leaves behind** | Chalk lines that shine faintly until the floors come apart. |
 | **Who can notice** | The same something on the other side. |
@@ -360,7 +360,7 @@ Anyone who looks at the sill can see where the guide is. It never moves by itsel
 **As soon as someone starts to move it, stop them and say:** "It slides easily. As it shifts, you hear Tomas's voice get smaller, as if he's being carried away. Do you go on?" (If he's already out, it's the works whistle on the far side that fades. Say that nobody is blowing it.)
 
 - **Moved or taken out while the drive is running:** there are two separate doorways, and the trace can't open. Nobody is stranded yet, and whistling still works. Putting it back is Machinery at 12 if someone has held the chain this exchange, and 18 if nobody has. A miss costs the exchange, and they can try again. **If the guide is out of its groove when the drive stops, the floors come apart at that moment.** Warn whoever is about to stop it: "As your hand goes to the lever, Tomas's voice almost disappears." Then let them choose.
-- **Nudged while the drive is stopped:** the chain goes slack and the second marks fade in the water. Let go, and both come back. Tell them this freely. Holding it takes an action each exchange. Until you let go, an open doorway can't be crossed and the call does nothing. Nobody is stranded unless the guide comes right out.
+- **Nudged while the drive is stopped:** the chain goes slack and the second marks fade in the water. Let go, and both come back. Tell them this freely. If they ask what pulling it right out would do, say that they won't know until they do it, and that they may not be able to undo it. Holding it takes an action each exchange. Until you let go, an open doorway can't be crossed and the call does nothing. Nobody is stranded unless the guide comes right out.
 - **Taken out while the drive is stopped:** the two floors come apart for good. The chain drops and hangs still. **Anyone on the other side is stranded**, and a rope tied to them is cut clean through. Once Tomas is out, this ends it cleanly.
 
 ### Who notices?
@@ -383,7 +383,7 @@ One person whistles, and another takes his hand and pulls. **Athletics at 18, or
 
 ### 2. Open the doorway
 
-Someone makes [the trace](#the-trace), somebody [stops the drive](#stopping-the-drive), and the guide stays where it is. In any order. Then anyone at the river door on the loading floor spends one action to walk in and bring Tomas out. **No roll.** The chain can't stop them. It can happen in the same exchange as the trace, if they act in that order, until the floor is lost.
+Someone makes [the trace](#the-trace), somebody [stops the drive](#stopping-the-drive), and the guide stays where it is. In any order. Then anyone at the river door on the loading floor spends one action to walk in and bring Tomas out. **No roll.** The chain can't keep them from walking through, but a swing can still hurt them. It doesn't drag Tomas back. They come out on the loading floor, where a fire can still hurt them both. It can happen in the same exchange as the trace, if they act in that order, until the floor is lost.
 
 ### 3. Tie him on
 

@@ -22,7 +22,7 @@ Start with the [GM quick start](gm/gm-quick-start.md). It tells you what to read
 |---|---|---|
 | [Rules](rules/rules.md) | [GM summary sheet](print/out/gm-summary.pdf) | [Magic for GMs](rules/magic-for-gms.md) |
 | [GM rules](gm/gm-rules.md) | [Warehouse reference](adventure/warehouse-reference.md) | [Examples](examples/README.md) |
-| [The Warehouse That Remembered](adventure/warehouse-gm.md) | [Player reference](print/out/player-reference.pdf) | [Four sample runs of the adventure](adventure/walkthroughs.md) |
+| [The Warehouse That Remembered](adventure/warehouse-gm.md) | [Player reference](print/out/player-reference.pdf) | [Three simulated runs of the adventure](adventure/walkthroughs.md) |
 
 ## If your group wants to go on
 

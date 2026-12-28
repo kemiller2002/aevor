@@ -69,7 +69,7 @@ If the players come up with something that really does end it, let them have it.
 
 1. Turn over a World card. Read the first two lines aloud.
 2. Announce every threat: who, to whom and what it would hurt. Put a token by each target.
-3. Let every player act.
+3. Let every player act. After a success, check the two kinds of action on the World card. If theirs fits, hand them an Agency card, once each for every World card. Nobody keeps more than three.
 4. Roll the threats that are left, at 18 (12 if the target can't defend themselves, one step harder for cover).
 5. Move the danger forward: fire spreads, the car pulls away.
 

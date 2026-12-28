@@ -22,8 +22,8 @@ The same serious injury twice becomes grievous. ☐ Drive stopped ☐ Fire out �
 | **Marta** | Her brother | Whistles the call once an exchange without using a player's action |
 | **Bernice** | Her job | Persuasion 18, or 12 with real protection. Extra: office key. Miss: she leaves |
 | **Walter** | Family safe | No roll with Bernice or a good plan for the family, else 18. Back the exchange after they're out |
-| **Lane** | The ledger | +5, 2 Resolve, minor harm. Takes the ledger in exchange 1 (front door, or breaks its window), leaves in 2. Stop him: 18. Held once, he tries to break free. Gives up if held again, or after one serious harm |
-| **Echo** | The load | +5, one threat (two with 5 or 6 players), **serious harm**. Goes for whoever helps Tomas at the edge, or the rope, and drags him back. Can't be beaten: say so |
+| **Lane** | The ledger | +5, 2 Resolve **(spend it to cancel theirs)**, minor harm. Takes the ledger in exchange 1 (front door, or breaks its window), leaves in 2. Stop him: 18. Held once, he tries to break free. Gives up if held again, or after one serious harm |
+| **Echo** | The load | +5, **one swing in exchange 1, two after that, serious harm.** Whoever helps Tomas at the edge, or the rope, and it drags him back. A hold stops one. It still lands after the last pull. Can't be beaten: say so |
 
 ## Targets
 
