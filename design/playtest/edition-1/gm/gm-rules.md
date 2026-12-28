@@ -120,6 +120,18 @@ Before a working appears in play, write six lines and don't change them:
 
 End it when a real question has been answered or left behind. Go round the table once and ask what changed and what it cost. Give everyone 2 Resolve, and 1 more to anyone who learned something important by risking or losing something. Treat injuries, make improvements and trade cards. If you like, turn over a World card and use its **Later** line for something the world does next.
 
+## Small questions that come up
+
+- **Can I move twice?** Yes. Your action can be a second move.
+- **Can I carry something heavy?** It takes your action, and you move one area with it. A very heavy thing takes two people.
+- **Do people we've rescued need leading?** They walk one area an exchange if somebody has told them where to go. They can carry or hold things too, if they've agreed to help. Harm hurts them the same as anybody.
+- **I talked him down. Does his threat still happen?** No, unless it was already under way.
+- **Can someone else roll for the extra we missed?** No. That question is settled until something changes.
+- **Does a clock count as pressure on a working?** Only if the danger can reach the person doing it before the exchange ends.
+- **What if there are several opponents beside a great one?** Keep it to about one threat for each player in the exchange.
+- **Does an opponent who comes back have their Resolve?** Yes, all of it. Their injuries heal at the same speed as the players'.
+- **Do we keep our Agency cards between sections?** Yes, whatever you're holding.
+
 ## If you're stuck
 
 - **A rule is missing.** Pick the closest one here, say it aloud, use it for the rest of the night and write it down for us.

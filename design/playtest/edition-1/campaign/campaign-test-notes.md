@@ -34,7 +34,7 @@ One group is one example. A group that comes back three times already likes some
 
 ## Rule gaps found in the cold read
 
-The [cold read](cold-read.md) ran into these. The rules haven't been changed. Write down what your GM did.
+The [cold read](cold-read.md) ran into these. Most now have an answer in the [GM rules](../gm/gm-rules.md#small-questions-that-come-up). Write down what your GM did.
 
 - **Two areas in one exchange.** Can a player spend their action on a second move? The rules only say you can also move.
 - **People the GM plays.** Do rescued people walk by themselves, and can they carry, hold or haul without using a player's action? Do they take harm from the cold?
