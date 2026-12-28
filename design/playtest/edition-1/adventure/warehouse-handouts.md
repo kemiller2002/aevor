@@ -46,6 +46,8 @@ Tell whoever gets Handout B one more thing: "You have done this before," or "You
 > If a second outline appears, ask somebody else to watch the machinery. I could never watch both.
 >
 > It works only at a door where the marks are already doubled. Look for them in glass or in water.
+>
+> This is the fourth such door I've found. Nobody I asked had made any of them.
 
 ---
 
@@ -57,11 +59,11 @@ Tell whoever gets Handout B one more thing: "You have done this before," or "You
 >
 > | Day | Goods | Consigned to | Deliver to | Landed |
 > |---|---|---|---|---|
-> | Mon. | 14 crates, machine parts | Tellwright Sundries | N. side office | Yes, T. |
-> | Wed. | 14 crates, dry goods | Tellwright Sundries | W. side yard | Yes, T. |
-> | Thu. | 14 crates, crockery | Tellwright Sundries | S. side store | Yes, T. |
-> | Fri. | 14 crates, machine parts | Tellwright Sundries | N. side office | 13 landed, T. |
-> | Fri. 5:58 | Crate 14 | same | same | *On the chain. Not landed.* |
+> | Mon. 3 | 14 crates, machine parts | Tellwright Sundries | N. side office | Yes, T. |
+> | Wed. 5 | 14 crates, dry goods | Tellwright Sundries | W. side yard | Yes, T. |
+> | Thu. 6 | 14 crates, crockery | Tellwright Sundries | S. side store | Yes, T. |
+> | Fri. 7 | 14 crates, machine parts | Tellwright Sundries | N. side office | 13 landed, T. |
+> | Fri. 7, 5:58 | Crate 14 | same | same | *On the chain. Not landed.* |
 >
 > *In the margin, in a different hand:* Same weight every time. Machine parts don't weigh the same as crockery. Ask? T.
 
@@ -75,7 +77,7 @@ Tell whoever gets Handout B one more thing: "You have done this before," or "You
 >
 > **MAIN SWITCH** stops drive and all lamps.
 >
-> **RIVER DOOR.** Keep iron guide in sill when door is in use.
+> **RIVER DOOR.** Iron guide slides in sill. Leave it seated. Door jams if it shifts.
 >
 > *Belt slipping again. Told them Tuesday. W.*
 

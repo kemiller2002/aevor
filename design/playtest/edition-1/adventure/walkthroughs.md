@@ -19,6 +19,8 @@ The characters are from the [ready-made set](../characters/README.md). A die in 
 
 ---
 
+**These were run on the version of December 27.** On December 28 two blind tables led to changes: the lever needs a roll, Lane fights to get loose the first time he's held, and the manager telephones when things go quiet. A few steps below would now go differently.
+
 ## A. A careful group
 
 **Players:** Cora Whitfield, Wojtek Nowicki, Hannah Lindqvist, Theodora Kallas. Theodora has practiced the trace, so she starts with the field note.

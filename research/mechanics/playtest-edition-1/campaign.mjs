@@ -8,7 +8,7 @@ export const CAMPAIGN = {
   sections: 12, usual: 18,
   rolls: 8,                                   // rolls that matter, per person, per section, outside fights
   targets: [[12, .3], ['usual', .6], [25, .1]],
-  uses: [['best', .5], ['second', .3], ['other', .2]], // which rating a roll calls for
+  uses: [['best', .5], ['second', .3], ['other', .12], ['odd', .08]], // which rating a roll calls for
   vital: .35,                                 // share of rolls a careful player thinks are worth Resolve
   fights: [[1, .7], [2, .15], [0, .15]],      // fights in a section
   hurts: .4,                                  // share of injuries that affect a given kind of action
@@ -23,10 +23,10 @@ const FOES = [
 
 // How four kinds of player use Resolve. `spend` is what they use on rolls that matter, `keep` what they hold back.
 export const PLAYERS = {
-  bold:     { spend: 'any', keep: 0 },
-  balanced: { spend: 'vital', keep: 1 },
-  careful:  { spend: 'vital', keep: 2 },
-  hoarder:  { spend: 'never', keep: 99 },
+  bold:     { spend: 'any', keep: 0, fight: 'free' },
+  balanced: { spend: 'vital', keep: 1, fight: 'keep1' },
+  careful:  { spend: 'vital', keep: 2, fight: 'keep1' },
+  hoarder:  { spend: 'never', keep: 99, fight: 'hoard' },
 }
 const pick = (u, table) => table.reduce(([found, left], [value, p]) => found !== undefined ? [found, left] : left < p ? [value, 0] : [undefined, left - p], [undefined, u])[0] ?? table.at(-1)[0]
 const step = target => target < 18 ? 18 : target < 25 ? 25 : 32
@@ -42,7 +42,9 @@ const oneRoll = (rng, cfg) => ({ p, log }) => {
   const { spend, keep } = PLAYERS[p.style]
   const budget = spend === 'any' || (spend === 'vital' && vital) ? Math.max(0, p.resolve - keep) : 0
   const target = hurt ? step(base) : base
-  const { total, spent } = act(rng, { rating: p[use], target, budget, cap: 2 })
+  // 'odd' is something you never trained for, unless one of your extra +2s happens to cover it (one in four each).
+  const rating = use === 'odd' ? (rng() < Math.min(1, p.extra / 4) ? 2 : 0) : p[use]
+  const { total, spent } = act(rng, { rating, target, budget, cap: 2 })
   return { p: { ...p, resolve: p.resolve - spent }, log: log.concat({ won: total >= target, vital, paid: spent }) }
 }
 const manyRolls = (rng, cfg, p, n) => Array.from({ length: n }).reduce(oneRoll(rng, cfg), { p, log: [] })
@@ -50,16 +52,15 @@ const manyRolls = (rng, cfg, p, n) => Array.from({ length: n }).reduce(oneRoll(r
 // After a fight: friends treat the dying. Someone with Medicine is in the group. A death needs time to run out.
 const rescue = (rng, cfg, end, f) => {
   if (f.harm !== 3) return { saved: true, resolve: f.resolve }
-  const helpers = end.party.filter(x => !x.down), late = end.round - 1 - f.dyingSince
+  const helpers = end.party.filter(x => !x.down), purse = Math.max(0, ...helpers.map(x => x.resolve)), late = end.round - 1 - f.dyingSince
   if (!helpers.length) return { saved: false, resolve: f.resolve }
   if (late <= 0) return { saved: true, resolve: f.resolve }
   // The fight went on: one attempt at 18 before time runs out, and one more for each point used to hold on.
-  const tries = 1 + Math.min(f.resolve, late), n = Array.from({ length: tries }, () => act(rng, { rating: 2, target: cfg.usual, budget: 1, cap: 1 }).total >= cfg.usual).indexOf(true)
+  const tries = 1 + Math.min(f.resolve, late), n = Array.from({ length: tries }, () => act(rng, { rating: 2, target: cfg.usual, budget: Math.min(1, purse), cap: 1 }).total >= cfg.usual).indexOf(true)
   return n < 0 ? { saved: false, resolve: f.resolve - (tries - 1) } : { saved: true, resolve: f.resolve - n }
 }
 const oneFight = (rng, cfg) => ({ group, log }) => {
-  const people = group.map(p => ({ fight: p.fighter ? p.best : p.second, resolve: p.resolve, weapon: p.weapon, harm: -1, minors: 0, hits: [], spent: 0, down: false, hurt: affects(rng, cfg, p.wounds) }))
-  // One spending habit for the table in a fight: most people keep one point back when they are being shot at.
+  const people = group.map(p => ({ fight: p.fighter ? p.best : p.second, resolve: p.resolve, weapon: p.weapon, harm: -1, minors: 0, hits: [], spent: 0, down: false, spend: PLAYERS[p.style].fight, hurt: affects(rng, cfg, p.wounds) }))
   const end = fight(rng, RULES, { people, ratings: people.map(p => p.fight), foes: pick(rng(), FOES), usual: cfg.usual, spend: 'keep1', perThreat: 2, hurts: cfg.hurts })
   const after = group.map((p, i) => { const f = end.party[i], r = rescue(rng, cfg, end, f)
     const fresh = f.hits.filter(h => h === 1 || h === 2).concat(f.harm === 3 && r.saved ? [2] : []).map(level => ({ level, left: level }))

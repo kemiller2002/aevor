@@ -30,12 +30,15 @@ Four players: two at +5, two at +2, 3 Resolve each, keeping one back.
 | 8 thugs | 1.2 | 100% | 16% | 0% | 5.9 |
 | Lane-like courier (+5, 2 Resolve) and 2 thugs | 1.1 | 100% | 18% | 0% | 4.7 |
 | 3 important opponents | 2.0 | 100% | 23% | 0% | 6.1 |
-| Great opponent | 4.3 | 93% | 49% | 9% | 7.6 |
-| Great opponent, everything aimed at one player | 5.1 | 81% | 52% | 23% | 7.6 |
-| Great opponent, nobody spends Resolve | 6.1 | 63% | 87% | 70% | 0 |
+| Great opponent, 2 threats | 2.0 | 99% | 28% | 2% | 5.3 |
+| Great opponent, 3 threats | 3.7 | 95% | 48% | 7% | 7.4 |
+| Great opponent, everything aimed at one player | 2.6 | 94% | 31% | 9% | 5.4 |
+| Great opponent, nobody spends Resolve | 4.3 | 82% | 75% | 54% | 0 |
 | 4 thugs, nobody has Resolve | 2.2 | 100% | 25% | 15% | 0 |
 
 "Win" means the other side is out or has run. The first column counts rounds of enemy threats faced, so a fight won before any threat lands counts as 0.
+
+**Corrected on December 28.** An independent recheck found two faults in the model: great opponents softened serious harm, which the rules say they usually don't, and could spend the same Resolve twice. The great-opponent rows above are the corrected ones.
 
 These figures were made before the red team's changes. Of those, only one touches this model: a second serious harm to the same thing now becomes grievous. The model doesn't track which part is hurt, so real groups may see slightly more grievous harm than this.
 

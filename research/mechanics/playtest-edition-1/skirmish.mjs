@@ -44,8 +44,8 @@ const exchange = (rng, rules, sc, state) => {
   const afterAttacks = attackers.filter(i => !blockers.has(i)).reduce((st, i) => {
     const p = st.party[i], foe = up(st.foes)[0]
     if (!foe) return st
-    const budget = sc.spend === 'free' ? p.resolve : sc.spend === 'keep1' ? Math.max(0, p.resolve - 1) : 0
-    const target = harder(foe.cover ? 25 : foe.target ?? sc.usual ?? 18, p.hurt)
+    const habit = p.spend ?? sc.spend, budget = habit === 'free' ? p.resolve : habit === 'keep1' ? Math.max(0, p.resolve - 1) : 0
+    const plain = foe.target ?? sc.usual ?? 18, target = harder(foe.cover ? 25 : plain, p.hurt)
     if (p.hurt >= 2) return st // a grievous injury to the fighting arm: no attack
     const { total, spent } = act(rng, { rating: p.fight, target, budget, cap: rules.cap })
     const party = patch(st.party, p, { resolve: p.resolve - spent, spent: p.spent + spent })
@@ -54,7 +54,7 @@ const exchange = (rng, rules, sc, state) => {
     const needed = foe.named ? 2 : 1, extras = rules.cuts ? rules.cuts.filter(c => total - target >= c).length : Math.floor((total - target) / rules.step)
     const stopped = extras > Math.max(0, needed - w.base)
     const armoured = raw - (foe.armour ?? 0)
-    const soaks = foe.named && foe.resolve > 0 && armoured >= 1 && rules.soak
+    const soaks = foe.named && foe.resolve > 0 && armoured >= (foe.great ? 2 : 1) && rules.soak // great foes usually let serious harm through
     const level = armoured - (soaks ? 1 : 0)
     const minors = foe.minors + (level === 0 ? 1 : 0)
     // Great foe: each serious harm removes one threat; out when grievous or no threats remain. Minor harm does nothing.
@@ -73,7 +73,10 @@ const exchange = (rng, rules, sc, state) => {
   const makers = [...announced.filter(f => f.named).flatMap(f => Array(f.threats ?? 1).fill(f)), ...announced.filter(ordinary).filter((_, i) => i % sc.perThreat === 0)]
   const threats = makers.map(f => afterAttacks.foes[(rules.landing === 'after' ? afterAttacks.foes : state.foes).indexOf(f)]).filter(f => !f.stopped)
   const blocksLeft = [...blockers]
-  return threats.reduce((st, foe, n) => {
+  // Each maker is looked up again as its threat resolves, so Resolve spent on one threat is gone for the next.
+  const seats = threats.map(f => afterAttacks.foes.indexOf(f))
+  return seats.reduce((st, seat, n) => {
+    const foe = st.foes[seat]
     const alive = up(st.party); if (!alive.length) return { ...st, over: true }
     const victimIdx = st.party.indexOf(alive[sc.focus ? 0 : (n + st.round) % alive.length])
     const blockerIdx = rules.block === 'none' ? undefined : blocksLeft.shift()
@@ -85,7 +88,7 @@ const exchange = (rng, rules, sc, state) => {
     const target = sc.cover ? 25 : sc.usual ?? 18
     const hit = guard && rules.block === 'replace' ? { total: target + 5, spent: 0 }
       : act(rng, { rating: foe.fight, target, budget: foe.resolve, cap: 1 })
-    const foes = patch(st1.foes, st1.foes[state.foes.length === 1 ? 0 : st1.foes.indexOf(foe)], { resolve: foe.resolve - hit.spent })
+    const foes = patch(st1.foes, foe, { resolve: foe.resolve - hit.spent })
     if (hit.total < target) return { ...st1, foes }
     const w = WEAPON[foe.weapon], raw = levelFor(rules, hit.total - target, w.base, w.ceiling)
     const v = st1.party[victimIdx], soaks = rules.soak && v.resolve > 0 && raw >= 2 && sc.spend !== 'none'

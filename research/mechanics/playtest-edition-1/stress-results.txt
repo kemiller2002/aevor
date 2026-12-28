@@ -7,14 +7,14 @@ eight thugs with guns, all on one player               1.3     100      29      
 eight thugs, fanatics who never run                    3.1     100      25             0         7.2
 three named: spread                                    2.0     100      23             0         6.0
 three named: all on one player                         2.1     100      25             1         6.1
-great foe: spread                                      4.3      93      48             8         7.6
-great foe: all on one player                           5.1      81      52            23         7.6
-great foe, one player blocks, all on one player        4.7      89      35            11         7.4
-great foe, everyone at +5 with guns                    1.6     100      23             1         5.0
-great foe, everyone at +2 with clubs                   4.8      90      54            12         8.2
-great foe, party starts with 1 Resolve                 6.0      86      72            27         2.2
-great foe, party starts with 5 Resolve                 3.3      98      41             2         10.0
-great foe +8 rating                                    4.4      92      52            12         7.7
+great foe: spread                                      2.0      99      28             2         5.3
+great foe: all on one player                           2.6      94      31             9         5.4
+great foe, one player blocks, all on one player        2.2      96      14             4         5.0
+great foe, everyone at +5 with guns                    0.5     100       8             0         2.9
+great foe, everyone at +2 with clubs                   2.5      97      34             4         6.3
+great foe, party starts with 1 Resolve                 3.9      94      55            14         1.5
+great foe, party starts with 5 Resolve                 1.6     100      24             0         6.1
+great foe +8 rating                                    2.0      99      28             2         5.3
 eight thugs, party at +8 with 6 Resolve (late campaign) 1.1     100      14             0         4.9
 
 One action at 18 / 25 / 32: percent success and percent with one or more extras, no Resolve

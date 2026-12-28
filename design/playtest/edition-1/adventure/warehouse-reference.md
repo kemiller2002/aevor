@@ -22,7 +22,7 @@ The same serious injury twice becomes grievous. ☐ Drive stopped ☐ Fire out �
 | **Marta** | Her brother | Whistles the call once an exchange without using a player's action |
 | **Bernice** | Her job | Persuasion 18, or 12 with real protection. Extra: office key. Miss: she leaves |
 | **Walter** | Family safe | No roll with Bernice or a good plan for the family, else 18. Back the exchange after they're out |
-| **Lane** | The ledger | +5, 2 Resolve, minor harm. Takes the ledger in exchange 1 (front door, or breaks its window), leaves in 2. Stop him: 18. Gives up if cornered without it or after one serious harm |
+| **Lane** | The ledger | +5, 2 Resolve, minor harm. Takes the ledger in exchange 1 (front door, or breaks its window), leaves in 2. Stop him: 18. Held once, he tries to break free. Gives up if held again, or after one serious harm |
 | **Echo** | Nothing | +3, one threat at the river door, minor harm and a shove. Can't be beaten: say so |
 
 ## Targets
@@ -30,6 +30,7 @@ The same serious injury twice becomes grievous. ☐ Drive stopped ☐ Fire out �
 | Action | Target | If they miss |
 |---|---|---|
 | Get past the chain and pull the lever, or hold the chain | 18 | Driven back, unhurt |
+| Pull the lever, coming by the side door | 12 | Sticks halfway |
 | Clear the straw (exchange 1) | 18 | Exchange lost |
 | Put out the fire (2 and 3) | 18 | Fall back, or stand: hands burned, clock waits |
 | Family out by the stairs (by ladder) | 12, no roll if planned (18) | Half still on the stairs (exchange lost) |
@@ -49,6 +50,8 @@ The same serious injury twice becomes grievous. ☐ Drive stopped ☐ Fire out �
 | ☐ Second doorway | Reflection, field note | ☐ He never quit | Envelope, ledger, carbon, coat |
 | ☐ Belt and lever | Smell, Walter, cabinet card | ☐ False goods | Ledger, carbon on the quay, Lane |
 
-**The guide.** Warn first: "Tomas's voice gets smaller. Do you go on?" ☐ In ☐ Moved, drive running: trace won't open, the call still works ☐ Out with the drive stopped: **floors part, anyone inside is stranded**. World card, **Notice** line, privately: ☐ first trace ☐ first time the guide moves
+**If it goes quiet, the telephone rings:** the manager is sending two men with a padlock in half an hour. **The company knows nothing about the doorway.**
+
+**The guide.** Nudged with the drive stopped, the chain slackens. Warn first: "Tomas's voice gets smaller. Do you go on?" ☐ In ☐ Moved, drive running: trace won't open, the call still works ☐ Out with the drive stopped: **floors part, anyone inside is stranded**. World card, **Notice** line, privately: ☐ first trace ☐ first time the guide moves
 
 **At the end.** Tomas: ............................ Family: ............................ Ledger, carbon: ............................ Lane: ............................ Doorway: ☐ open ☐ closed. What noticed: ............................ Injuries, promises: ............................ Everyone +2 Resolve. +1 more: ............................ Next lead: ............................

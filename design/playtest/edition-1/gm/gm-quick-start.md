@@ -19,6 +19,16 @@ That is about an hour and a quarter of reading. **Short of time?** You can skip 
 
 Send your players the [player quick start](../player-quick-start.md) and the player introduction. Don't send them anything else from the adventure folder.
 
+## Prejudice in 1927
+
+Chicago in 1927 was unfair in ways some of your players know from their own families. Black Chicagoans were turned away from hotels, restaurants and homes, and police arrested them more readily. Immigrants, women and disabled people met closed doors too. You don't have to put any of that in your game.
+
+Before you start, ask how much people want. **None:** it doesn't come up. **Background:** everyone knows it's there, and nobody is insulted in play. **In a scene:** it matters, because the player whose character faces it asked for that. Let people answer privately, and go with whoever wants least. Anyone can change their answer later.
+
+Whatever you choose, don't use slurs. Don't raise a target or hide a clue because of who a character is. If somebody in the story is prejudiced, say so in one sentence and move on. Never ask a player to explain their own history to the table.
+
+These characters have work, friends and plans. Start there.
+
 ## The first 15 minutes
 
 1. **Say hello, and tell them what this is.** "I'm new at this, and so are these rules. If something confuses us, we'll pick an answer and write it down." Say that anyone can stop or skip a scene without explaining. (2 minutes)

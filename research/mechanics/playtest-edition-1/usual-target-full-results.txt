@@ -6,16 +6,16 @@ gunfight in the open, 4 gunmen                  100 100 |   2   3 |   0   0 |   
 gunfight, both in cover                         100 100 |   2   2 |   0   0 |   3   3 |   5.1   5.1 
 named courier (+5, 2 Resolve) and 2 thugs       100 100 |  17  18 |   0   0 |  21  22 |   4.7   3.6 
 three named duellists (+5, 1 Resolve)           100 100 |  23  25 |   0   0 |  23  24 |   6.0   4.9 
-creature: +5, tough hide, 2 threats, 2 Resolve   98  98 |  38  39 |   4   3 |  44  46 |   6.6   5.7 
-great foe: hide, 2 threats, 4 Resolve            93  96 |  49  48 |   9   6 |  59  59 |   7.6   6.7 
-great foe, party of six                          90  95 |  63  60 |  15  11 |  62  58 |  12.9  11.7 
-great foe, party of three                        93  95 |  48  48 |   9   7 |  65  67 |   5.9   5.2 
-great foe, nobody spends                         64  67 |  87  82 |  69  67 |  84  80 |   0.0   0.0 
-great foe, 3 threats, 4 Resolve                  84  89 |  69  65 |  22  16 |  78  76 |   9.2   8.3  *
-great foe, 3 threats, no hide                   100 100 |  27  28 |   1   1 |  34  36 |   4.1   3.3 
-great foe at target 25                           99  99 |  24  26 |   2   3 |  29  32 |   5.0   5.1 
-great foe, party blocks with one                 84  89 |  57  56 |  20  15 |  66  65 |   8.9   8.0  *
-creature, all attack with +5                    100 100 |  14  16 |   0   0 |  17  19 |   4.0   3.1 
+creature: +5, tough hide, 2 threats, 2 Resolve   99 100 |  26  28 |   1   1 |  31  33 |   5.2   4.4 
+great foe: hide, 2 threats, 4 Resolve            99  99 |  28  28 |   2   1 |  34  35 |   5.3   4.5 
+great foe, party of six                          99  99 |  38  34 |   4   2 |  33  31 |   9.6   8.2 
+great foe, party of three                        98  98 |  31  30 |   3   3 |  43  45 |   4.4   3.8 
+great foe, nobody spends                         82  85 |  75  68 |  54  49 |  68  61 |   0.0   0.0  *
+great foe, 3 threats, 4 Resolve                  96  97 |  49  47 |   7   6 |  57  56 |   7.4   6.5 
+great foe, 3 threats, no hide                   100 100 |  10  11 |   0   0 |  12  12 |   2.8   2.1 
+great foe at target 25                          100 100 |   4   4 |   0   0 |   5   6 |   3.0   3.0 
+great foe, party blocks with one                 95  98 |  36  33 |   8   5 |  41  39 |   7.1   6.0 
+creature, all attack with +5                    100 100 |   8   9 |   0   0 |   9  11 |   2.9   2.2 
 twelve thugs, one threat per three              100 100 |  29  33 |   1   0 |  31  33 |   7.2   6.1 
 eight thugs                                     100 100 |  16  19 |   0   0 |  17  19 |   5.9   4.7 
 no combat specialist, 4 thugs                   100 100 |   3   4 |   0   0 |   3   3 |   4.6   3.6 

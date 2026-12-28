@@ -46,7 +46,7 @@ You have decided these and PE1 follows them: one d20, keep rolling on 15 or high
 - **Recommendation:** every 10. **Confidence:** moderate. **Temporary ruling:** in use.
 
 ### PE1-04. Spending Resolve to soften harm
-- **Problem:** without it, somebody ends up dying in 19% of fights against three important opponents, and in 24% against a great one. With it, those fall to about 1% and 8%.
+- **Problem:** without it, somebody ends up dying in 19% of fights against three important opponents, and in 24% against a great one. With it, those fall to under 1% and about 2%.
 - **Options:** (a) 1 Resolve lowers one harm by one level. (b) Only cards protect you. (c) Lower the harm table instead.
 - **For and against:** (a) makes survival compete with improvement, which is the choice you wanted. It may feel like a tax. (b) depends on the draw. (c) makes guns feel weak.
 - **Recommendation:** (a). **Confidence:** moderate to high. **Temporary ruling:** in use.
@@ -116,5 +116,5 @@ You have decided these and PE1 follows them: one d20, keep rolling on 15 or high
 ### PE1-12. Great opponents lose abilities as they are hurt
 - **Problem:** a lone monster fell in less than one exchange with the ordinary profile. Extra "lives" were rejected in earlier research because they act as hit points.
 - **PE1:** each serious harm removes one of its threats for good.
-- **Result:** the players win 93% of fights that last about four exchanges, and someone is grievously hurt in half of them.
+- **Result:** with two threats, the players nearly always win in about three exchanges, and someone is grievously hurt in 28% of fights. With three threats it takes nearer five, they win 95%, and someone is grievously hurt in about half. (Corrected December 28. The model had let the opponent soften serious harm and reuse its Resolve.)
 - **Recommendation:** keep it. **Confidence:** moderate. **Temporary ruling:** in use.

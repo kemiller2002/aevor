@@ -33,7 +33,7 @@ You have +0 in everything else an ordinary adult might try. You can use this lis
 | **Driving** | cars, trucks and boats, including chases |
 | **Fighting** | fists, knives, clubs, holding on to someone |
 | **Investigation** | search a place, find records, notice what doesn't fit |
-| **Machinery** | engines, electrics, clocks, anything with moving parts |
+| **Machinery** | engines, electrical work, clocks, anything with moving parts |
 | **Medicine** | treat injuries, recognize poison, examine a body |
 | **Occult** | old books, symbols, workings, what people claim to have seen |
 | **Performance** | play, sing, act, hold a room's attention |
@@ -67,7 +67,7 @@ Write one thing you want that isn't about the adventure. Write one thing you'd f
 
 ## 6. Do you know any magic?
 
-Probably not. Most people don't. If you'd like to, use one of your +2 choices for **one working** you have practiced. Choose one marked for starting characters in [the magic pages](../rules/magic-for-players.md). Leave inventing your own until you've played a few times. Decide who taught you.
+Probably not. Most people don't. If you'd like to, use one of your +2 choices for **one working** you have practiced. Choose one marked for starting characters in [the magic pages](../rules/magic-for-players.md). You can also [make one up](../rules/magic-for-players.md#making-up-your-own) with the GM's help. Decide who taught you.
 
 If you want to be the one who knows about magic, take Occult at +5 and one working at +2. You'll start with one small thing that really works. You find the rest by playing.
 

@@ -143,4 +143,6 @@ These are the sort of notes your character could come across. Everything here is
 
 ## Making up your own
 
+You can do this when you create your character. During play, a working has to come from somewhere: a person, a page or something you saw happen.
+
 If you want a working that isn't here, tell the GM what it does, what it needs and who taught you. Keep it small. A good starting working does one thing, at arm's length, and needs something you'd have to carry or find. The GM will write down how it really works, and may keep a detail or two for you to discover.

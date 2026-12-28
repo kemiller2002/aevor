@@ -30,11 +30,17 @@ If players ask something in the last column, you have two choices. You can say, 
 
 A great roll never changes the first column. Extras make the result quicker, quieter, clearer or longer. They don't replace a missing mirror.
 
+## When a player makes one up
+
+**When they create a character,** say yes and cut it down to size. Keep the effect they asked for and shrink how far it reaches: one person, or one thing you could hold in your hands, within arm's reach. On a person it lasts a minute at most, though a small wound it closes stays closed. It can't cause or undo a serious harm. Tell them the smaller version before they choose it.
+
+**In the middle of play,** an idea that nobody taught them and nobody wrote down isn't a working. Describe what they see, which is nothing unusual. There's no roll, and you don't turn over a World card. Then ask who they think might know whether it has ever been done. Changing or mixing workings they already know is different. Check that against the six lines.
+
 ## When a working stops working
 
 The [GM rules](../gm/gm-rules.md#workings) tell you what to do. In short: decide the true cause, and make sure it can be found.
 
-One possible cause is for you alone. Magic wears out when a great many people lean on the same thing. The people who used the working may never have met each other, and fresh materials don't help if they rely on whatever is worn. Some earlier civilizations did this on purpose, so that nobody could use a particular thing again. An old custom that seems to do nothing may once have been part of that. Nobody in 1927 has the whole picture, and this edition doesn't settle it either. If your players ask why, let them find the pattern: it fails in the whole city, it works in a village, or it began the year a certain factory opened.
+One possible cause is for you alone. Magic wears out when a great many people lean on the same thing. The people who used the working may never have met each other, and fresh materials don't help if they rely on whatever is worn. Some earlier civilizations did this on purpose, so that nobody could use a particular thing again. An old custom that seems to do nothing may once have been part of that. Invent the custom. Don't borrow one from a living faith or people. Nobody in 1927 has the whole picture, and this edition doesn't settle it either. If your players ask why, let them find the pattern: it fails in the whole city, it works in a village, or it began the year a certain factory opened.
 
 Never use this to stop a player who has found something fun. One group of friends can't wear anything out.
 
@@ -53,7 +59,7 @@ Players have the [notes](magic-for-players.md#seven-workings-as-you-might-find-t
 | **Who can notice** | Anyone who hears the hum or sees the flame go out. |
 | **What people get wrong** | Families insist that it must be a woman's voice, or that it only works after dark. Neither matters. |
 
-**Rolled:** getting the note right for the first time, or in a noisy or dangerous place. **Unknown:** whether a gramophone record of the note would do it, and what it would do to a much larger fire.
+**Rolled:** getting the note right for the first time, or in a noisy or dangerous place. **Unknown:** whether a phonograph record of the note would do it, and what it would do to a much larger fire.
 
 ### The heat strap
 
@@ -61,7 +67,7 @@ Players have the [notes](magic-for-players.md#seven-workings-as-you-might-find-t
 |---|---|
 | **Does** | Moves heat from one surface to another through the strap, in a minute or so. |
 | **Needs** | A prepared strap, firm contact at both ends, the tapping, and one surface hotter than the other. |
-| **Where and when** | Anywhere the strap can reach. It stops when contact is broken. |
+| **Where and when** | Anywhere the strap can reach. It stops when contact is broken. Nothing gets hotter than the hot end. In a fight, fitting and tapping it is your whole action, at 18, so you can't hold someone as well. A minute is longer than most fights. If you name "faster" as your extra and earn it, something as small as a door handle is too hot to hold at once. |
 | **Leaves behind** | One cold surface and one hot one. They change back only as fast as ordinary things do. |
 | **Who can notice** | Anyone who touches the wrong end, or hears the tapping. |
 | **What people get wrong** | The notes say it makes cold. The heat has gone into the other surface, which can burn someone or start a fire. |
@@ -117,7 +123,7 @@ If the players start it, tell them that the street noise has stopped. That is a 
 |---|---|
 | **Does** | Joins two doorways, so that a person can step from one to the other. |
 | **Needs** | Two stones prepared together as a pair, a doorway for each, and the words. |
-| **Where and when** | Only while the two places line up. For most pairs of places that is a matter of hours, and it doesn't come often. |
+| **Where and when** | Only while the two places line up. For most pairs of places that is a matter of hours, and it doesn't come often. If you haven't already written that they line up now, they don't. Write down when they next will, and a sign the characters could find. |
 | **Leaves behind** | The stones, a little weaker each time. A completed crossing isn't undone when the door closes. |
 | **Who can notice** | Anyone at either end, and anything else that watches such openings. |
 | **What people get wrong** | The writer thinks matching stones are enough. They have to be prepared together. The burned sentence said: "do NOT cross, for it closes quickly." |

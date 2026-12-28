@@ -13,7 +13,7 @@
       "warehouse": true,
       "covers": ["investigator"],
       "sentence": "I'm an insurance auditor who can't leave a wrong number alone.",
-      "about": "Cora checks claims for a Black-owned insurance company on State Street. She has caught two embezzlers and one dead man who was still signing receipts. She is patient, she is funny when she wants to be, and she keeps copies of everything.",
+      "about": "Cora checks claims for a Black-owned life insurance company on State Street. She has caught two embezzlers and one dead man who was still signing receipts. She is patient, she is funny when she wants to be, and she keeps copies of everything.",
       "good_if_you_like": "searching rooms, reading records and catching people in a lie",
       "best": { "skill": "Investigation", "rating": 5, "note": "search a place, find records, notice what doesn't fit" },
       "capable": [
@@ -23,7 +23,7 @@
         { "skill": "Driving", "rating": 2, "note": "the company's Ford, in any weather" }
       ],
       "possession": "A pocket magnifier with her initials on the case. It was her first purchase with her own wages.",
-      "access": "A letter from her company that lets her inspect the books of any business with a claim against it.",
+      "access": "A letter from her company asking an employer to confirm the work record of anyone it insures.",
       "helper": "Otis Greer, a night clerk at the county recorder's office. She found the error that would have cost him his job.",
       "owes": "Her aunt Lucille, who paid for her schooling. Lucille wants her to come to Sunday dinner and bring somebody.",
       "trust": "Which of the others once gave you the truth when a lie would have been easier?",
@@ -48,7 +48,7 @@
       "sentence": "I'm a loading-crane mechanic who won't walk away from a bad bearing.",
       "about": "Wojtek came from Poland at nineteen and has kept the cranes and conveyors running at half the warehouses on the river. He is almost deaf in his left ear, so he finds a bad bearing by holding a screwdriver against the housing and feeling it. Everyone who works with him knows to stand on his right.",
       "good_if_you_like": "machines, practical answers and shutting off the thing that is about to hurt everyone",
-      "best": { "skill": "Machinery", "rating": 5, "note": "engines, cranes, electrics, clocks, anything with moving parts" },
+      "best": { "skill": "Machinery", "rating": 5, "note": "engines, cranes, electrical work, clocks, anything with moving parts" },
       "capable": [
         { "skill": "Athletics", "rating": 2, "note": "climb a gantry, lift, haul, force a door" },
         { "skill": "Driving", "rating": 2, "note": "trucks, and a crane if he has to" },
@@ -78,7 +78,7 @@
       "role": "Protector",
       "warehouse": true,
       "covers": ["physical fighter"],
-      "sentence": "I'm a dance-hall door steward who gets everyone home.",
+      "sentence": "I'm a dance-hall doorkeeper who gets everyone home.",
       "about": "Hannah grew up on a farm in Minnesota with five brothers and wrestled all of them. She keeps the door at union dances and big weddings, where she stops most fights by standing up. When people panic she is already watching the way out behind them.",
       "good_if_you_like": "standing in front of your friends and winning when it comes to a fight",
       "best": { "skill": "Fighting", "rating": 5, "note": "fists, clubs, holding on to someone, holding a doorway" },
@@ -99,7 +99,7 @@
       "try": {
         "danger": "Attack with Fighting +5, or block a threat aimed at a friend. Walk the way out before you need it.",
         "talk": "Tell a crowd where to go and expect it to move. Command +2.",
-        "find_out": "Ask the doormen, the band and the bar staff. Streetwise +2."
+        "find_out": "Ask the doormen, the band and whoever sells the soft drinks. Streetwise +2."
       },
       "working": null
     },
@@ -112,7 +112,7 @@
       "warehouse": true,
       "covers": ["experienced occult researcher"],
       "sentence": "I'm a retired draftswoman who measured one door twice and got two answers.",
-      "about": "Theodora was born in Smyrna and spent thirty years tracing freight-house plans for the railroads. She has studied doors that disagree with themselves ever since. She wears a leg brace, walks with a cane and is usually ahead of everyone.",
+      "about": "Theodora was born in Smyrna and spent thirty years tracing freight-house plans for the railroads. She has studied doors that disagree with themselves ever since. She wears a leg brace, walks with a cane and has always worked out her route before anyone else has noticed the stairs.",
       "good_if_you_like": "old books, strange doors and being the one who knows a little about magic",
       "best": { "skill": "Occult", "rating": 5, "note": "old books, symbols, workings, what people claim to have seen" },
       "capable": [
@@ -140,7 +140,7 @@
         "rating": 2,
         "taught_by": "She worked it out herself from old freight-house plans, over eleven years.",
         "does": "Brings out in chalk whatever is unusual about a doorway.",
-        "needs": ["a loading frame that matches the other one", "the correct marks", "chalk", "a plumb line", "room to work"],
+        "needs": ["a doorway whose marks are doubled in glass or water", "her own notes on the marks", "chalk", "a plumb line", "room to work"],
         "where_when": "At the frame itself. She carries the chalk, the plumb line and her own notes on marks."
       }
     },
@@ -186,7 +186,7 @@
       "warehouse": true,
       "covers": ["physical character, rescue"],
       "sentence": "I'm a tugboat deckhand who has never lost anyone I had a line on.",
-      "about": "Samuel grew up in Cairo, Illinois, where two rivers meet and children learn ropes before spelling. He came north with his mother in 1917 and works a harbor tug. He is easy company, sings while he works and gets very quiet when somebody is in the water.",
+      "about": "Samuel grew up in Cairo, Illinois, where the Ohio meets the Mississippi, and could throw a line before he was ten. He came to Chicago with his mother in 1917. He works on a harbor tug, keeps her log and gets very quiet when somebody is in the water.",
       "good_if_you_like": "climbing, swimming, hauling people out of danger and being quick on your feet",
       "best": { "skill": "Athletics", "rating": 5, "note": "climb, run, swim, work a rope, carry someone" },
       "capable": [
@@ -224,7 +224,7 @@
       "best": { "skill": "Scholarship (history and Latin)", "rating": 5, "note": "old documents, languages, who lived where and when" },
       "capable": [
         { "skill": "Investigation", "rating": 2, "note": "archives, libraries and other people's attics" },
-        { "skill": "Command", "rating": 2, "note": "thirty-five teenagers, every weekday" },
+        { "skill": "Command", "rating": 2, "note": "thirty-five pupils, every weekday" },
         { "skill": "Persuasion", "rating": 2, "note": "get a librarian on your side" },
         { "skill": "Occult", "rating": 2, "note": "she has read the old books as history, and remembers them" }
       ],
@@ -252,7 +252,7 @@
       "warehouse": false,
       "covers": ["streetwise"],
       "sentence": "I'm a night cab driver who knows where everybody went.",
-      "about": "Henry was born on Clark Street, in the old Chinatown, and has driven a cab at night for eight years. Passengers forget he is there, so he hears a great deal. He speaks English, Cantonese and enough Polish to argue about baseball.",
+      "about": "Henry was born on Clark Street, in the old Chinatown, and has driven a cab at night for eight years. Passengers talk in front of him as if he weren't there. It's rude, and very useful. He speaks English, Cantonese and enough Polish to argue about baseball.",
       "good_if_you_like": "knowing the city, having a friend on every corner and getting away in a hurry",
       "best": { "skill": "Streetwise", "rating": 5, "note": "who runs what, where to buy it, who to avoid" },
       "capable": [
@@ -262,7 +262,7 @@
         { "skill": "Machinery", "rating": 2, "note": "keep an old engine running on a cold night" }
       ],
       "possession": "His cab, which is almost paid for.",
-      "access": "Hotel loading doors, cab ranks and the drivers' all-night lunchroom. He has a chauffeur's license.",
+      "access": "Hotel loading doors, cab stands and the drivers' all-night lunchroom. He has a chauffeur's license.",
       "helper": "Mrs. Eng, who runs a restaurant on 22nd Street and has known him since he was born.",
       "owes": "Augie Brandt, who lent him the last of the money for the cab. Augie wants a ride now and then, and no questions.",
       "trust": "Which of the others left something in your cab that you returned without opening?",
@@ -406,7 +406,7 @@
       "helper": "Professor Lyle Garrick, who has named two beetles after her.",
       "owes": "The museum's director, who paid for her last expedition. He wants a new animal for the hall by spring.",
       "trust": "Which of the others would you take on a long trip, and what would you make them carry?",
-      "want": "To go somewhere that isn't on a map yet.",
+      "want": "To go back to the Orinoco and pay the guides whose names the museum left off its labels.",
       "hard_to_leave": "A track she can't identify.",
       "tonight": null,
       "try": {
