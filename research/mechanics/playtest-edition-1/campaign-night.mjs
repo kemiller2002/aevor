@@ -4,7 +4,7 @@
 import { act, mulberry } from './skirmish.mjs'
 const D = { crate: 0, open: 1, hall: 2, lobby: 3, hung: 4 }
 // slowTenant: a peaceful Tenant takes one exchange longer to carry the door. pushWaits: no push in the exchange the door is hung. Both only for four or more.
-export const RULES = { slowTenant: 1, pushWaits: 0, draftHung: 2, draftBefore: 1, draftFrom: 2, frameTarget: 18, tenantThreats: 1, tenantCarries: 1, boxes: 5, boxesForThree: 6, helperUpTo: 3, helperSure: 1, draft: 3, draftHarm: 1, push18: 18, pushes: 2, frameHolds: 1, strict: 0, talkLasts: 1, mergeOpen: true, guideFree: true, draftPer: 2, holdStops: 1, sameWound: .33, hallDoorCalmsTenant: true, wordsBad: 18, capPerPlayer: true }
+export const RULES = { slowTenant: 1, headStart: 0, pushWaits: 0, draftHung: 2, draftBefore: 1, draftFrom: 2, frameTarget: 18, tenantThreats: 1, tenantCarries: 1, boxes: 5, boxesForThree: 6, helperUpTo: 3, helperSure: 1, draft: 3, draftHarm: 1, push18: 18, pushes: 2, frameHolds: 1, strict: 0, talkLasts: 1, mergeOpen: true, guideFree: true, draftPer: 2, holdStops: 1, sameWound: .33, hallDoorCalmsTenant: true, wordsBad: 18, capPerPlayer: true }
 const DAYS = {
   good: { door: D.hung, guide: true, court: true, peace: true, men: 0, corn: true },
   peace:  { door: D.crate, guide: false, court: true, peace: true, men: 0, corn: true },
@@ -89,10 +89,12 @@ const exchange = (s, r, rng, soften) => {
   const acted = fresh.people.map((_, i) => i).reduce(attempt(rng, r), fresh)
   return tickOn(threats(acted, r, rng, soften), r)
 }
+// headStart: how many boxes are already ticked when the door is hung and the Tenant is at peace before the night starts.
+const head = (r, d) => d.door === D.hung && d.peace ? r.headStart : 0
 export const run = (r, day, players, resolve, rng, soften) => {
   const go = s => s.shut || s.tick >= boxes(s, r) || !standing(s).length ? s : go(exchange(s, r, rng, soften))
   const d = DAYS[day]
-  return go({ people: [...Array.from({ length: players }, () => ({ resolve, harm: -1 })), ...(players <= r.helperUpTo ? [{ resolve: 0, harm: -1, npc: true }] : [])], turn: 0, tick: 0, door: d.door, doorAt: 0, guide: d.guide, court: d.court, courtHere: false, goose: false, corn: d.corn,
+  return go({ people: [...Array.from({ length: players }, () => ({ resolve, harm: -1 })), ...(players <= r.helperUpTo ? [{ resolve: 0, harm: -1, npc: true }] : [])], turn: head(r, d), tick: head(r, d), door: d.door, doorAt: 0, guide: d.guide, court: d.court, courtHere: false, goose: false, corn: d.corn,
     calmUntil: d.peace ? 99 : 0, men: d.men, menOff: 0, up: 0, upAt: 0, push: 0, pushAt: 0, doorCarried: 0, shifted: 0, edmund: false, frames: 0, shut: false, rolls: 0, misses: 0 })
 }
 const pct = (xs, f) => `${Math.round(100 * xs.filter(f).length / xs.length)}%`.padStart(6)
@@ -100,7 +102,7 @@ const avg = (xs, f) => (xs.reduce((a, x) => a + f(x), 0) / xs.length).toFixed(1)
 const table = (r, trials = 10000) => ['good', 'peace', 'letter', 'mixed', 'bad'].forEach(day => [3, 4, 5, 6].forEach(n => [3, 2].forEach(res => {
   const rng = mulberry(20278), xs = Array.from({ length: trials }, () => run(r, day, n, res, rng, 'grievous'))
   const rng2 = mulberry(20278), ys = Array.from({ length: trials }, () => run(r, day, n, res, rng2, 'serious'))
-  console.log(day.padEnd(7), n, res, '|', avg(xs, x => x.turn), pct(xs, x => x.people.some(p => p.harm >= 1)), pct(ys, x => x.people.some(p => p.harm >= 1)), '   ', pct(xs, x => x.people.some(p => p.harm >= 2)), pct(xs, x => !x.shut), pct(ys, x => !x.shut), avg(xs, x => n * res - x.people.reduce((a, p) => a + p.resolve, 0)), avg(xs, x => x.rolls))
+  console.log(day.padEnd(7), n, res, '|', avg(xs, x => x.turn - head(r, DAYS[day])), pct(xs, x => x.people.some(p => p.harm >= 1)), pct(ys, x => x.people.some(p => p.harm >= 1)), '   ', pct(xs, x => x.people.some(p => p.harm >= 2)), pct(xs, x => !x.shut), pct(ys, x => !x.shut), avg(xs, x => n * res - x.people.reduce((a, p) => a + p.resolve, 0)), avg(xs, x => x.rolls))
 })))
 const over = Object.fromEntries(process.argv.slice(2).map(a => a.split('=')).map(([k, v]) => [k, Number(v)]))
 console.log('day players resolve | exchanges hurt hurt(softening) grievous lost lost(softening) Resolve rolls')

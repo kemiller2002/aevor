@@ -14,6 +14,7 @@ Nothing else we know of would stop a group. These things are likely to make it b
 
 - The GM's adventure is about 8,500 words, which is long for a beginner.
 - The adventure's danger was redesigned on December 28, because simulated groups ended it in one exchange. It now lasts two to four. Even so, none of the players’ characters was hurt at any of the blind tables, and most of those players called it a little too easy. Only the calculations say that people will get hurt. How hard it feels to real people is the biggest open question about the evening.
+- The campaign that follows is easier still at the simulated tables, except after a bad week. With help and Resolve, almost nobody misses an 18. See [PE1-18](owner-decisions.md#pe1-18-two-resolve-always-buys-a-success-at-18).
 - At the simulated tables, players drew few Agency cards and played fewer.
 - At target 18 with no Resolve, a +2 is worth almost nothing. Players may feel that before they can explain it. [PE1-09](owner-decisions.md#pe1-09-starting-ratings) has a proposed fix.
 - Everything about time is a guess.

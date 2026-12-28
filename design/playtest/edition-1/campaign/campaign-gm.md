@@ -63,7 +63,9 @@ Tellwright is in the telephone book.
 
 Each day, **every character gets one scene**, alone or with friends. They can't do everything. Whoever they meet first should mention that the crates get sold on Friday. Handouts C and F lead to the first four places.
 
-**Something pushes back every day.** Use it in whichever scene it fits.
+**Something pushes back every day.** Use it in whichever scene it fits. **With four or more players, let something else push back too,** in a scene away from the crates. Nobody who is somewhere else can help.
+
+**The favors have days.** On Monday, say when each one falls due: "Aldo's appointment is Thursday morning." Pick a day that player won't want to lose. After it, the favor has been put off.
 
 | Day | Where the thirteen crates are | What's odd there | What pushes back |
 |---|---|---|---|
@@ -109,7 +111,7 @@ Try [the step](#the-working-the-stocking-foot-step) here.
 
 At the warehouse, or in two rented rooms if it burned.
 
-**Harold Pruitt** thinks the crates are liquor, though the weights bother him, and he's frightened of being found out. Talk of a doorway sounds like drink to him.
+**Harold Pruitt** thinks the crates are liquor, though the weights bother him, and he's frightened of being found out. "Somebody I've never met paid us for six months to cart those boxes in circles. Then the money stopped. Wouldn't you sell them?" Talk of a doorway sounds like drink to him.
 
 - **Wants:** Stroud's four hundred dollars, and never to hear the word Tellwright again.
 - **Aloud:** "They're sundries. That's what it says. Sundries."
@@ -167,6 +169,8 @@ If they ask for the parcel and know its label, **MACHINE PARTS**, crate 14 is pu
 
 The truck comes to Nora's store with a driver, a foreman called **Haskell** and one laborer. If Pruitt warned Stroud, there are two more. Ask, "What are you going to do about the crates?"
 
+**If they write the firm's letter now,** they keep it. The Tenant won't believe anything until the doorway has stopped moving. In Section 3 it doesn't cost a scene.
+
 | They… | How |
 |---|---|
 | **Let them go** | No roll. If they ask nicely, they can ride along. |
@@ -175,6 +179,7 @@ The truck comes to Nora's store with a driver, a foreman called **Haskell** and 
 | **Put it up somewhere else** | No roll with tools and friends. It opens on whatever is behind it. Edmund, through the step: "It's only Number 9 at Number 9." By morning the frame has gone home. The door and guide stay behind. |
 | **Trick the driver** | Deception 18. *Success:* he leaves with thirteen crates of Nora's worst chairs. *Extra:* nobody knows until Monday. *Miss:* Haskell opens one, and somebody gets a club across the arm: serious harm. |
 | **Fight** | See [the opponents](#the-opponents). |
+| **Take the doorway to Larkin Court themselves** | No roll if Stroud has agreed. If not, use Bargain, or get there first. They have leave to work on the frame. |
 | **Smash or burn them** | Easy. The doorway goes home anyway, a little scorched. |
 
 ## How it can end
@@ -273,6 +278,7 @@ By daylight there's a brick wall behind the frame. **A note pushed under it gets
 | **Get an iron guide** | No roll if Nora trusts them, or if they have the Warehouse's | They have it | | |
 | **Make peace by letter** | Persuasion or Scholarship 18, or 12 with an apology or a pie | It's at peace: no threats, and it takes one end of the door | It gives back anything it took | *Noted.* It's still cross, and talking to it tonight is 18 |
 | **Tell it to open crate 14** | No roll with a letter from Tellwright. Miss Oakes will write one. That takes a scene, unless she has promised. | It's at peace, and hangs its own door at dusk. The clock still runs | | |
+| **Search No. 5** for Mr. Abernathy | Investigation 18 | They find the unpaid rent, and know he's upstairs in Number 9 | A photograph of his mother, who always paid on time. Shown to him, he comes without a roll | It takes their other scene as well |
 | **Build a new door** | The [trace](../rules/magic-for-gms.md#the-matching-threshold-trace) shows the true size (no roll if practiced and calm, 18 if only read). Then Machinery 12. Takes both scenes. | A door that fits | It's hung already | It sticks. Hanging it is one step harder |
 
 **What they should be able to learn**
@@ -336,11 +342,11 @@ Tick a box at the end of each exchange. Latching the door stops the clock. **Buy
 
 | Action | Target | Success, extra, miss |
 |---|---|---|
-| **Hold off the draft** | Athletics, Fighting or Machinery 18 | *Success:* you stop one of its threats this exchange. *Extra:* the next exchange too. *Miss:* it blows on. |
+| **Hold off the draft** | Athletics, Fighting or Machinery 18 | *Success:* you stop one of its threats this exchange, and only one. *Extra:* whoever is forcing the door gets +3 this exchange, unless the Tenant is already helping. *Miss:* it blows on. |
 | **Talk to the Tenant** | Persuasion 18, or 12 if you apologize or say where its door is. No roll if you show it the door | *Success:* it stops until the end of the next exchange. Once its door is in the hall, it's at peace for good. *Extra:* it holds off one of the draft's threats as well. *Miss:* The Pull. |
 | **Lead people out** | One action, no roll | Everyone willing in your area goes with you, up to two areas. Otherwise they walk one area an exchange, once told. |
 | **Tell Edmund about Nora** | One action, no roll | He comes. Until then he keeps going back for his hat. |
-| **Shift Mr. Abernathy** | Persuasion 12, in the parlor. +3 if you mention rent | *Success:* he comes, grumbling. *Miss:* he turns a page. |
+| **Shift Mr. Abernathy** | Persuasion 12, standing in front of him in the parlor. He won't come for a shout. +3 if you mention rent | *Success:* he comes, grumbling. *Miss:* he turns a page. |
 | **Catch the Alderman** | Athletics or Wilds 18. No roll with corn. | *Success:* you have a goose. *Miss:* minor harm, hands. |
 | **Open crate 14** | One action, no roll with a tool | It's a green front door. You drag it into the hall. If the Tenant is at peace, it carries it on to the lobby during the next exchange. If they have a friend along, it takes it straight there. |
 | **Carry the door** | One player and anyone else, even Tomas or Halloran: one action, no roll. Alone, Athletics 18 | *Success:* one area, with the door. *Extra:* two areas. *Miss:* it sticks, exchange lost. |

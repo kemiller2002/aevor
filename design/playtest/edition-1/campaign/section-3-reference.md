@@ -42,11 +42,11 @@ Never more in an exchange than there are players.
 | Make Stroud call off his men | 18, or 12 once the frame cracks. Until the end of the next exchange | He can't hear |
 | Carry the door one area | No roll for two. Alone, 18. At peace, the Tenant takes it from hall to lobby next exchange (with a friend along, at once) | Exchange lost |
 | Hang the door | 18, +3 at peace. 12 if the men are gone as well | Exchange lost |
-| Shift Mr. Abernathy | 12, +3 for rent | He turns a page |
+| Shift Mr. Abernathy, face to face | 12, +3 for rent | He turns a page |
 | Catch the goose | 18. No roll with corn | Minor harm, hands |
 
 **No roll:** open crate 14 and drag it to the hall (with a tool), put in the guide, lead willing people two areas, tell Edmund about Nora. **Wrong count:** no roll. The door stops an inch from shut, and they hear who's missing.
 
-**Extras.** Draft: held next exchange too. Tenant: stops one gust. Carry: two areas. Hang: guide in. Stroud: for good. Haskell, Lane: go home. **Buy Us Time:** one tick or one gust. **Holding the frame up,** once: 18, and don't tick.
+**Extras.** Draft: +3 to force the door. Tenant: stops one gust. Carry: two areas. Hang: guide in. Stroud: for good. Haskell, Lane: go home. **Buy Us Time:** one tick or one gust. **Holding the frame up,** once: 18, and don't tick.
 
 **At the end.** Doorway: ☐ shut ☐ leased ☐ blown shut ☐ gone. Inside: ................ Promises: ................ Everyone +2 Resolve, some +1 more.
