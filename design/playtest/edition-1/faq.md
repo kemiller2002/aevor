@@ -57,7 +57,7 @@ No. If you miss the block, the threat is rolled as it would have been anyway.
 You've used your action. Nothing worse happens, unless the GM told you so before you rolled.
 
 **Can I hold somebody still without hurting them?**
-Yes. Roll at 18. It stops their threat this exchange. To keep holding, use your action every exchange. They can try to break free at 18. The GM will tell you first if something is too big or too strong to hold.
+Yes. Roll at 18. It stops their threat this exchange. To keep holding, use your action every exchange. From the next exchange they can use their action to try to break free, at 18. A second person can tie them up, also at 18. The GM will tell you first if something is too big or too strong to hold.
 
 **Why does he only need 18 to hit my head, when I need 25 to shoot his hand?**
 When the GM names what a threat would hurt, it's a warning, so that you can decide what to do. It isn't an aimed attack. When you aim, you get to choose something specific as well as the harm.

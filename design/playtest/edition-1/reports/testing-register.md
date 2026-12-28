@@ -13,6 +13,15 @@ Everything here was done by calculation, simulation or AI reading. **No person h
 | T-07 | Rules, cards and adventure under attack | Independent AI red team that read only the play materials first | No P0, 9 P1, 15 P2. Disposition below. | This page |
 | T-08 | Adventure | Four AI walkthroughs with seeded dice | Several text fixes | [walkthroughs](../adventure/walkthroughs.md) |
 | T-09 | Creation | AI use of the player text; legality script | See report | [creation tests](../characters/creation-tests.md) |
+| T-16 | Fifteen or eighteen in every fight | Seeded, 28 situations, 4,000 trials each | Two moved by 5 points or more, both easier at 15 | usual-target-full-results.txt |
+| T-17 | A campaign of twelve sections | Seeded, 14 sets of rules, 1,500 campaigns each | Free spenders stay near zero under PE1's award; 3 helps everyone. See PE1-08. | campaign-results.txt |
+| T-18 | The campaign model itself | A second model written blind, then a code review | Same order of results. Six faults found; the main ones fixed. | [campaign-check.md](../../../../research/mechanics/playtest-edition-1/campaign-check.md) |
+| T-19 | Guns against fists | Seeded, one against ordinary opponents | An untrained pistol matches a +5 boxer. See PE1-14. | guns-results.txt |
+| T-20 | The Warehouse, table A, target 18 | One AI GM, four separate AI players who saw only player pages | Nobody hurt, no Resolve spent, every roll made. The lever ended the danger for free. Adventure changed. | [blind table A](blind-table-a.md) |
+| T-21 | The Warehouse, table B, target 15 | The same, three players, another seed | Nobody hurt, 7 of 7 rolls made. Same weak spots as A. | [blind table B](blind-table-b.md) |
+| T-23 | Do GMs rule alike on magic? | 16 questions to four AI GMs, then new wording on fresh ones, 32 runs | 15 of 16 alike. The adjacent door split them. Wording tested and applied. | [magic rulings](magic-rulings-test.md) |
+| T-24 | 1927 Chicago, and what could hurt a player | AI desk research with sources | Nine factual fixes, a note on prejudice, several characters reworded | [history review](history-review.md) |
+| T-25 | Chases | Seeded, 72 situations, 20,000 chases each | The first draft lost a level chase after one miss, about 80% of the time without Resolve. Being rammed replaced it. Now about three exchanges, 37% to 99% escape with a +5 driver starting level. | chase-results.txt |
 | T-14 | 15 or 16 as the usual target | Seeded, 7 fights, 4,000 trials each | Danger about the same, less Resolve spent. Supports PE1-09 (d). | usual-target-results.txt |
 | T-15 | How often players draw Agency cards | Seeded, 4 assumed mixes of actions, 20,000 evenings each | 0.9 to 1.4 cards an evening | deck-flow-results.txt |
 | T-11 | A new GM using only the GM's materials | Simulated cold read, 13 situations | Nothing stopped them. Four or five small rulings had to be invented. All ten fixes applied. | This row |

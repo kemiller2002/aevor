@@ -70,9 +70,17 @@ Split threats evenly among the players unless an opponent has a reason not to. I
 
 **Surprise.** If the players surprise the enemy, there are no threats in the first exchange, and attacks are at 12. If the enemy surprises the players, the threats of the first exchange are already under way.
 
-**Big battles.** Don't roll for armies. Give the players three things to do that would change the battle, and let them choose. Treat any group beside them as a single opponent with one threat. If nobody opposes a group, it simply gets where it's going.
+**Big battles.** Don't roll for armies. Give the players three things to do that would change the battle, and let them choose. Treat any group beside them as a single opponent with one threat. If nobody opposes a group, it simply gets where it's going. One person's fists can't beat a crowd, so ask what would work on all of them. Say what will happen at the end of each exchange if nobody acts.
 
-**Chases** use the same exchanges. Escape means getting two areas ahead or out of sight.
+**Chases** use the same exchanges. Say how many areas ahead the players are. Zero means level, and most chases should start there. From one ahead, a driver with Resolve is usually away in a single exchange.
+
+- **Each exchange, whoever is driving or leading the run rolls at 18.** Success gains one area. A miss, or nobody at the wheel, loses one. Two ahead or out of sight, and they've escaped.
+- **Nobody gains more than one area in an exchange,** except by a shortcut. That's one step harder and gains two. Say first what a miss breaks.
+- **Pursuers have to be level** to ram, board or grab. Shooting between moving vehicles is one step harder. If the players are level and lose ground, they get rammed. The chase ends in a fight when a vehicle stops, or when someone on foot is grabbed.
+- **Give passengers something to do:** block the road, drop a crate, spot the bridge going up. Slowing the pursuers is 18 and costs them an area.
+- **Change the road every exchange.** Otherwise it's the same roll again and again.
+
+**Vehicles take harm like people,** without Resolve. A ram or a crash is serious harm: one part works badly, and whatever depends on it is one step harder. After grievous harm, or a second serious harm to the same part, the vehicle stops.
 
 ## Injuries to the players
 

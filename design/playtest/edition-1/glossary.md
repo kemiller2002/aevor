@@ -48,7 +48,7 @@
 | **Pressure** (a kind of result) | A kind of result on World cards: make someone act or back down. |
 | **Pressure** (under pressure) | You are in danger, hurried or being opposed. |
 | **Protect** | A kind of result on World cards: stop harm from happening. |
-| **Protection** | Something that lowers harm by one level, such as a steel breastplate against a knife or a creature's thick hide. |
+| **Protection** | Something that lowers harm by one level, such as a steel breastplate against a knife or a creature's thick hide. It comes after extras and before cards and Resolve. |
 | **Rating** | The number you add to a roll. +0 is an ordinary adult, +2 is capable, +5 is a specialist and +8 is among the best alive. |
 | **Recover** | A kind of result on World cards: get something or someone back, or treat harm. |
 | **Resolve** | Your character's determination. You start with 3. Spend it to add a die, soften harm, counter an opponent or improve. |

@@ -113,7 +113,7 @@ Say who you attack. The target is normally **18**.
 
 If you want something *instead of* hurting them, such as tripping, shoving or disarming, the target is a plain 18 and success simply does it. If that makes their threat impossible, the threat doesn't happen.
 
-**Holding someone** is also 18. It stops their threat this exchange. To keep holding, use your action every exchange. You don't roll again. While you hold them they can't move or make threats, and other people attack them at the usual target. On their turn to act they may roll at 18 to break free. The GM will tell you first if something is too big or too strong to hold.
+**Holding someone** is also 18. It stops their threat this exchange. To keep holding, use your action every exchange. You don't roll again. While you hold them they can't move or make threats, and other people attack them at the usual target. From the next exchange on, they may use their action to roll at 18 to break free. **To tie them up,** a second person rolls at 18 while you hold them. Once tied, they can't roll to get loose until something changes, such as a friend with a knife. The GM will tell you first if something is too big or too strong to hold.
 
 If you miss, you've used your action and nothing worse happens, unless the GM said otherwise first.
 
@@ -127,7 +127,7 @@ There is no separate damage roll. If you hit, look up what you used:
 
 **Each extra raises the harm by one level.** If you named a different extra before rolling, you get that first.
 
-Heavy protection made for the job lowers the harm by one level: a steel breastplate against a knife, a creature's thick hide. Ordinary clothes don't count, and neither does something that wouldn't stop that weapon.
+Heavy protection made for the job lowers the harm by one level: a steel breastplate against a knife, a creature's thick hide. Ordinary clothes don't count, and neither does something that wouldn't stop that weapon. It covers only the part of you it's made for, and while you wear it, running, climbing and sneaking are one step harder. Extras raise the harm first. Then protection lowers it, then any Harm card, then Resolve.
 
 ## 4. Getting hurt
 
@@ -144,7 +144,7 @@ A second grievous harm takes you **out** of the scene. You are alive, but you ca
 
 **Nobody dies from a single roll.** When you are dying, someone who can reach you has until the end of the next exchange to stop it. That is Medicine at 18, and anyone may try, even at +0. It is certain if they have at least Medicine +2, supplies and nobody attacking them. If they save you, you are out for the rest of the scene with a grievous harm that has been treated. If nobody reaches you in time, you can spend 1 Resolve to hold on for one more exchange, and again after that. When there is no help and no Resolve left, your character dies. The player always gets a last word.
 
-You can also choose to be out at any time. Play unconscious, surrender or stay down. The GM will treat it as real and won't kill you for it, but you lose whatever you were fighting for.
+You can also choose to be out at any time before you're dying. Play unconscious, surrender or stay down. The GM will treat it as real and won't kill you for it, but you lose whatever you were fighting for.
 
 ### Getting better
 
@@ -252,6 +252,6 @@ To make a working dependable, buy it as something new at +2. You can't buy one y
 
 **I missed and it feels unfair.** Tell the GM after the game. That is what this playtest is for.
 
-**My character dies.** Make another or take over someone the group has met. Bring them in at the next reasonable moment. A new character starts with 3 Resolve, plus one improvement if the rest of the group has made two or more.
+**My character dies.** Make another or take over someone the group has met. Bring them in at the next reasonable moment. A new character starts with 3 Resolve, two Agency cards and one free improvement if everyone else has made at least two.
 
 **Someone isn't comfortable.** Anyone can stop or skip a scene at any time without explaining.

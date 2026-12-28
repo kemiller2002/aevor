@@ -38,7 +38,7 @@ export const shuffle = (items, seed) => {
 const roll = (who, using, rating, target, more = {}) =>
   ({ who, using, rating, target, bonus: [], spend: [], card: 0, ...more })
 
-export const START = { Doyle: 2, Kessler: 1, Thing: 4 } // everyone else starts with 3
+export const START = { Doyle: 2, Kessler: 1, Thing: 4, Rourke: 2, Delaney: 1 } // everyone else starts with 3
 
 export const EXAMPLES = [
   { file: 'first-ten-minutes', seed: 192701, worldCards: 1, rolls: [
@@ -120,6 +120,56 @@ export const EXAMPLES = [
     roll('Thing', 'bite', 5, 18),
     roll('Thing', 'tail', 5, 18, { spend: ['die'] }),
     roll('Joe', 'Shooting', 2, 18)] },
+  { file: 'death', seed: 192710, maxWords: 2200, worldCards: 5, rolls: [
+    roll('Gus', 'Fighting', 5, 18),
+    roll('Joe', 'Machinery', 5, 18, { bonus: [3], spend: ['die'] }),
+    roll('Nell', 'Athletics', 2, 18, { bonus: [3], spend: ['die'] }),
+    roll('Nell', 'Fighting', 2, 18, { spend: ['Rourke'] }),
+    roll('Rourke', 'revolver', 5, 18),
+    roll('Gus', 'Fighting', 5, 18),
+    roll('Nell', 'Athletics', 2, 32, { bonus: [3, 3], spend: ['die'] })] },
+  { file: 'holding-and-armor', seed: 192711, maxWords: 2200, worldCards: 4, rolls: [
+    roll('Gus', 'Fighting', 5, 18, { spend: ['die'] }),
+    roll('Joe', 'no rating', 0, 18),
+    roll('Bruno', 'knife', 3, 18),
+    roll('Nell', 'Fighting', 2, 18, { spend: ['die'] }),
+    roll('Delaney', 'breaking free', 5, 18),
+    roll('Bruno', 'knife', 3, 18),
+    roll('Nell', 'Fighting', 2, 18, { bonus: [3], spend: ['die'] }),
+    roll('Gus', 'Fighting', 5, 18, { spend: ['die'] }),
+    roll('Bruno', 'knife', 3, 18),
+    roll('Ruth', 'no rating', 0, 18, { bonus: [3] }),
+    roll('Nell', 'Fighting', 2, 18, { spend: ['die'] })] },
+  { file: 'long-chase', seed: 192712, maxWords: 2200, worldCards: 5, rolls: [
+    roll('Gus', 'Fighting', 5, 18),
+    roll('Joe', 'Driving', 2, 18, { spend: ['die'] }),
+    roll('Nell', 'Medicine', 5, 18),
+    roll('Joe', 'Driving', 2, 18),
+    roll('Ruth', 'no rating', 0, 18),
+    roll('Nell', 'Medicine', 5, 18),
+    roll('Rifleman', 'rifle', 3, 25),
+    roll('Joe', 'Driving', 2, 18, { spend: ['die'] }),
+    roll('Ruth', 'Investigation', 5, 18),
+    roll('Nell', 'Persuasion', 2, 18, { bonus: [3] }),
+    roll('Joe', 'Driving', 2, 25, { bonus: [3] }),
+    roll('Rifleman', 'rifle', 3, 25),
+    roll('Joe', 'Driving', 2, 25, { bonus: [3, 3] }),
+    roll('Voss', 'driving', 3, 25)] },
+  { file: 'big-battle', seed: 192713, maxWords: 2200, worldCards: 4, rolls: [
+    roll('Gus', 'Command', 2, 18),
+    roll('Joe', 'Machinery', 5, 12, { spend: ['die'] }),
+    roll('Ruth', 'Stealth', 2, 18),
+    roll('Alley crew', 'ax handles', 3, 18),
+    roll('Gus', 'Command', 2, 18, { bonus: [3], spend: ['die'] }),
+    roll('Ruth', 'Stealth', 2, 12),
+    roll('Nell', 'Persuasion', 2, 18, { spend: ['die'] }),
+    roll('Joe', 'Driving', 2, 18),
+    roll('Front crowd', 'ax handles', 3, 18),
+    roll('Ruth', 'Persuasion', 2, 18, { bonus: [3], spend: ['die'] }),
+    roll('Gus', 'Fighting', 5, 18, { spend: ['die'] }),
+    roll('Nell', 'Medicine', 5, 18, { spend: ['die'] }),
+    roll('Alley crew', 'ax handles', 3, 18),
+    roll('Ruth', 'Persuasion', 2, 25, { bonus: [3, 3] })] },
 ]
 
 // ---- resolving one roll ----

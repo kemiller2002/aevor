@@ -3,7 +3,8 @@
 //  2. every roll matches dice.mjs, in order, with none missing
 //  3. everyone's Resolve goes down by exactly one each time and never below zero
 //  4. World cards named in each example match the shuffled order, and their bonus and draw lines match the card
-//  5. any other sum written as "a + b = c" in the quick start, glossary, FAQ and magic pages
+//  5. newer examples stay under their word limit and end with "What to notice"
+//  6. any other sum written as "a + b = c" in the quick start, glossary, FAQ and magic pages
 // Pure functions; the only effects are reading files and printing.
 import { existsSync, readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
@@ -82,6 +83,12 @@ const checkWorld = (example, text) => worldFor(example, deck).reduce(({ from, wr
     ...unless(!draws || draws.slice(1).join() === card.draw.join(), `${card.name} draws on ${card.draw.join(' and ')}`)] }
 }, { from: 0, wrong: [] }).wrong
 
+// ---- length and ending, for examples with a word limit in dice.mjs ----
+const words = text => text.split(/\s+/).filter(Boolean).length
+const checkShape = ({ maxWords }, text) => maxWords === undefined ? [] : [
+  ...unless(words(text) < maxWords, `${words(text)} words, limit ${maxWords}`),
+  ...unless(/^## What to notice$/m.test(text), 'no "What to notice" list')]
+
 // ---- plain sums in the other pages ----
 const checkSums = text => [...text.matchAll(/(\d+(?: \+ \d+)+) = (\d+)/g)]
   .flatMap(m => unless(plus(numbers(m[1])) === +m[2], m[0]))
@@ -91,7 +98,7 @@ const results = [
   ...EXAMPLES.map(e => {
     const text = read(`${e.file}.md`)
     return { name: `${e.file} (${rollLines(text).length} rolls)`,
-      wrong: [...rollLines(text).flatMap(checkRoll), ...checkMatches(e, text), ...checkResolve(text), ...checkWorld(e, text)] }
+      wrong: [...rollLines(text).flatMap(checkRoll), ...checkMatches(e, text), ...checkResolve(text), ...checkWorld(e, text), ...checkShape(e, text)] }
   }),
   ...OTHERS.filter(f => existsSync(join(here, f))).map(f => ({ name: `sums in ${f}`, wrong: checkSums(read(f)) })),
 ]

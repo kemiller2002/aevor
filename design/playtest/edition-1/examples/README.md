@@ -12,7 +12,13 @@
 | [Chase and hazard](chase-and-hazard.md) | A truck chase and a burning house |
 | [A great opponent](great-foe.md) | A fight the players lose, and get away from |
 | [The last stand](last-stand.md) | A great opponent beaten, and a dying character holding on |
+| [Holding on, and armor](holding-and-armor.md) | Grabbing, breaking free, tying up and disarming, and a steel breastplate |
+| [A long chase](long-chase.md) | Five exchanges in two vehicles, with something for every passenger to do |
+| [A big battle](big-battle.md) | A hundred people fighting, and three things that would change it |
+| [A character dies](death.md) | A death for good, a kind table and a new character the same evening |
 | [The end of a section](section-end.md) | Resolve, treatment, healing and improvement |
+
+The battle shows Lena making rulings where the rules say little. The page points those out. They're one GM's answers, and you can choose others.
 
 **None of these examples gives away anything about the adventure The Warehouse That Remembered.** The people, places and creatures here were made up for the examples.
 
@@ -27,7 +33,7 @@ Lena is the GM. The characters use the numbers from [Create a character](../char
 | Priya | **Ruth Adler**, a newspaper photographer | Investigation | Occult, Persuasion, Stealth, the silent flame |
 | Owen | **Joe Tully**, a garage mechanic with his brother's old army pistol | Machinery | Burglary, Deception, Driving, Shooting |
 
-All the examples follow one story, about a missing bookkeeper named Walter Pike. **Each example starts fresh, with 3 Resolve for everyone**, so that you can read them in any order. The section end example says what Resolve people have.
+All the examples follow one story, about a missing bookkeeper named Walter Pike. **Each example starts fresh, with 3 Resolve for everyone**, so that you can read them in any order. Joe dies in one of them and is alive in all the others. The section end example says what Resolve people have.
 
 ## How to read a roll
 
@@ -46,8 +52,9 @@ Here is what was chosen by hand:
 - **We could see the dice when we wrote the scenes.** We decided who acted when, and what they tried, so that the examples would cover the rules people ask about. Real players don't know what is coming.
 - **The Agency cards** in people's hands were picked to show how certain cards work.
 - **We chose where each scene ends.** The dice after that point aren't shown.
+- **For the character's death, we chose the situation too.** We put Joe where his friends could hardly reach him, had Nell keep a point of Resolve she could have spent, and gave nobody a card that would have saved him. The target of 32 for the flooded drain was Lena's judgment. We knew the dice when we set it. Before the roll Nell had about a 56% chance, counting her last Resolve. At 25 the same dice would have saved him.
 
-The combat dice include a roll of 87 by a man with a wrench, and the last stand ends with a roll of 93. That is how they fell. The last stand uses the next seed in the list, and we tried no others for it.
+The combat dice include a roll of 87 by a man with a wrench, and the last stand ends with a roll of 93. That is how they fell. The last stand uses the next seed in the list, and we tried no others for it. The death, holding, chase and battle examples use the four seeds after that, 192710 to 192713, in that order. We looked at the dice for those four seeds only, and used every one.
 
 So these examples show how rules work. They say nothing about how often things happen. The [GM rules](../gm/gm-rules.md#decide-before-the-dice) have a table of chances.
 

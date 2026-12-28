@@ -1,6 +1,6 @@
 # Decisions for the owner
 
-27 December 2026. These are the choices in Playtest Edition 1 (PE1) that are yours to make. PE1 uses the recommended option in each case so that people can play, and none of them is final. Percentages come from the [test models](../../../../research/mechanics/playtest-edition-1/README.md).
+28 December 2026. These are the choices in Playtest Edition 1 (PE1) that are yours to make. PE1 uses the recommended option in each case so that people can play, and none of them is final. Percentages come from the [test models](../../../../research/mechanics/playtest-edition-1/README.md).
 
 **Two need an answer before outside people play: PE1-01 and PE1-02.** The rest can wait for what those people tell us.
 
@@ -73,7 +73,17 @@ You have decided these and PE1 follows them: one d20, keep rolling on 15 or high
 - **Problem:** W1.2d awards 0 or 1 Resolve for a section. In the model, someone who spends one on most rolls could then never improve, and is empty from the second section on.
 - **Options:** award 1, 2 or 3; first improvement at full price or at 1.
 - **Results over eight sections of four important rolls:** award 1, a spender never improves. Award 2 with a cheap first improvement, one improvement at once and about 85% success after that. Award 2 at full price, none.
-- **Recommendation:** 2 each, 1 more for a costly lesson, first improvement at 1. **Confidence:** low, because the model is an average and has no story in it. **Temporary ruling:** in use. It matters only after the first section.
+- **Longer test, December 28:** two models, the second written without seeing the first, ran campaigns of twelve sections. Your approved rules allow one currency and no refill, so the first two rows below stay inside them and the last two would change them. Figures are from the first model.
+
+| Award after a section | Someone who spends freely: success late on | Their improvements in 12 sections | Someone who saves for what matters: success on important rolls | Their improvements |
+|---|---|---|---|---|
+| 2, or 3 with a lesson (PE1) | 59% | 3.5 | 70% | 4.4 |
+| 3, or 4 with a lesson | 68% | 4.1 | 79% | 6.2 |
+| Go up to 2 if below, then award | 76% | 4.9 | 79% | 5.1 |
+| Go up to 3 if below, then award | 81% | 5.0 | 85% | 5.8 |
+
+- **What both models say:** under PE1's award, somebody who spends freely ends nearly every section with nothing, and never affords a +5. Somebody who never spends on a roll improves about three times as much, and has a duller time. The second model is harder on savers: one who saves for twelve sections and then spends freely does best of all, but only from about section 13.
+- **Recommendation:** 2 for a single adventure. **For a longer campaign, raise it to 3**, which pays everybody alike and keeps your one-currency, no-refill rule. First improvement stays at 1. If you're willing to change that rule, going up to 3 helps free spenders most. **Confidence:** moderate about the order, low about the exact numbers. **Temporary ruling:** 2 in use. It matters only after the first section.
 
 ### PE1-09. Starting ratings
 - **Options:** (a) One +5 and four +2. (b) Two +5. (c) Points to divide.
@@ -87,7 +97,8 @@ You have decided these and PE1 follows them: one d20, keep rolling on 15 or high
 | 16 | 30% | 35% | 50% | 65% |
 | 15 | 30% | 40% | 55% | 70% |
 
-- **For and against (d):** every step in rating is worth something, help is worth something to everyone, and fewer turns are wasted. It changes your tentative ladder. Opponents hit more often too, but the fights come out almost the same: with seven fights rerun at 15, wins and serious outcomes moved by 4 points or less, and groups with Resolve spent about a fifth less against people and an eighth less against a great opponent.
+- **For and against (d):** every step in rating is worth something, help is worth something to everyone, and fewer turns are wasted. It changes your tentative ladder. Opponents hit more often too, but the fights come out almost the same: with all 28 fights rerun at 15, only two moved by 5 points or more, both of them groups without any Resolve to spend, and both got a little easier. Groups with Resolve spent about a fifth less against people.
+- **If you take 15, think about 20 as well.** From 15 to 25 is a big jump. A ladder of 12, 15, 20 and 25, with 32 for wonders, gives a +5 character 70%, 55%, 30% and 27% without Resolve. With one Resolve it's 100%, 100%, 89% and 71%. This came from a simulated GM and hasn't been tested in fights.
 - **Recommendation:** keep (a) for the starting ratings. **I also recommend trying 15 as the usual target** in one of the first two groups, because both the red team and the simulated new players picked this out as the weakest part of the numbers. **Confidence:** moderate. **Temporary ruling:** 18 in use, with GMs told to use 12 when ordinary competence should count.
 
 ### PE1-13. How fast Agency cards arrive
@@ -95,7 +106,8 @@ You have decided these and PE1 follows them: one d20, keep rolling on 15 or high
 - **Options:** (a) Keep it. (b) Everyone also draws one card when the danger starts. (c) Any successful roll with an extra draws a card.
 - **Results:** with two dangerous scenes in an evening, (b) gives about 3 cards. So does (c), and it favors people who are already doing well.
 - **For and against:** (a) makes cards precious, and may make the deck feel unimportant. (b) is easy to remember and gives everyone something. (c) rewards luck that is already rewarded.
-- **Recommendation:** (a) for the first group, (b) if the questionnaires say people ran out. **Confidence:** low, because the mix of actions is assumed. **Temporary ruling:** in use.
+- **At the simulated tables:** players mostly didn't play the cards they had. One table drew 8 and played 1. The other played 2. Drawing more won't help if people forget to play them, so watch both.
+- **Recommendation:** (a) for the first group, with the GM asking "Does anyone have a card for this?" when something goes wrong, and (b) if the questionnaires say people ran out. **Confidence:** low, because the mix of actions is assumed. **Temporary ruling:** in use.
 
 ### PE1-14. Are guns too good?
 - **Problem:** alone against one ordinary opponent, an untrained person with a pistol needs 3.4 exchanges on average to put them down. A +5 boxer needs 3.5. Four players with guns take no serious harm from four thugs.
@@ -103,6 +115,23 @@ You have decided these and PE1 follows them: one d20, keep rolling on 15 or high
 - **Results:** under (b), up close, the untrained person needs 4.9 exchanges and a +5 shooter 3.6, about the same as the boxer. It also gives fighters a reason to close in. Under (c) the specialist needs 2.5. If a shot brings four more opponents, guns become as risky as clubs or riskier.
 - **For and against:** (a) costs nothing but depends on the GM remembering. (b) is one sentence and makes position matter. (c) makes every fight shorter and applies to enemies too.
 - **Recommendation:** (a) for the first group with a reminder to the GM, then (b). **Confidence:** moderate about the numbers, low about how it feels. **Temporary ruling:** (a) in use.
+
+### PE1-15. Should the adjacent door open when players need it?
+- **Problem:** the notes say it works only while two places line up, and leave the timing to the GM. Asked whether it could get someone out of a locked cellar tonight, simulated GMs disagreed: 3 of 16 said yes.
+- **Options:** (a) If the GM hasn't already written that the places line up now, they don't. The GM writes down when they next will, and a sign to find. (b) It opens once when somebody needs it badly. (c) Leave it open.
+- **Results:** with (a), 8 of 8 agreed.
+- **Recommendation:** (a), because (b) turns a rare thing into an escape button. **Confidence:** moderate. **Temporary ruling:** (a) in use. See the [magic rulings test](magic-rulings-test.md).
+
+### PE1-16. The story in the new campaign
+- **What it is:** two more sections after the Warehouse, so that a group can play three and test improvement, injury and the use of old choices. Read [the campaign](../campaign/campaign-gm.md).
+- **Invented for it, and yours to keep, change or drop:** the fourteen crates are the pieces of a demolished house's front doorway. The house still stands on the other side, and its polite, cold Tenant wants its door back. A step brought from one place to another can take you home, if you take your shoes off. A doorway will shut only when someone says a true thing. About a dozen people and two places are new, and several ready-made characters gain a friend or relative.
+- **Most worth your eye:** the doorway that depends on a *true* statement, because it says something about how magic works.
+- **Recommendation:** use it as a test and treat none of it as settled lore. **Confidence:** moderate. **Temporary ruling:** marked as trial material.
+
+### PE1-17. Two characters' backgrounds
+- **Problem:** Samuel's and Beatrice's pages hint that they are Black without saying so. A [history review](history-review.md) called the hint worse than either saying it or leaving it out. Phrases about Samuel that echoed an old caricature are gone.
+- **Options:** (a) Say so plainly on both pages. The review has wording. (b) Leave it to the player.
+- **Recommendation:** (a), after a Black reader has looked at both pages. **Confidence:** moderate. **Temporary ruling:** (b), with a line telling players they decide what a page doesn't say.
 
 ### PE1-10. Death
 - **Options:** (a) PE1: dying, one full exchange for friends to act, 1 Resolve to hold on, then death. (b) The player always chooses whether the character dies. (c) A dying character dies unless saved at once.
