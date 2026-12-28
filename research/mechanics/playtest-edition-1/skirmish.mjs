@@ -13,7 +13,7 @@ export const RULES = {
   breaksAt: 0.5,       // ordinary foes quit once more than this share of the original group is out
   cap: 2,
 }
-const mulberry = seed => () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296 }
+export const mulberry = seed => () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296 }
 const d20 = rng => 1 + Math.floor(rng() * 20)
 // -> { total, spent }
 export const act = (rng, { rating, target, budget, cap = 2 }) => {
@@ -28,7 +28,12 @@ export const levelFor = (rules, margin, base, ceiling) =>
 const WEAPON = { fists: { base: 0, ceiling: 1 }, hand: { base: 0, ceiling: 3 }, gun: { base: 1, ceiling: 3 } }
 const pcs = (resolve, ratings, weapons) => ratings.map((fight, i) => ({ fight, resolve, weapon: weapons[i], harm: -1, minors: 0, hits: [], spent: 0, down: false }))
 const up = xs => xs.filter(x => !x.down)
+// An injury that affects the action: one step up the ladder.
+const harder = (target, hurt = 0) => hurt ? (target < 18 ? 18 : target < 25 ? 25 : 32) : target
 const patch = (xs, target, change) => xs.map(x => x === target ? { ...x, ...change } : x)
+
+// Only when sc.hurts is set: the share of serious and grievous injuries that affect the way this person fights.
+const hurtBy = (rng, sc, v, level) => sc.hurts && level >= 1 && level <= 2 && rng() < sc.hurts ? { hurt: Math.max(v.hurt ?? 0, level) } : {}
 
 // One exchange: players act in turn, then every remaining threat resolves.
 const exchange = (rng, rules, sc, state) => {
@@ -40,7 +45,8 @@ const exchange = (rng, rules, sc, state) => {
     const p = st.party[i], foe = up(st.foes)[0]
     if (!foe) return st
     const budget = sc.spend === 'free' ? p.resolve : sc.spend === 'keep1' ? Math.max(0, p.resolve - 1) : 0
-    const target = foe.cover ? 25 : foe.target ?? sc.usual ?? 18
+    const target = harder(foe.cover ? 25 : foe.target ?? sc.usual ?? 18, p.hurt)
+    if (p.hurt >= 2) return st // a grievous injury to the fighting arm: no attack
     const { total, spent } = act(rng, { rating: p.fight, target, budget, cap: rules.cap })
     const party = patch(st.party, p, { resolve: p.resolve - spent, spent: p.spent + spent })
     if (total < target) return { ...st, party }
@@ -87,12 +93,12 @@ const exchange = (rng, rules, sc, state) => {
     const minors = v.minors + (softened === 0 ? 1 : 0)
     const level = softened === 0 && rules.minorsPerSerious && minors % rules.minorsPerSerious === 0 ? 1 : softened
     return { ...st1, foes, hits: st1.hits + 1, first: st1.first ?? raw,
-      party: patch(st1.party, v, { resolve: v.resolve - (soaks ? 1 : 0), spent: v.spent + (soaks ? 1 : 0), harm: Math.max(v.harm, level), minors, hits: v.hits.concat(level),
+      party: patch(st1.party, v, { ...hurtBy(rng, sc, v, level), resolve: v.resolve - (soaks ? 1 : 0), spent: v.spent + (soaks ? 1 : 0), harm: Math.max(v.harm, level), minors, hits: v.hits.concat(level), ...(level === 3 ? { dyingSince: st.round } : {}),
         down: level === 3 || (level === 2 && v.harm >= 2) }) }
   }, { ...afterAttacks, round: afterAttacks.round + 1, over: finished })
 }
-const fight = (rng, rules, sc) => {
-  const start = { party: pcs(sc.resolve, sc.ratings, sc.weapons), foes: sc.foes.map(f => ({ minors: 0, serious: 0, resolve: 0, down: false, ...f })), round: 0, attacks: 0, hits: 0, over: false }
+export const fight = (rng, rules, sc) => {
+  const start = { party: sc.people ?? pcs(sc.resolve, sc.ratings, sc.weapons), foes: sc.foes.map(f => ({ minors: 0, serious: 0, resolve: 0, down: false, ...f })), round: 0, attacks: 0, hits: 0, over: false }
   const go = st => st.over || st.round >= 12 || !up(st.party).length ? st : go(exchange(rng, rules, sc, st))
   return go(start)
 }

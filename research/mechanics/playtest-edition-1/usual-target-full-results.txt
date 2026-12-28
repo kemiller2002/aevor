@@ -1,0 +1,29 @@
+4000 trials, seed 1927. Each pair is 18 then 15: won, someone grievous, someone dying, players seriously hurt, Resolve spent
+brawl, 4 thugs with clubs                       100 100 |   1   2 |   0   0 |   1   2 |   3.5   2.6 
+brawl, one player blocks                        100 100 |   0   0 |   0   0 |   0   0 |   4.1   3.0 
+fists only, 4 dockhands                         100 100 |   0   0 |   0   0 |   3   4 |   4.0   3.0 
+gunfight in the open, 4 gunmen                  100 100 |   2   3 |   0   0 |   2   4 |   3.5   2.7 
+gunfight, both in cover                         100 100 |   2   2 |   0   0 |   3   3 |   5.1   5.1 
+named courier (+5, 2 Resolve) and 2 thugs       100 100 |  17  18 |   0   0 |  21  22 |   4.7   3.6 
+three named duellists (+5, 1 Resolve)           100 100 |  23  25 |   0   0 |  23  24 |   6.0   4.9 
+creature: +5, tough hide, 2 threats, 2 Resolve   98  98 |  38  39 |   4   3 |  44  46 |   6.6   5.7 
+great foe: hide, 2 threats, 4 Resolve            93  96 |  49  48 |   9   6 |  59  59 |   7.6   6.7 
+great foe, party of six                          90  95 |  63  60 |  15  11 |  62  58 |  12.9  11.7 
+great foe, party of three                        93  95 |  48  48 |   9   7 |  65  67 |   5.9   5.2 
+great foe, nobody spends                         64  67 |  87  82 |  69  67 |  84  80 |   0.0   0.0 
+great foe, 3 threats, 4 Resolve                  84  89 |  69  65 |  22  16 |  78  76 |   9.2   8.3  *
+great foe, 3 threats, no hide                   100 100 |  27  28 |   1   1 |  34  36 |   4.1   3.3 
+great foe at target 25                           99  99 |  24  26 |   2   3 |  29  32 |   5.0   5.1 
+great foe, party blocks with one                 84  89 |  57  56 |  20  15 |  66  65 |   8.9   8.0  *
+creature, all attack with +5                    100 100 |  14  16 |   0   0 |  17  19 |   4.0   3.1 
+twelve thugs, one threat per three              100 100 |  29  33 |   1   0 |  31  33 |   7.2   6.1 
+eight thugs                                     100 100 |  16  19 |   0   0 |  17  19 |   5.9   4.7 
+no combat specialist, 4 thugs                   100 100 |   3   4 |   0   0 |   3   3 |   4.6   3.6 
+party with no Resolve, 4 thugs                  100 100 |  25  21 |  15  13 |  16  13 |   0.0   0.0 
+hoarding party (never spends), 4 thugs          100 100 |  25  21 |  15  13 |  16  13 |   0.0   0.0 
+free spending party, 4 thugs                    100 100 |   1   2 |   0   0 |   1   2 |   3.6   2.6 
+two players block, 4 thugs                      100 100 |   0   0 |   0   0 |   0   0 |   4.3   3.2 
+two block with no Resolve, 4 thugs               95  98 |  31  23 |  20  15 |  22  16 |   0.0   0.0  *
+every foe attacks separately, 4 thugs           100 100 |   4   4 |   0   0 |   3   4 |   3.6   2.6 
+3 players, 4 thugs                              100 100 |   4   5 |   0   0 |   6   7 |   3.7   2.9 
+6 players, 4 thugs                              100 100 |   0   0 |   0   0 |   0   0 |   4.3   3.2 

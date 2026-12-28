@@ -1,0 +1,100 @@
+1500 campaigns of 12 sections, seed 1927. early/late = success in the first and last third. impt = success on rolls that matter most.
+empty = ends a section with no Resolve. hurt = starts a section injured. bought = improvements after 4 and 12 sections, and how many of those were +5 or +8. died = characters lost per player.
+
+PE1 as written
+player     early late impt empty hurt | bought 4  12  big | purse died
+bold         64   61   62   99    9  |    1.5 3.5 0.0 |   2.0 0.10
+balanced     52   53   70    8    5  |    2.0 4.5 0.7 |   3.1 0.05
+careful      48   51   62    8    6  |    2.0 4.7 1.0 |   3.3 0.05
+hoarder      42   46   44    6    6  |    2.0 6.0 1.5 |   3.2 0.04
+
+award 3
+player     early late impt empty hurt | bought 4  12  big | purse died
+bold         71   70   69   97    7  |    2.0 4.2 0.2 |   3.3 0.06
+balanced     53   59   80    6    5  |    2.0 6.3 1.5 |   3.8 0.03
+careful      49   57   72    5    5  |    2.0 6.7 1.6 |   3.9 0.04
+hoarder      42   50   47    4    5  |    2.3 9.7 2.0 |   5.3 0.03
+
+top up to 3, then award
+player     early late impt empty hurt | bought 4  12  big | purse died
+bold         74   83   81   81    5  |    2.0 5.0 1.0 |   5.5 0.04
+balanced     54   60   86    4    4  |    2.0 5.8 1.2 |   5.1 0.03
+careful      51   58   78    4    4  |    2.0 5.9 1.3 |   5.0 0.03
+hoarder      42   50   47    3    4  |    2.1 8.9 1.9 |   4.1 0.03
+
+top up to 2, then award
+player     early late impt empty hurt | bought 4  12  big | purse died
+bold         71   78   76   91    6  |    2.0 4.9 1.0 |   4.0 0.06
+balanced     53   59   80    5    4  |    2.0 5.1 1.1 |   4.2 0.03
+careful      50   56   71    5    5  |    2.0 5.1 1.1 |   4.2 0.03
+hoarder      42   48   45    4    5  |    2.0 7.5 1.8 |   3.3 0.02
+
+cheaper: +5 costs 3, +8 costs 6
+player     early late impt empty hurt | bought 4  12  big | purse died
+bold         64   61   62   99    9  |    1.5 3.5 0.1 |   2.0 0.11
+balanced     51   54   70    8    6  |    2.0 5.4 1.2 |   2.8 0.07
+careful      47   51   62    8    6  |    2.0 5.6 1.2 |   2.9 0.06
+hoarder      42   49   46    8    6  |    2.2 8.1 1.8 |   2.1 0.06
+
+top up to 3, award 1
+player     early late impt empty hurt | bought 4  12  big | purse died
+bold         70   78   75   91    6  |    2.0 4.9 1.0 |   3.9 0.06
+balanced     52   58   79    6    5  |    2.0 4.9 1.0 |   4.0 0.04
+careful      49   54   69    6    5  |    2.0 4.9 1.0 |   4.0 0.03
+hoarder      41   44   44    4    5  |    2.0 5.1 1.1 |   4.3 0.03
+
+separate marks, Resolve back to 3
+player     early late impt empty hurt | bought 4  12  big | purse died
+bold         70   76   73   96    7  |    2.0 5.3 1.7 |   3.0 0.09
+balanced     53   58   76    8    6  |    2.0 5.3 1.8 |   3.0 0.05
+careful      48   53   63    7    5  |    2.0 5.4 1.8 |   3.0 0.06
+hoarder      41   46   43    5    5  |    2.0 5.3 1.7 |   3.0 0.06
+
+15 as the usual target
+player     early late impt empty hurt | bought 4  12  big | purse died
+bold         72   69   70   96    7  |    1.5 3.5 0.0 |   2.1 0.06
+balanced     59   63   80    5    5  |    2.0 4.7 1.0 |   3.5 0.05
+careful      55   62   73    5    5  |    2.0 4.9 1.1 |   3.7 0.05
+hoarder      49   57   53    4    5  |    2.0 7.4 1.9 |   2.5 0.04
+
+15 and top up to 3
+player     early late impt empty hurt | bought 4  12  big | purse died
+bold         82   90   88   64    5  |    2.0 5.0 1.0 |   5.5 0.03
+balanced     62   68   90    3    4  |    2.1 6.7 1.5 |   4.7 0.03
+careful      59   66   84    3    4  |    2.0 6.7 1.5 |   4.7 0.02
+hoarder      50   59   55    2    4  |    2.1 9.5 2.0 |   4.2 0.02
+
+hard campaign: two fights every section
+player     early late impt empty hurt | bought 4  12  big | purse died
+bold         62   58   59   99   20  |    1.5 3.6 0.0 |   2.1 0.34
+balanced     48   47   61   23   14  |    1.9 4.2 0.2 |   3.0 0.20
+careful      44   44   52   23   15  |    1.9 4.3 0.3 |   3.0 0.21
+hoarder      39   40   39   22   15  |    1.9 4.4 0.5 |   2.9 0.21
+
+hard campaign, top up to 3
+player     early late impt empty hurt | bought 4  12  big | purse died
+bold         71   79   77   90   11  |    2.1 5.1 1.0 |   5.4 0.11
+balanced     51   56   78   10    9  |    2.0 5.2 1.0 |   5.4 0.08
+careful      48   54   71   11   10  |    2.1 5.2 1.0 |   5.4 0.09
+hoarder      41   45   43    9    9  |    2.1 6.1 1.3 |   5.0 0.09
+
+quiet campaign: no fights
+player     early late impt empty hurt | bought 4  12  big | purse died
+bold         67   63   64   98    0  |    1.5 3.5 0.0 |   2.0 0.00
+balanced     56   60   85    0    0  |    2.0 5.5 1.3 |   3.6 0.00
+careful      52   59   79    0    0  |    2.0 6.1 1.5 |   3.8 0.00
+hoarder      44   52   49    0    0  |    2.3 10.3 2.0 |   5.4 0.00
+
+long sections: 16 rolls
+player     early late impt empty hurt | bought 4  12  big | purse died
+bold         53   51   51  100   10  |    1.5 3.5 0.0 |   2.0 0.13
+balanced     49   49   61   10    6  |    2.0 4.2 0.3 |   3.1 0.07
+careful      45   47   54   11    7  |    2.0 4.6 0.8 |   3.1 0.06
+hoarder      41   45   43    7    7  |    2.0 5.8 1.4 |   3.3 0.05
+
+long sections, top up to 3
+player     early late impt empty hurt | bought 4  12  big | purse died
+bold         61   67   66   99    7  |    2.0 5.1 1.0 |   5.5 0.08
+balanced     52   57   77    6    5  |    2.0 5.1 1.0 |   5.4 0.04
+careful      49   54   69    6    5  |    2.0 5.1 1.0 |   5.4 0.04
+hoarder      42   50   46    4    5  |    2.1 8.8 1.9 |   4.0 0.03
