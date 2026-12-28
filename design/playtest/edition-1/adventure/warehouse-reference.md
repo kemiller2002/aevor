@@ -1,10 +1,10 @@
 # The Warehouse That Remembered: GM reference
 
-Details: [the full adventure](warehouse-gm.md). **Danger starts** when anyone steps onto the loading floor, whistles the call (low, high, low, high), or touches the chain or guide. Before that, Burglary opens any lock without a roll (the side door takes ten minutes, and Lane gets the ledger meanwhile). Afterward it's 18. **It also starts by itself after two slow jobs:** family out, side door, full search.
+Details: [the full adventure](warehouse-gm.md). **Danger starts** when anyone steps onto the loading floor, whistles the call (low, high, low, high), or touches the chain or guide. Before that, Burglary opens any lock without a roll (the side door takes ten minutes, and Lane gets the ledger meanwhile). Afterward it's 18. **It also starts by itself after two slow jobs** (family out, side door, full search) **or as the main switch is pulled.** River door, either way: past the chain, 18.
 
 ## Clock
 
-Warn at the start of the exchange and tick at the end. Buy Us Time: don't tick.
+Warn at the start of the exchange and tick at the end. Buy Us Time: one tick or one swing.
 
 | | Warning | At the end of the exchange |
 |---|---|---|

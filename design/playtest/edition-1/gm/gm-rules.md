@@ -140,6 +140,7 @@ End it when a real question has been answered or left behind. Go round the table
 - **Can someone else roll for the extra we missed?** No. That question is settled until something changes.
 - **Does a clock count as pressure on a working?** Only if the danger can reach the person doing it before the exchange ends.
 - **What if there are several opponents beside a great one?** Keep it to about one threat for each player in the exchange.
+- **Can Buy Us Time hold off something that isn't a person,** such as a fire or a swinging chain? Yes, one swing or one tick of the clock. The next one still comes on time.
 - **Does an opponent who comes back have their Resolve?** Yes, all of it. Their injuries heal at the same speed as the players'.
 - **Do we keep our Agency cards between sections?** Yes, whatever you're holding.
 
