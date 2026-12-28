@@ -26,8 +26,10 @@ export const table = ({ caption, head, rows, cls = '' }) =>
   `<ef-print-table class="${cls}"><table>${caption ? `<caption>${e(caption)}</caption>` : ''}<thead><tr>${head.map(h => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => (i === 0 ? `<th scope="row">${c}</th>` : `<td>${c}</td>`)).join('')}</tr>`).join('')}</tbody></table></ef-print-table>`
 
 // One physical sheet of paper: Folio's bounded sheet with a header, a body and a footer.
-export const sheet = ({ paper = 'letter', landscape = false, cls = '', label, header = '', footer = '' }, ...body) =>
-  `<ef-print-bounded-sheet class="${landscape ? 'landscape ' : ''}${cls}"${paper === 'a4' ? ' size="a4"' : ''} role="region" aria-label="${e(label)}">${header || '<div></div>'}<div data-sheet-body>${join(body)}</div>${footer || '<div></div>'}</ef-print-bounded-sheet>`
+// In large print the same parts flow down as many pages as they need, in one column.
+export const sheet = ({ format: { paper = 'letter', large = false } = {}, landscape = false, cls = '', label, header = '', footer = '' }, ...body) => large
+  ? `<ef-print-document class="flow ${cls}">${header}<div data-sheet-body>${join(body)}</div></ef-print-document>`
+  : `<ef-print-bounded-sheet class="${landscape ? 'landscape ' : ''}${cls}"${paper === 'a4' ? ' size="a4"' : ''} role="region" aria-label="${e(label)}">${header || '<div></div>'}<div data-sheet-body>${join(body)}</div>${footer || '<div></div>'}</ef-print-bounded-sheet>`
 
 export const footer = (left, right) =>
   `<ef-print-footer class="foot"><span slot="left">${e(left)}</span><span slot="right">${e(right)}</span></ef-print-footer>`

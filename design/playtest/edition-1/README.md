@@ -1,8 +1,8 @@
 # Aevor Playtest Edition 1
 
-A complete set of materials for playing one evening of Aevor in Chicago, 1927, without needing to ask the designer anything. Rules snapshot: 27 December 2026.
+Everything for playing Aevor in Chicago, 1927, without needing to ask the designer anything: one evening to begin with, and two more sections if you want to go on. Rules snapshot: 28 December 2026.
 
-**This is a trial edition.** Many numbers are guesses that calculation and simulation support, and people haven't tested them. [What is settled and what isn't](reports/owner-decisions.md).
+**This is a trial edition.** Many numbers are guesses that calculation and simulation support, and nobody has played it. [What is settled and what isn't](reports/owner-decisions.md).
 
 ## I'm going to play
 
@@ -24,9 +24,13 @@ Start with the [GM quick start](gm/gm-quick-start.md). It tells you what to read
 | [GM rules](gm/gm-rules.md) | [Warehouse reference](adventure/warehouse-reference.md) | [Examples](examples/README.md) |
 | [The Warehouse That Remembered](adventure/warehouse-gm.md) | [Player reference](print/out/player-reference.pdf) | [Four sample runs of the adventure](adventure/walkthroughs.md) |
 
+## If your group wants to go on
+
+Aevor is meant for long campaigns, and [After the Warehouse](campaign/campaign-gm.md) gives the GM two more sections that follow from what the players did. Players get [their own page](campaign/campaign-player.md) and a guide to [what happens between sections](campaign/between-sections.md). It's trial material and has had less testing than the first evening.
+
 ## Printing
 
-Ready-to-print PDFs are in [`print/out/`](print/out/). [Which sheet to use and how to print it](sheets/README.md).
+Start with [What to print](print/out/print-this.pdf). It lists every page for three to six players. All the PDFs are in [`print/out/`](print/out/), some in large print. [Which sheet to use and how to print it](sheets/README.md).
 
 For each player: a character, the player reference and the player page for the adventure. For the table: both decks, the handouts and at least one twenty-sided die. For the GM: the adventure, its reference and the GM summary.
 

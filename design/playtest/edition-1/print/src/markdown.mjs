@@ -10,7 +10,12 @@ const plain = text => text
   .replace(/`([^`]+)`/g, '$1').replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/(\*\*|__|\*|\\)/g, '')
 
 // Inline: the leftmost match wins, then the rest of the text is handled the same way.
+const TICK = '<span class="tick" role="img" aria-label="Tick box"></span>'
 const inlineRules = [
+  // A run of underscores is a line to write on, and an open box is a box to tick.
+  [/_{4,}/, m => `<span class="blank" role="img" aria-label="Line to write on" style="--marks:${m[0].length}"></span>`],
+  // A box stays on the same line as its first word.
+  [/☐[ \t]?([\p{L}\p{N}]*)/u, m => `<span class="choice">${TICK}${m[1]}</span>`],
   [/\\([\\`*_{}[\]()#+\-.!|>~])/, m => escapeHtml(m[1])],
   [/`([^`]+)`/, m => `<code>${escapeHtml(m[1])}</code>`],
   [/!\[([^\]]*)\]\([^)]*\)/, m => escapeHtml(m[1])],
@@ -53,16 +58,22 @@ const opens = lines => [HEADING, RULE, FENCE, QUOTE, ITEM].some(p => p.test(line
 
 const cells = row => row.trim().replace(/^\|/, '').replace(/\|$/, '').split(/(?<!\\)\|/).map(c => c.trim())
 
+// "1  2  3  4  5" in a cell is a row of numbers to circle.
+const scale = c => `<span class="scale">${c.split(/\s+/).map(n => `<span>${n}</span>`).join(' ')}</span>`
+
 const table = (lines, link) => {
   const [rows, rest] = spanWhile(lines, line => line.includes('|') && !blank(line))
   const align = cells(rows[1]).map(c => (/^:-+:$/.test(c) ? 'center' : /-:$/.test(c) ? 'end' : ''))
   const attr = i => (align[i] ? ` style="text-align:${align[i]}"` : '')
   const head = cells(rows[0])
   const headRow = head.some(c => c)
-    ? `<thead><tr>${head.map((c, i) => `<th scope="col"${attr(i)}>${inline(c, link)}</th>`).join('')}</tr></thead>` : ''
+    ? `<thead><tr>${head.map((c, i) => (c ? `<th scope="col"${attr(i)}>${inline(c, link)}</th>` : '<td></td>')).join('')}</tr></thead>` : ''
   const body = rows.slice(2).map(cells)
-    .map(row => `<tr>${row.map((c, i) => `<td${attr(i)}>${inline(c, link)}</td>`).join('')}</tr>`).join('')
-  return [`<ef-print-table><table data-columns="${head.length}"${rows.length < 13 ? ' class="short"' : ''}>${headRow}<tbody>${body}</tbody></table></ef-print-table>`, rest]
+  // The first column names its row when it has no heading of its own or when every entry in it is bold.
+  const names = head.length > 1 && body.every(r => r[0]) && (!head[0] || body.every(r => /^\*\*[^*]+\*\*$/.test(r[0])))
+  const cell = (c, i) => (i === 0 && names ? `<th scope="row"${attr(i)}>${inline(c, link)}</th>` : c ? `<td${attr(i)}>${/^\d( {2,}\d)+$/.test(c) ? scale(c) : inline(c, link)}</td>` : '<td class="empty"></td>')
+  const bodyRows = body.map(row => `<tr${row.every(c => !c) ? ' class="blank-row"' : ''}>${row.map(cell).join('')}</tr>`).join('')
+  return [`<ef-print-table><table data-columns="${head.length}"${rows.length < 13 ? ' class="short"' : ''}>${headRow}<tbody>${bodyRows}</tbody></table></ef-print-table>`, rest]
 }
 
 const list = (lines, link) => {
@@ -89,7 +100,7 @@ const list = (lines, link) => {
     const text = [item[0].replace(/^(?:\[[ xX]\]|☐)\s+/, ''), ...item.slice(1).map(l => l.replace(new RegExp(`^\\s{0,${width}}`), ''))]
     const html = blocks(text, link)
     const tight = loose ? html : html.replace(/^<p>([\s\S]*?)<\/p>/, '$1')
-    return task ? `<li class="task"><span class="tick" role="img" aria-label="Tick box"></span>${tight}</li>` : `<li>${tight}</li>`
+    return task ? `<li class="task">${TICK}${tight}</li>` : `<li>${tight}</li>`
   }
   const start = ordered && parseInt(marker, 10) !== 1 ? ` start="${parseInt(marker, 10)}"` : ''
   const tag = ordered ? 'ol' : 'ul'

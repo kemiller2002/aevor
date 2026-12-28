@@ -73,6 +73,15 @@ Within a day, read your notes again. Fill in the "what I think it means" column.
 
 ---
 
+## Short version for a GM
+
+You can't run a game and take notes. During play, make a mark on a piece of paper each time you had to stop and look something up, and write one word next to it. As soon as people have gone home, write down:
+
+1. The rulings you made up.
+2. The page you looked at most.
+3. The moment people enjoyed most, and what was happening.
+4. The moment it dragged, and what was happening.
+
 # Note sheet
 
 Print one or two for each session.
@@ -101,12 +110,3 @@ Print one or two for each session.
 **Longest quiet spell, and what came before it:** ______________________________________________
 
 **How it ended, and whether they talked about playing again:** ______________________________________________
-
-## Short version for a GM
-
-You can't run a game and take notes. During play, make a mark on a piece of paper each time you had to stop and look something up, and write one word next to it. As soon as people have gone home, write down:
-
-1. The rulings you made up.
-2. The page you looked at most.
-3. The moment people enjoyed most, and what was happening.
-4. The moment it dragged, and what was happening.

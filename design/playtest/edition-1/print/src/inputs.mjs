@@ -21,12 +21,14 @@ const loadDocument = entry => {
   return { ...entry, text: text(path) }
 }
 
-export const loadInputs = (paper = 'letter') => ({
+export const loadInputs = (paper = 'letter', manifest = JSON.parse(text(join(printDir, 'manifest.json')))) => ({
   paper,
+  kits: manifest.kits,
+  largeSheets: manifest.largeSheets,
   folioCss: requireFolio(),
   aevorCss: text(join(printDir, 'src/aevor-print.css')),
   fonts: Object.fromEntries(fontFiles.map(f => [f, readFileSync(join(fontDir, f)).toString('base64')])),
   pregens: JSON.parse(text(join(edition, 'characters/pregens.json'))),
   cards: JSON.parse(text(join(edition, 'cards/cards.json'))),
-  documents: JSON.parse(text(join(printDir, 'manifest.json'))).documents.map(loadDocument),
+  documents: manifest.documents.map(loadDocument),
 })

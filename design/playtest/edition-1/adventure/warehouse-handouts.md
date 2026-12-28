@@ -8,6 +8,7 @@
 | **B. The researcher's field note** | A character who has practiced the matching threshold trace, such as Theodora Kallas. If there isn't one, a character with an Occult rating. If there isn't one, whoever opens the dispatch box on the quay. | At the start, or when found |
 | **C. The ledger page** | Whoever opens the ledger in the office or the dispatch box on the quay. The two copies say the same thing. | When found |
 | **D. The note on the cabinet** | Whoever looks at the power cabinet in the office | When found |
+| **E. The warehouse from outside** | Everyone | At the start, with Handout A |
 
 Tell whoever gets Handout B one more thing: "You have done this before," or "You've only read about this."
 

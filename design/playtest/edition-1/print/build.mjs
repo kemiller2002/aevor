@@ -1,33 +1,52 @@
 // Builds the printable set. Usage: ./build.sh [--paper letter|a4] [--out DIR]
 // Rendering is pure (src/render.mjs). Files are read in src/inputs.mjs and written here.
 import { mkdirSync, writeFileSync, copyFileSync, rmSync } from 'node:fs'
+import { execFileSync } from 'node:child_process'
 import { createRequire } from 'node:module'
 import { join, resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { loadInputs, printDir, fontDir } from './src/inputs.mjs'
-import { renderAll, stylesheet, fontFiles } from './src/render.mjs'
+import { renderAll, renderGuide, stylesheet, fontFiles } from './src/render.mjs'
 
 export const { chromium } = createRequire(import.meta.url)('playwright')
 
-export const build = async ({ paper = 'letter', out = join(printDir, 'out'), browser, pdf = true }) => {
+// What the finished PDFs contain: how many pages, and the page on which each top heading of a form starts.
+const run = (tool, ...args) => execFileSync(tool, args, { encoding: 'utf8' })
+const heading1 = html => [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map(m => m[1].replace(/<[^>]+>/g, '').trim())
+const readPdf = (path, { title, cuts, duplex, html }) => {
+  const pages = +/Pages:\s+(\d+)/.exec(run('pdfinfo', path))[1]
+  const texts = run('pdftotext', '-layout', path, '-').split('\f')
+  const starts = heading1(html).map(h => [h, 1 + texts.findIndex(t => t.split('\n').some(line => line.trim() === h || line.trim().startsWith(`${h}  `)))]).filter(([, n]) => n)
+  return { title: title.replace(/^Aevor:? /, '').replace(/^./, c => c.toUpperCase()), pages, cuts, duplex, starts: Object.fromEntries(starts) }
+}
+
+const printer = (browser, out) => async p => {
+  const tab = await browser.newPage()
+  const path = join(out, `${p.file}.pdf`)
+  await tab.goto(pathToFileURL(join(out, `${p.file}.html`)).href)
+  // A PDF travels alone, so links to neighboring files keep their words and lose the link.
+  await tab.$$eval('a[href]', links => links.filter(a => a.protocol === 'file:' && !a.getAttribute('href').startsWith('#')).forEach(a => a.removeAttribute('href')))
+  await tab.evaluate(() => document.fonts.ready)
+  await tab.pdf({ path, preferCSSPageSize: true, printBackground: true, tagged: true, outline: p.pages !== 1 })
+  await tab.close()
+  return [p.file, readPdf(path, p)]
+}
+
+export const build = async ({ paper = 'letter', out = join(printDir, 'out'), browser }) => {
   const inputs = loadInputs(paper)
   const pages = renderAll(inputs)
+  const save = p => writeFileSync(join(out, `${p.file}.html`), p.html)
+  const print = printer(browser, out)
   rmSync(out, { recursive: true, force: true })
   mkdirSync(join(out, 'assets'), { recursive: true })
   writeFileSync(join(out, 'assets/aevor-print.css'), stylesheet(inputs, file => file))
-  fontFiles.forEach(f => copyFileSync(join(fontDir, f), join(out, 'assets', f)))
-  ;['OFL-cormorant-garamond.txt', 'OFL-source-sans-3.txt'].forEach(f => copyFileSync(join(fontDir, f), join(out, 'assets', f)))
-  pages.forEach(p => writeFileSync(join(out, `${p.file}.html`), p.html))
-  if (pdf) await Promise.all(pages.map(async p => {
-    const tab = await browser.newPage()
-    await tab.goto(pathToFileURL(join(out, `${p.file}.html`)).href)
-    // A PDF travels alone, so links to neighboring files keep their words and lose the link.
-    await tab.$$eval('a[href]', links => links.filter(a => a.protocol === 'file:' && !a.getAttribute('href').startsWith('#')).forEach(a => a.removeAttribute('href')))
-    await tab.evaluate(() => document.fonts.ready)
-    await tab.pdf({ path: join(out, `${p.file}.pdf`), preferCSSPageSize: true, printBackground: true, tagged: true, outline: p.kind === 'document' })
-    await tab.close()
-  }))
-  return { out, pages, inputs }
+  ;[...fontFiles, 'OFL-cormorant-garamond.txt', 'OFL-source-sans-3.txt'].forEach(f => copyFileSync(join(fontDir, f), join(out, 'assets', f)))
+  pages.forEach(save)
+  const facts = Object.fromEntries(await Promise.all(pages.map(print)))
+  const guide = renderGuide(inputs, facts)
+  save(guide)
+  await print(guide)
+  return { out, pages: [...pages, guide], inputs, facts }
 }
 
 const option = (args, name) => { const i = args.indexOf(name); return i === -1 ? undefined : args[i + 1] }

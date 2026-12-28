@@ -1,6 +1,6 @@
 # Sheets: which one, and how to use it
 
-**Playtest Edition 1.** Everything here is ready to print in [print/out](../print/out/). Each file comes as a PDF for paper and as a web page you can open in a browser.
+**Playtest Edition 1.** Everything here is ready to print in [print/out](../print/out/). Each file comes as a PDF for paper and as a web page you can open in a browser. **[What to print](../print/out/print-this.pdf)** lists everything for one evening, for three to six players.
 
 ## Which sheet do I need?
 
@@ -12,19 +12,20 @@
 | Playing someone who knows magic, or has found some | [Workings notebook](../print/out/workings-notebook.pdf), one page for each working. It's optional. | 1 |
 | Playing at all | [Player reference](../print/out/player-reference.pdf). It covers rolling, danger, harm and Resolve. | 1 |
 | Running the game | [GM summary](../print/out/gm-summary.pdf) | 1 |
+| Reading large print | Files ending in `-large` in [print/out](../print/out/), such as the [large starter sheet](../print/out/starter-sheet-large.pdf) and [large player reference](../print/out/player-reference-large.pdf) | More pages |
 
 You also need one set of cards for the whole table: [World cards](../print/out/world-cards.pdf) (3 pages) and [Agency cards](../print/out/agency-cards.pdf) (4 pages).
 
 ## What to print for one evening
 
-For four players, print four character pages, four player references, one GM summary, the World cards and the Agency cards. That is 16 pages. The GM also needs the [rules](../print/out/rules.pdf) and the adventure.
+For four players, print four character pages, four player references, one GM summary, the World cards and the Agency cards. That is 16 pages. The GM also needs the [rules](../print/out/rules.pdf) and the adventure. [What to print](../print/out/print-this.pdf) lists the rest.
 
 ## Printing
 
 - Use **US Letter** paper at **actual size** or **100%**. Turn off "fit to page", so that the cards come out the size of ordinary playing cards.
 - **A4 paper works too.** Print at actual size and nothing is cut off.
 - Everything is black on white and reads well without color.
-- Print the cards **on one side only**, on thick paper if you have it. Cut along the dashed lines. World cards have a solid black bar at the top. Agency cards have two thin lines. Print each deck on a different color of paper if you can, or put them in sleeves of different colors, because the backs are blank.
+- Print the cards on thick paper if you have it. The ordinary files are for **one side only**. Cut along the dashed lines. World cards have a solid black bar at the top. Agency cards have two thin lines. The backs are blank, so use a different color of paper or sleeve for each deck if you can. If your printer does two-sided printing, use the [World cards](../print/out/world-cards-double-sided.pdf) and [Agency cards](../print/out/agency-cards-double-sided.pdf) with backs, turned on the long edge.
 - The box marked **GM** at the bottom of a World card is for the GM. Players can see it without spoiling anything.
 
 ## Filling in a sheet on a computer or tablet

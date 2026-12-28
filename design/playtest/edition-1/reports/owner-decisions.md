@@ -82,6 +82,7 @@ You have decided these and PE1 follows them: one d20, keep rolling on 15 or high
 | Go up to 2 if below, then award | 76% | 4.9 | 79% | 5.1 |
 | Go up to 3 if below, then award | 81% | 5.0 | 85% | 5.8 |
 
+- **Why it matters:** you've said Aevor is for long campaigns ([campaign-first play](../../../campaign-first-play.md)), so this decision counts for more than anything in a first evening.
 - **What both models say:** under PE1's award, somebody who spends freely ends nearly every section with nothing, and never affords a +5. Somebody who never spends on a roll improves about three times as much, and has a duller time. The second model is harder on savers: one who saves for twelve sections and then spends freely does best of all, but only from about section 13.
 - **Recommendation:** 2 for a single adventure. **For a longer campaign, raise it to 3**, which pays everybody alike and keeps your one-currency, no-refill rule. First improvement stays at 1. If you're willing to change that rule, going up to 3 helps free spenders most. **Confidence:** moderate about the order, low about the exact numbers. **Temporary ruling:** 2 in use. It matters only after the first section.
 
