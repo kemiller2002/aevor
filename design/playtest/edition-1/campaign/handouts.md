@@ -62,7 +62,7 @@
 
 | | For the GM: when |
 |---|---|
-| 1 to 3 | Already in Miss Oakes's folder |
+| 1 to 3 | Already in Miss Oakes's folder. If the players brought crate 14 over in the Warehouse, leave out 3 |
 | 4 | Monday, if something noticed them in the Warehouse |
 | 5 | After they use the step |
 | 6 | Section 3, on every mat |
